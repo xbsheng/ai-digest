@@ -1,0 +1,247 @@
+{
+  "date": "2026-11-29",
+  "fetchedAt": "2026-11-29T02:59:20.296Z",
+  "total": 50,
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "score": 325,
+      "comments": 108,
+      "discuss": "https://news.ycombinator.com/item?id=50681616"
+    },
+    {
+      "source": "hackernews",
+      "title": "Physics Breakthrough Simulator",
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "score": 164,
+      "comments": 60,
+      "discuss": "https://news.ycombinator.com/item?id=50678273"
+    },
+    {
+      "source": "hackernews",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "score": 109,
+      "comments": 85,
+      "discuss": "https://news.ycombinator.com/item?id=50677861"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI Isn't That Dangerous",
+      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "score": 59,
+      "comments": 75,
+      "discuss": "https://news.ycombinator.com/item?id=50678186"
+    },
+    {
+      "source": "hackernews",
+      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+      "score": 56,
+      "comments": 14,
+      "discuss": "https://news.ycombinator.com/item?id=50681538"
+    },
+    {
+      "source": "hackernews",
+      "title": "If AI takes every job who will buy things?",
+      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "score": 54,
+      "comments": 166,
+      "discuss": "https://news.ycombinator.com/item?id=50679023"
+    },
+    {
+      "source": "hackernews",
+      "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+      "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+      "score": 47,
+      "comments": 36,
+      "discuss": "https://news.ycombinator.com/item?id=50677822"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI labs sitting on 'bombshell' revelations, experts warn",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "score": 36,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50675303"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "url": "https://fleetlayer.ai/",
+      "score": 31,
+      "comments": 21,
+      "discuss": "https://news.ycombinator.com/item?id=50675831"
+    },
+    {
+      "source": "hackernews",
+      "title": "GTA 6: The AI race to clone the biggest video game for PC",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
+      "score": 20,
+      "comments": 15,
+      "discuss": "https://news.ycombinator.com/item?id=50676233"
+    },
+    {
+      "source": "hackernews",
+      "title": "Connect to a livestream and make a robot toss balls",
+      "url": "https://balltoss.comma.ai/",
+      "score": 16,
+      "comments": 5,
+      "discuss": "https://news.ycombinator.com/item?id=50682041"
+    },
+    {
+      "source": "hackernews",
+      "title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
+      "url": "https://www.nature.com/articles/d41586-026-03875-6",
+      "score": 16,
+      "comments": 6,
+      "discuss": "https://news.ycombinator.com/item?id=50675878"
+    },
+    {
+      "source": "hackernews",
+      "title": "10x faster than Spark on a laptop",
+      "url": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
+      "score": 15,
+      "comments": 11,
+      "discuss": "https://news.ycombinator.com/item?id=50679459"
+    },
+    {
+      "source": "hackernews",
+      "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "score": 10,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50680097"
+    },
+    {
+      "source": "hackernews",
+      "title": "LA schools block Google's AI features, consider dropping tech giant's products",
+      "url": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1",
+      "score": 9,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50678311"
+    },
+    {
+      "source": "google-news",
+      "title": "高盛上调2027年AI项目融资预期逾八成至5450亿美元 并提示融资成本走高 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfYTFnbTRrb0JsSWd4T2dXclNyY3pTUGxEMXlLZFE0Y2JSU2hmTENfQ1lBcGF5bExJNng1VVpOX0IwVDNUdEpjRA?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfYTFnbTRrb0JsSWd4T2dXclNyY3pTUGxEMXlLZFE0Y2JSU2hmTENfQ1lBcGF5bExJNng1VVpOX0IwVDNUdEpjRA?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "2026物理AI行业峰会在深圳举行 - 科学网—新闻",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FNEVQdl9OZFp3VUJ4WF9vZ3dLMXVFRWtRZVpsUG9KMTV0XzVQVi13c0Q0R1RHczlPQjNGWUYxOC1Sa0NUZDdXSy1jc2NBbk5YNEl2dVhONnlFNU9zX0hGOTd5Q2I?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FNEVQdl9OZFp3VUJ4WF9vZ3dLMXVFRWtRZVpsUG9KMTV0XzVQVi13c0Q0R1RHczlPQjNGWUYxOC1Sa0NUZDdXSy1jc2NBbk5YNEl2dVhONnlFNU9zX0hGOTd5Q2I?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI驱动汽车产业体系化变革 - 中国经济网",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4M0ZyTFdTd1NSWnVobVZrblk0M1dKU2kxQjNYZGFNVnNxVUhXVVJ1UE9hWmxqZEFSMmVjWDFSUEJjeDl6VXh1dFduUVA1b3NSM050bFkwTmV2QW5UWm5tTHFWeHVFbE9ESVEw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4M0ZyTFdTd1NSWnVobVZrblk0M1dKU2kxQjNYZGFNVnNxVUhXVVJ1UE9hWmxqZEFSMmVjWDFSUEJjeDl6VXh1dFduUVA1b3NSM050bFkwTmV2QW5UWm5tTHFWeHVFbE9ESVEw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "以人工智能赋能物流自动化升级 - 江苏省委新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTU5IOVpOZjI4RnlsdGlpRVlwa09NV0ZyN3BCT2JIamZWcXVNTjZQRnpzVklNZ25WTE8tcm0yMzc1YU5GS2pudVZMTGdEY3Nwa2Y5amhqSjBtVHlFblQwWTExc3BjYmNUQ1ZEbFVoZE1DTnZVdkZVMkRyRVdyQk5MS3NqUHczSjhW?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTU5IOVpOZjI4RnlsdGlpRVlwa09NV0ZyN3BCT2JIamZWcXVNTjZQRnpzVklNZ25WTE8tcm0yMzc1YU5GS2pudVZMTGdEY3Nwa2Y5amhqSjBtVHlFblQwWTExc3BjYmNUQ1ZEbFVoZE1DTnZVdkZVMkRyRVdyQk5MS3NqUHczSjhW?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性 - InfoQ.cn",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jWk1JaUVNRDRhZEZsNzlRSk1CVm1DMGFUS0xOSGNrTWpaSUNLUVA1V2ZPV1JIcjhmTWVaSHlWd1FURkdQZ3FvVGR2aU9jbEN4NzBxMEpCUkxJY05oQ2c?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jWk1JaUVNRDRhZEZsNzlRSk1CVm1DMGFUS0xOSGNrTWpaSUNLUVA1V2ZPV1JIcjhmTWVaSHlWd1FURkdQZ3FvVGR2aU9jbEN4NzBxMEpCUkxJY05oQ2c?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "杭州制造借势AI渐绘新图景 - 新浪新闻",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BTjNqOWdWUGRxZDhDSzBKQ2xDOFlpSEVmM2Z6QllqWlBoV1RLc2d1SDNuUUVLdDFMNGZhVVgwYWk0STZ1bVpMQnNWX0hLOUs0bDNGWmFxeXlqcTZZQmpFLTFXQzVDU2dMSW9wMThrbHNDZmVGcXFRTDNR?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BTjNqOWdWUGRxZDhDSzBKQ2xDOFlpSEVmM2Z6QllqWlBoV1RLc2d1SDNuUUVLdDFMNGZhVVgwYWk0STZ1bVpMQnNWX0hLOUs0bDNGWmFxeXlqcTZZQmpFLTFXQzVDU2dMSW9wMThrbHNDZmVGcXFRTDNR?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI来袭，中文期刊与中文教育如何守住人文内核？ - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aQXVrLVFYdGFYbl9fTC05bmZESnFMSzBEaGpzOVpuakd2dnU5MmJzZl9vM3BqbHdkeEsta0hEV29aSmhOYmFHSkdoMkNKb0hPNEEwM2RuQUxOdkMyT3l2Xw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aQXVrLVFYdGFYbl9fTC05bmZESnFMSzBEaGpzOVpuakd2dnU5MmJzZl9vM3BqbHdkeEsta0hEV29aSmhOYmFHSkdoMkNKb0hPNEEwM2RuQUxOdkMyT3l2Xw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "【财经分析】AI重塑城市地下管网治理打开产业增长空间- 中国金融信息网 - 中国金融信息网",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5NUloc1NGQm9sVVNxNjFnVVR4ZW1mZ3NINFI0R3V0NERGRDU2cmcxc203R1kxcVZnMmJPWXFWekY2QWlVUFpJbTZMMUc1V0Z1VXpCaV9tT2pGSWt6UFVjR05KdFlEN1k?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5NUloc1NGQm9sVVNxNjFnVVR4ZW1mZ3NINFI0R3V0NERGRDU2cmcxc203R1kxcVZnMmJPWXFWekY2QWlVUFpJbTZMMUc1V0Z1VXpCaV9tT2pGSWt6UFVjR05KdFlEN1k?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "167年难解的“黎曼猜想”被AI解决了？-南都数字报 - 奥一网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uNmpJWHBNTGduLXNqWkpKaXFqZkZvaWlManJjMGJXQkRIMmVhQ0NGT3RnS0VPMFdaREVnOUNqU1JESTNxRHBwM0VEMEJFMzN1NXNrOVgtcmVHWHU3YTJXY1hINVhXVGJGRFNqaVRQTXNYV3BvSFE?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uNmpJWHBNTGduLXNqWkpKaXFqZkZvaWlManJjMGJXQkRIMmVhQ0NGT3RnS0VPMFdaREVnOUNqU1JESTNxRHBwM0VEMEJFMzN1NXNrOVgtcmVHWHU3YTJXY1hINVhXVGJGRFNqaVRQTXNYV3BvSFE?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "Edge AI Daily 早报（11月29日） - 钛媒体",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91ckdDQjNsQ0FWeXlKTDMtNzNfU01nWDJpWGUwOTJ1RkNwdVIzTm1WQnp1YXlkYXdiS2hCRGFFQ0FpeTd5T213QmdaZnE?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91ckdDQjNsQ0FWeXlKTDMtNzNfU01nWDJpWGUwOTJ1RkNwdVIzTm1WQnp1YXlkYXdiS2hCRGFFQ0FpeTd5T213QmdaZnE?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "新潮观鱼：AI代替不了人类，拍不出这么抽象的《两京十五日》 - 观察者网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vOFAwM0o2RkVyRkEtRFZzeWgxSEdrWmZhdnUtREUwa2lSNE1odG5GV09ZOXFVeHZpUHF1cFJDa25wbVBtajJqVEx0UGVCVXJ5dDRBVHZpUGhUZ29YQkpUOURVUQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vOFAwM0o2RkVyRkEtRFZzeWgxSEdrWmZhdnUtREUwa2lSNE1odG5GV09ZOXFVeHZpUHF1cFJDa25wbVBtajJqVEx0UGVCVXJ5dDRBVHZpUGhUZ29YQkpUOURVUQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "外国观众眼中的高交会：真的太酷了 - 新浪新闻_手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XLVppX2RQUkFNT05NWnczajhSci1ZZmhMclZ3TkEwdE5ZdzJ6OUlkQ3RTSTBZNC1yYktadVh6azJqcGc5bkFDbmNJZmhRUGdNd0NhZ0kwNHltak43YXh5RllJbkZzRldXT1ltSm5aUEhyR05kZUVoUg?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XLVppX2RQUkFNT05NWnczajhSci1ZZmhMclZ3TkEwdE5ZdzJ6OUlkQ3RTSTBZNC1yYktadVh6azJqcGc5bkFDbmNJZmhRUGdNd0NhZ0kwNHltak43YXh5RllJbkZzRldXT1ltSm5aUEhyR05kZUVoUg?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "Grok Bot用户吐槽额度提前耗尽，马斯克坦言AI算力“太烧钱”扛不住！ - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByMXJGYmljcjZLVVR6SDBBTlgtNFhrSUptTHZSNE9qdFJxc2N1LXJEY0NaZ1M1MUs3Zl9EZ0xHb0dxUmtoZGtvVg?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByMXJGYmljcjZLVVR6SDBBTlgtNFhrSUptTHZSNE9qdFJxc2N1LXJEY0NaZ1M1MUs3Zl9EZ0xHb0dxUmtoZGtvVg?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI虚拟人能做广告吗 - 中国经济网",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByMmJNT3ZrcF9RcE85TE0xbVBWTktSZHFKWjdrYTRJNkhHc0dlM2hNanZiZm0yR1NRb1VhNVN4aWZDcHNidFRnUGNMbUZvY1BSWGM4QVM2UUw2V29XQlIxUFpzZlFvRWNWNTFPc1VLVQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByMmJNT3ZrcF9RcE85TE0xbVBWTktSZHFKWjdrYTRJNkhHc0dlM2hNanZiZm0yR1NRb1VhNVN4aWZDcHNidFRnUGNMbUZvY1BSWGM4QVM2UUw2V29XQlIxUFpzZlFvRWNWNTFPc1VLVQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI进厂挑战：生产现场数据和数据背后的人 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QUnJXSHpxU3JES083d3ZEXzJOcmxpbmpBRkdkVlhFOGFNMTljcHozeEJicXdnWm02SGFkZ2VCTXYzcjVhVkJrWUtDRTdhWWotZ3dTTmdMVEJUT00tUXJSbg?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QUnJXSHpxU3JES083d3ZEXzJOcmxpbmpBRkdkVlhFOGFNMTljcHozeEJicXdnWm02SGFkZ2VCTXYzcjVhVkJrWUtDRTdhWWotZ3dTTmdMVEJUT00tUXJSbg?oc=5"
+    }
+  ]
+}
