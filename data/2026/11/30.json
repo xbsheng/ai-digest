@@ -1,0 +1,427 @@
+{
+  "date": "2026-11-30",
+  "fetchedAt": "2026-11-30T03:25:16.896Z",
+  "total": 50,
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "score": 248,
+      "comments": 104,
+      "discuss": "https://news.ycombinator.com/item?id=50690625"
+    },
+    {
+      "source": "hackernews",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
+      "score": 92,
+      "comments": 87,
+      "discuss": "https://news.ycombinator.com/item?id=50687817"
+    },
+    {
+      "source": "hackernews",
+      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "url": "https://arxiv.org/abs/2611.33896",
+      "score": 25,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50694426"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Flat fee inference limited by speed, not tokens",
+      "url": "https://wideband.dev/app?promo=HACKERNEWS",
+      "score": 25,
+      "comments": 27,
+      "discuss": "https://news.ycombinator.com/item?id=50690687"
+    },
+    {
+      "source": "hackernews",
+      "title": "Google DeepMind chief: recent leap in AI capabilities is from self-improvement",
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "score": 24,
+      "comments": 5,
+      "discuss": "https://news.ycombinator.com/item?id=50688743"
+    },
+    {
+      "source": "hackernews",
+      "title": "Vercel applies for .vercel TLD in ICANN 2026 – the namespace for AI slop begins",
+      "url": "https://ntlddata.com/applications/applicant/vercel-inc",
+      "score": 16,
+      "comments": 4,
+      "discuss": "https://news.ycombinator.com/item?id=50690834"
+    },
+    {
+      "source": "hackernews",
+      "title": "Advertisement urging end of US Military aid to Israel dropped by NBC",
+      "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports",
+      "score": 16,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50690609"
+    },
+    {
+      "source": "hackernews",
+      "title": "Eve's Revenge: What If AI Breaks RSA?",
+      "url": "https://niyikiza.com/posts/eves-revenge/",
+      "score": 15,
+      "comments": 4,
+      "discuss": "https://news.ycombinator.com/item?id=50694072"
+    },
+    {
+      "source": "hackernews",
+      "title": "Why Is Tech Billionaire Marc Andreessen So Mad?",
+      "url": "https://www.bloomberg.com/news/features/2026-10-15/how-ai-crypto-and-dei-drove-marc-andreessen-to-maga",
+      "score": 11,
+      "comments": 21,
+      "discuss": "https://news.ycombinator.com/item?id=50692639"
+    },
+    {
+      "source": "hackernews",
+      "title": "Tim Bray: Can AI Be Made Ethical?",
+      "url": "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical",
+      "score": 8,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50693970"
+    },
+    {
+      "source": "hackernews",
+      "title": "Rumours about AI lab cracking RSA-2048",
+      "url": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/",
+      "score": 7,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50693910"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Blue Goo Causing Flight School Planes to Lose Power in Midair",
+      "url": "https://www.wsj.com/business/airlines/blue-goo-flight-school-plane-crash-c458f272",
+      "score": 6,
+      "comments": 3,
+      "discuss": "https://news.ycombinator.com/item?id=50689826"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Sophon-Realtime-4B – open full-duplex voice model for a 24 GB GPU",
+      "url": "https://github.com/adventists-ai/sophon-realtime",
+      "score": 6,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50687806"
+    },
+    {
+      "source": "hackernews",
+      "title": "Microsoft warns of AI 'attack factories' as flaws surge 9x",
+      "url": "https://www.ynetnews.com/tech-and-digital/article/rjmig900yxg",
+      "score": 5,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50693085"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: If 2048-bit RSA were cracked, what would be the consequences?",
+      "url": "https://news.ycombinator.com/item?id=50692790",
+      "score": 5,
+      "comments": 4,
+      "discuss": "https://news.ycombinator.com/item?id=50692790"
+    },
+    {
+      "source": "arxiv",
+      "title": "Codec training with implicit bandwidth extension for high fidelity speech synthesis",
+      "url": "http://arxiv.org/abs/2611.36094v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Thomas Merritt, Rasmus Dall, Felipe Espic",
+      "discuss": "http://arxiv.org/abs/2611.36094v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models",
+      "url": "http://arxiv.org/abs/2611.36091v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Tianyu Peng, Yingzhuo Deng, Jiajun Zhang",
+      "discuss": "http://arxiv.org/abs/2611.36091v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Latent Class Concept Bottleneck Models",
+      "url": "http://arxiv.org/abs/2611.36090v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Seokhun Park",
+      "discuss": "http://arxiv.org/abs/2611.36090v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "The Target Betrays the Trigger: Defending Multivariate Time-Series Forecasters Against Backdoor Attacks",
+      "url": "http://arxiv.org/abs/2611.36079v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Chibueze Peace Obioma, Youcheng Sun, Edoardo Manino",
+      "discuss": "http://arxiv.org/abs/2611.36079v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "From Source Bias to Target Evidence: Progressive Context Refinement for Vision-Language Models",
+      "url": "http://arxiv.org/abs/2611.36077v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Dingyu Zhang, Jiaxin Qi, Yan Cui",
+      "discuss": "http://arxiv.org/abs/2611.36077v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "RULix: A Synthetically Pretrained Foundation Model for Remaining Useful Life Prediction",
+      "url": "http://arxiv.org/abs/2611.36076v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Felix Saretzky, Andreas Pauly, Thomas Engel",
+      "discuss": "http://arxiv.org/abs/2611.36076v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Improved Regret in Adversarial MDPs via Model-Free Self-Normalized Policy Optimization",
+      "url": "http://arxiv.org/abs/2611.36067v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Orin Levy, Aviv Rosenberg, Alon Cohen",
+      "discuss": "http://arxiv.org/abs/2611.36067v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "pyconformal: Exact and Fast Conformal Prediction for Tabular Data and Time Series",
+      "url": "http://arxiv.org/abs/2611.36063v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Valery Manokhin",
+      "discuss": "http://arxiv.org/abs/2611.36063v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Simplicity is Enough: ReAct Agents for Prompt Optimization",
+      "url": "http://arxiv.org/abs/2611.36061v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Andrei Dumitrescu, Andrei C. Rusu, Adrian Catalin Badea",
+      "discuss": "http://arxiv.org/abs/2611.36061v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "CORE: Cayley-Parameterized Rotating Embeddings for Object Discovery",
+      "url": "http://arxiv.org/abs/2611.36056v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Despoina Touska, Pascal Cerfontaine",
+      "discuss": "http://arxiv.org/abs/2611.36056v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Aligned, yet distinct: Shared--Private Factorization of Multimodal Representations with Formal Guarantees",
+      "url": "http://arxiv.org/abs/2611.36054v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Huyen Vo, María Martínez-García, Jonas Fischer",
+      "discuss": "http://arxiv.org/abs/2611.36054v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Minimal Confidence Interval for heavy-tailed means",
+      "url": "http://arxiv.org/abs/2611.36050v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Abhik Rana, Sarvesh Ravichandran Iyer, Vikas Deep",
+      "discuss": "http://arxiv.org/abs/2611.36050v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "From Class-Centric to Joint Class-Property Modeling in CLIP-Based Continual Learning",
+      "url": "http://arxiv.org/abs/2611.36047v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Zhiming Xu, Huiyu Yi, Baile Xu",
+      "discuss": "http://arxiv.org/abs/2611.36047v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "A Masked Future Is Not a Hidden Future: Keeping MXFP8 Attention Causal",
+      "url": "http://arxiv.org/abs/2611.36044v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Pushkar Patel, Romit Jain, Tejesh Bhalla",
+      "discuss": "http://arxiv.org/abs/2611.36044v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Do Feature Attributions Need Generative Flows? A Theoretical and Empirical Reality Check",
+      "url": "http://arxiv.org/abs/2611.36030v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Emre Kavak, Christian Wachinger",
+      "discuss": "http://arxiv.org/abs/2611.36030v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Fisher-Rao Geodesic Attention: Spherical and Hyperbolic Attention from Information Geometry",
+      "url": "http://arxiv.org/abs/2611.36027v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Eduardo Quiñelen Rojas, Miguel Contreras Torrejon",
+      "discuss": "http://arxiv.org/abs/2611.36027v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Simple Endpoint Reward Finetuning",
+      "url": "http://arxiv.org/abs/2611.36026v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Romeo Passaro, Francesco M. Ruscio, Ishan Nath",
+      "discuss": "http://arxiv.org/abs/2611.36026v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Error-Guided Bellman Calibration for Semi-Offline Value Estimation",
+      "url": "http://arxiv.org/abs/2611.36021v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Tetsuro Morimura",
+      "discuss": "http://arxiv.org/abs/2611.36021v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Beyond Realism: Evaluating Generative Data Through Downstream Tasks and Distributional Diagnostics",
+      "url": "http://arxiv.org/abs/2611.36020v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Cosmina Simionescu, Fabrizio Costa",
+      "discuss": "http://arxiv.org/abs/2611.36020v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Principled Data Generation for MetaBBO via Active Task Selection",
+      "url": "http://arxiv.org/abs/2611.36019v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Rong-Xi Tan, Jia-Ting Li, Ming Chen",
+      "discuss": "http://arxiv.org/abs/2611.36019v1"
+    },
+    {
+      "source": "google-news",
+      "title": "智能物流、养老照护、工程施工……11项AI场景需求在中关村这场活动中集中对接 - 国际科技创新中心",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iYWZGY1g5RDF6QzFSbkZtTGtwZEtuME1Ic1FYSTR5dzlhSndWQ25GUHYzSm9IZnpRN2IwVnhrdEEwMWlSMU82QV9LYUF0ZXU3MlZDcG5xRk5wb2I4ZmFKOWF4WW5YYTdaeDI4NUQ5eWY?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iYWZGY1g5RDF6QzFSbkZtTGtwZEtuME1Ic1FYSTR5dzlhSndWQ25GUHYzSm9IZnpRN2IwVnhrdEEwMWlSMU82QV9LYUF0ZXU3MlZDcG5xRk5wb2I4ZmFKOWF4WW5YYTdaeDI4NUQ5eWY?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "关于发布新一代人工智能国家科技重大专项2027年度第一批公开项目申报指南的通知 - 中国教育在线",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1YzMyb2RnN2t5eFNqV0FiREZXRGpsSjRDMDVlbXFhOU9BMFQ1ZUhyQ1ItQkNoalZsU2VidGhSQktlc1k5ZDQzei1kRVozdVNMZ0FidkkyQkRkWWt3Nm15RnI4M01acTlETDRkNkxqWQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1YzMyb2RnN2t5eFNqV0FiREZXRGpsSjRDMDVlbXFhOU9BMFQ1ZUhyQ1ItQkNoalZsU2VidGhSQktlc1k5ZDQzei1kRVozdVNMZ0FidkkyQkRkWWt3Nm15RnI4M01acTlETDRkNkxqWQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "热门AI漫剧IP首登大银幕 加速影院转型步伐 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YTC1nUjMtN2stZ0hQaDFEbFN4d0dkajA4Y2tENVV5V1hlWDlmdzdLd2JVR2pkMVY5NnFkcmFqRHYtOGNxU1hjNzVFVDIwT1duLS04SDdvejZXTmR2OTlPWktJY2pwc3hLVzBmaWFwT2lrdWFiQlBtcldBdGI?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YTC1nUjMtN2stZ0hQaDFEbFN4d0dkajA4Y2tENVV5V1hlWDlmdzdLd2JVR2pkMVY5NnFkcmFqRHYtOGNxU1hjNzVFVDIwT1duLS04SDdvejZXTmR2OTlPWktJY2pwc3hLVzBmaWFwT2lrdWFiQlBtcldBdGI?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "从老厂房到AI社区 8个月长出十余家企业临河里“陪跑”出一条创新生态链_公告提示_首都之窗 - 北京市人民政府门户网站",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MLWFGUmNfOU5GZ2NtMDcwYXpTbl96U2FRNnpOdnpTaTNkVW5ZQ0dUWENtb1ZWa081bkJ2RlRSXzJGdXBmeXNtRzRhTDZaaG9lLVBxQkc5akdUcm9fbXIzR0NjY3pRc1g4WDdwczRQOTdJYWUyUHFhU0ZTRQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MLWFGUmNfOU5GZ2NtMDcwYXpTbl96U2FRNnpOdnpTaTNkVW5ZQ0dUWENtb1ZWa081bkJ2RlRSXzJGdXBmeXNtRzRhTDZaaG9lLVBxQkc5akdUcm9fbXIzR0NjY3pRc1g4WDdwczRQOTdJYWUyUHFhU0ZTRQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "人工智能点燃少年科技梦 - 央广网",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hR0xnaHF5OEdSNHRYclVjSndHb2RpOGZjc0k0LVFDSEstSnY2QmtRX2t3b1hKUmRPZVZpbnM5ajIzQ0luVkhRT3RJeXVITk9wcjhGT2RNVXQxNlNWTkwwNVN0SGh6M2p0R2dxRg?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hR0xnaHF5OEdSNHRYclVjSndHb2RpOGZjc0k0LVFDSEstSnY2QmtRX2t3b1hKUmRPZVZpbnM5ajIzQ0luVkhRT3RJeXVITk9wcjhGT2RNVXQxNlNWTkwwNVN0SGh6M2p0R2dxRg?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "高盛预计2027年经济不确定性增加 AI影响股市、就业等多方面 - 财新",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oSDJSekhER3BkUDQxUzl0Zm9ONE1Ha1dwTnl2SHdDZ1dJbV9naGViSkEwYVF6MnFnNUlxWTZUdWhoeWUtb1huelhjUmFXU2NONU16VDVXa09nb2JqTS1MRldn?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oSDJSekhER3BkUDQxUzl0Zm9ONE1Ha1dwTnl2SHdDZ1dJbV9naGViSkEwYVF6MnFnNUlxWTZUdWhoeWUtb1huelhjUmFXU2NONU16VDVXa09nb2JqTS1MRldn?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI时代，青年让文化遗产“活”起来 - 新华网客户端",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd3BWdi1ZTFQ1TFhod2JVTFFQaF9KZ0luY3FsRVFmMmpFT2tGblJscHcwbzkwWVVxcWhaRjhZLUgtVWZhWVFRVmFuS3VYWVNfUjlHOG5mNy1XZEZMcDhPWXRxTUlLSU9KNko5bm9UanpVSDN5QW9lV1l5SkJITkhyblpOOUVUNEpsZWZtQkVMNE9jak5fbVZWU2xB?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd3BWdi1ZTFQ1TFhod2JVTFFQaF9KZ0luY3FsRVFmMmpFT2tGblJscHcwbzkwWVVxcWhaRjhZLUgtVWZhWVFRVmFuS3VYWVNfUjlHOG5mNy1XZEZMcDhPWXRxTUlLSU9KNko5bm9UanpVSDN5QW9lV1l5SkJITkhyblpOOUVUNEpsZWZtQkVMNE9jak5fbVZWU2xB?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "东方财富蒋春雷：妙想Work，AI赋能金融一站式服务新范式 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96LUFhNy1GZk5FekJkX3ZlRU5lWU1ab0FlVUp0bEdrNjBranllUEl2eEJ4TU0ycjlteFhQZUpqc0VQNjlTSUlEOHIyZmpnWktBSXVlbXFZQU1yajU4S1R0ZjZQZzREZw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96LUFhNy1GZk5FekJkX3ZlRU5lWU1ab0FlVUp0bEdrNjBranllUEl2eEJ4TU0ycjlteFhQZUpqc0VQNjlTSUlEOHIyZmpnWktBSXVlbXFZQU1yajU4S1R0ZjZQZzREZw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "白宫高官，再为AI行情“撑腰” - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ3ViVy10QlJjWVFuUktNaVlreGtZSm9kX0VONi1nRlozZG5jbE01R0s3MUQ3ejl3WVJ0WDI4RUJ0am16WktzaUpWUjRUNno1LW1GSHgtNDNPdUxvMXhxRXNXaW94bW52Yk1uMEw0MXl4UHNPaEQ2UjM4WnJPZ1piME9ZU3MwbXppZ3hRNHBfQQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ3ViVy10QlJjWVFuUktNaVlreGtZSm9kX0VONi1nRlozZG5jbE01R0s3MUQ3ejl3WVJ0WDI4RUJ0am16WktzaUpWUjRUNno1LW1GSHgtNDNPdUxvMXhxRXNXaW94bW52Yk1uMEw0MXl4UHNPaEQ2UjM4WnJPZ1piME9ZU3MwbXppZ3hRNHBfQQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "韩国已故“满分学霸”涉嫌AI作弊 警方扣押手机展开调查 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xcVQwWjlieHhLNnY5XzVVR2l6UEk4eVl6RUpqZUctaG9vR0tIVlR5RFRkZ21HLUNCdFlrRFpCcUNUMnpUZzNTQ01lNkNPN0VtSDFIVm9WOWtCVmlYb3VLa2NnampCVzB2?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xcVQwWjlieHhLNnY5XzVVR2l6UEk4eVl6RUpqZUctaG9vR0tIVlR5RFRkZ21HLUNCdFlrRFpCcUNUMnpUZzNTQ01lNkNPN0VtSDFIVm9WOWtCVmlYb3VLa2NnampCVzB2?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "人民论坛网评| 以标准共建推动人工智能普惠发展_评论 - 人民论坛网",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zQUNNRnRmQ1QwTGtOVTJlY3Fza3JIQ0NCRG5yT1MtSmxFYkMtVHhmNHBKYTZSRE16Q3Q3bm5Ld2ZVeGVycmZMdEhocDdFRU12bWxtN0JUUlhfQQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zQUNNRnRmQ1QwTGtOVTJlY3Fza3JIQ0NCRG5yT1MtSmxFYkMtVHhmNHBKYTZSRE16Q3Q3bm5Ld2ZVeGVycmZMdEhocDdFRU12bWxtN0JUUlhfQQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "白玫：人工智能改变信用识别与信贷配置，信贷治理需兼顾风险识别质量、授信责任和金融稳定 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95MUYtd0Y4WkktVm5mcGp6V1pCeGZPeXZ0TFFKbzFwZkNnMTdMcUJpVmpsdzB6TnFNa2VTT3lYQ1dKSzA5QmtIQzd5SGc4c2wzaVZrMg?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95MUYtd0Y4WkktVm5mcGp6V1pCeGZPeXZ0TFFKbzFwZkNnMTdMcUJpVmpsdzB6TnFNa2VTT3lYQ1dKSzA5QmtIQzd5SGc4c2wzaVZrMg?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "国家能源局公布“人工智能+”能源试点项目清单 - 能源发展网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pSGRJWnNFblY5b2pHWndkczZPMHFsak1DY0MzWjZuQUt6YWhUQ3E0c1hoMkpzaUtyeTdNRlc0TXcyRm5tbTlfeUszUWdLVmw2QmJfeEQyM0tkbDFSYlZSeThmZ2RoVGVZ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pSGRJWnNFblY5b2pHWndkczZPMHFsak1DY0MzWjZuQUt6YWhUQ3E0c1hoMkpzaUtyeTdNRlc0TXcyRm5tbTlfeUszUWdLVmw2QmJfeEQyM0tkbDFSYlZSeThmZ2RoVGVZ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "山东广电传媒集团举办人工智能应用创新推广会 - 中广互联",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mSDExTVBYOUZPRnRQYVp3bTVNaTRCQTFGcnlBM1EtbDU0Q1ZwdUdYSGEzZWR1LXRpeldYaTRYRm9NUEdGNGxvcXNHRQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mSDExTVBYOUZPRnRQYVp3bTVNaTRCQTFGcnlBM1EtbDU0Q1ZwdUdYSGEzZWR1LXRpeldYaTRYRm9NUEdGNGxvcXNHRQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "中原工学院人工智能学院院长陈东义：深耕可穿戴近三十载，从“戴”到“穿”解锁人机增强新图景 - 新华网重庆",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1N1lieDZ1Umw1djB2YUxIY1pBdnM0MTMwZDVkMGJTczVyeEg0WU0xYWZJSlNLMjNwTWJxLXcycDktSVBRN2tfak5n?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1N1lieDZ1Umw1djB2YUxIY1pBdnM0MTMwZDVkMGJTczVyeEg0WU0xYWZJSlNLMjNwTWJxLXcycDktSVBRN2tfak5n?oc=5"
+    }
+  ]
+}
