@@ -1,0 +1,411 @@
+{
+  "date": "2026-12-02",
+  "fetchedAt": "2026-12-02T17:26:00.006Z",
+  "total": 50,
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "score": 376,
+      "comments": 516,
+      "discuss": "https://news.ycombinator.com/item?id=50729515"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "score": 269,
+      "comments": 230,
+      "discuss": "https://news.ycombinator.com/item?id=50727922"
+    },
+    {
+      "source": "hackernews",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "score": 132,
+      "comments": 111,
+      "discuss": "https://news.ycombinator.com/item?id=50729675"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI 'Prepping' for the Medium Term",
+      "url": "https://anil.recoil.org/notes/ai-prepping",
+      "score": 63,
+      "comments": 51,
+      "discuss": "https://news.ycombinator.com/item?id=50730923"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Regentis – A self-learning process mining model",
+      "url": "https://regentis.ai/",
+      "score": 7,
+      "comments": 4,
+      "discuss": "https://news.ycombinator.com/item?id=50731291"
+    },
+    {
+      "source": "hackernews",
+      "title": "You have to be disagreeable to use AI well",
+      "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+      "score": 6,
+      "comments": 4,
+      "discuss": "https://news.ycombinator.com/item?id=50730334"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Kuriko – AI-built internal tools in your cloud with SSO, RBAC and RLS",
+      "url": "https://github.com/UseKuriko/kuriko",
+      "score": 6,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50730064"
+    },
+    {
+      "source": "hackernews",
+      "title": "The heart of Starmind: Nvidia announces new computing platform for SpaceX AI",
+      "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
+      "score": 6,
+      "comments": 12,
+      "discuss": "https://news.ycombinator.com/item?id=50729310"
+    },
+    {
+      "source": "hackernews",
+      "title": "US parents sue Google to 'eliminate' Gemini AI technology from schools",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
+      "score": 5,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50729290"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Drawdy – A fast, extensible whiteboard for people and AI",
+      "url": "https://drawdy.io",
+      "score": 5,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50728873"
+    },
+    {
+      "source": "hackernews",
+      "title": "Gemini 4 Live and Gemini 4 Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "score": 4,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50732125"
+    },
+    {
+      "source": "hackernews",
+      "title": "We moved 1.7 TB off pgvector to our own Rust search engine",
+      "url": "https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector",
+      "score": 4,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50731995"
+    },
+    {
+      "source": "hackernews",
+      "title": "Bernie Sanders to declare AI a national emergency",
+      "url": "https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency",
+      "score": 4,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50731447"
+    },
+    {
+      "source": "hackernews",
+      "title": "Tau-Voice Teardown",
+      "url": "https://veris.ai/blog/tau-voice-is-an-unrealistic-benchmark",
+      "score": 4,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50730663"
+    },
+    {
+      "source": "arxiv",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "url": "http://arxiv.org/abs/2612.02456v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "John Lau, Ziheng Tan, Chenyu Lu",
+      "discuss": "http://arxiv.org/abs/2612.02456v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2612.02448v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Ruixiang Zhang",
+      "discuss": "http://arxiv.org/abs/2612.02448v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "WASD: Writing Agents Steer Dreams",
+      "url": "http://arxiv.org/abs/2612.02446v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Xi Lin, Zhixu Li, Wenqian Zhang",
+      "discuss": "http://arxiv.org/abs/2612.02446v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "url": "http://arxiv.org/abs/2612.02447v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Minkyeong Jeon, Seokju Cho, Eunju Yang",
+      "discuss": "http://arxiv.org/abs/2612.02447v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "url": "http://arxiv.org/abs/2612.02442v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Zezi Zeng, Yuke Zhao, Muzhao Tian",
+      "discuss": "http://arxiv.org/abs/2612.02442v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "url": "http://arxiv.org/abs/2612.02437v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Caroline Choi, Neil Band, Nick Rui",
+      "discuss": "http://arxiv.org/abs/2612.02437v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+      "url": "http://arxiv.org/abs/2612.02436v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Luis Leal",
+      "discuss": "http://arxiv.org/abs/2612.02436v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+      "url": "http://arxiv.org/abs/2612.02432v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Yanqing Liu, Letian Zhang, Huaxiu Yao",
+      "discuss": "http://arxiv.org/abs/2612.02432v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+      "url": "http://arxiv.org/abs/2612.02431v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Muzhao Tian, Anzhe Cheng, Zezi Zeng",
+      "discuss": "http://arxiv.org/abs/2612.02431v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+      "url": "http://arxiv.org/abs/2612.02428v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Xinye Li, Liuzhou Zhang, Te Sun",
+      "discuss": "http://arxiv.org/abs/2612.02428v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Circuit Search",
+      "url": "http://arxiv.org/abs/2612.02426v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Devroop Kar, Ryan Vogt, Travis Desell",
+      "discuss": "http://arxiv.org/abs/2612.02426v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+      "url": "http://arxiv.org/abs/2612.02425v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Prateek Humane, Supriyo Chakraborty, Atharv Naphade",
+      "discuss": "http://arxiv.org/abs/2612.02425v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+      "url": "http://arxiv.org/abs/2612.02421v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Xiaobo Chen, Yan Mo, Sihong He",
+      "discuss": "http://arxiv.org/abs/2612.02421v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "TextPredOpt: A Testbed for LLM Predict-then-Optimize with Textual Information",
+      "url": "http://arxiv.org/abs/2612.02419v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Tinghan Ye, Pascal Van Hentenryck",
+      "discuss": "http://arxiv.org/abs/2612.02419v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
+      "url": "http://arxiv.org/abs/2612.02409v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Maciej Besta, Robert Gerstenberger, Iris Zoder",
+      "discuss": "http://arxiv.org/abs/2612.02409v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry",
+      "url": "http://arxiv.org/abs/2612.02402v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Felix Baastad Berg, Ulrik Unneberg",
+      "discuss": "http://arxiv.org/abs/2612.02402v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Long-Term Risks of Risk-Based Allocation",
+      "url": "http://arxiv.org/abs/2612.02395v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Jivat Neet Kaur, Jane H. Lee, Manolis Zampetakis",
+      "discuss": "http://arxiv.org/abs/2612.02395v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Tagging Accuracy Analysis on Part-of-Speech Taggers",
+      "url": "http://arxiv.org/abs/2612.02391v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Semih Yumusak, Erdogan Dogdu, Halife Kodaz",
+      "discuss": "http://arxiv.org/abs/2612.02391v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations",
+      "url": "http://arxiv.org/abs/2612.02385v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Weiwei Gu, Prabin Kumar Rath, Prabhath Adireddi",
+      "discuss": "http://arxiv.org/abs/2612.02385v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Explainable Modeling of Picture Description Behavior with Vision-Language Alignment for Alzheimer's Detection",
+      "url": "http://arxiv.org/abs/2612.02381v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Lukas Mulzer, Tomás Arias-Vergara, Andreas Maier",
+      "discuss": "http://arxiv.org/abs/2612.02381v1"
+    },
+    {
+      "source": "google-news",
+      "title": "2026人工智能与产业数字化创新论坛在博鳌举行 共筑数智产业新生态 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSlV5bl9ZR0Q2dXp1Tkt4NS1oM0w0V3hYR05UTk9qWkEtNF9jR0pydmR0UVZIRW5oRzM1Uk5rQ05EVUJnU0JfUUdLSjIzZFkyUEE0eFo5dGRtU1BHbDZqSVdvMVVWWVRJRUhEZ2pqM1NOZGJDTHhTNElzV05SVG84R3M2QQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSlV5bl9ZR0Q2dXp1Tkt4NS1oM0w0V3hYR05UTk9qWkEtNF9jR0pydmR0UVZIRW5oRzM1Uk5rQ05EVUJnU0JfUUdLSjIzZFkyUEE0eFo5dGRtU1BHbDZqSVdvMVVWWVRJRUhEZ2pqM1NOZGJDTHhTNElzV05SVG84R3M2QQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "深瞳丨世界模型：AI通向物理现实的钥匙 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FRjB6dVpxVUlZMlFjT1VuSmItWFp6TElTQXdEU0o1V1dxYTNIT1RUTUNQWHQ3MTBNTHJicHgydE1vazJuWmRjclpsaTdiaWlsSlo2c19WVl9DR0dQdUNLbUFYMTlRWF9MLWE3enpIODI?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FRjB6dVpxVUlZMlFjT1VuSmItWFp6TElTQXdEU0o1V1dxYTNIT1RUTUNQWHQ3MTBNTHJicHgydE1vazJuWmRjclpsaTdiaWlsSlo2c19WVl9DR0dQdUNLbUFYMTlRWF9MLWE3enpIODI?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "追赶中美只剩12至18个月？欧盟AI蓝图遭群嘲 - 观察者网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lNFAyaG0wWmJVdWxQY1dUbUxRWTNBUUlvalBTaU5kWDlONjJ4bDBabUI4ZHUwQkJ6U1ViODNVTHJ3a29MaV94a1dfUnNCTnNhVHdkNDcyRlcwSGVCaVMwTEVBalFpcktmTUhXcnlLbGFsWEU?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lNFAyaG0wWmJVdWxQY1dUbUxRWTNBUUlvalBTaU5kWDlONjJ4bDBabUI4ZHUwQkJ6U1ViODNVTHJ3a29MaV94a1dfUnNCTnNhVHdkNDcyRlcwSGVCaVMwTEVBalFpcktmTUhXcnlLbGFsWEU?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "拟服务超2万家，人工智能赋能中小企业全国行启动 - 中国网",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54WW1ocnNQSkRpczNZMm9IS3BZQnUyN3g1ZjhMeXBHOHlHcndnVWhsdW9SVkFWcjFLZDJsamc3VVJqTXNZaU5aS2Mzbk01UUgyclJJYmsxT2Yyak9kNm5XcVY1STdNa2VXbDdOWHloaw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54WW1ocnNQSkRpczNZMm9IS3BZQnUyN3g1ZjhMeXBHOHlHcndnVWhsdW9SVkFWcjFLZDJsamc3VVJqTXNZaU5aS2Mzbk01UUgyclJJYmsxT2Yyak9kNm5XcVY1STdNa2VXbDdOWHloaw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "2026年南开大学“华为杯”AI应用创新大赛颁奖仪式举行 - 南开大学新闻网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01cmU2RHIxVGQ1bXlUZVhEV0Y1VGZqUzZJUGM0bGd0d0RoLW85cjlmcmxzeFYtWHUyakdINTROMzRfZXg3ZkdBOGxwMDV6dHpHTS1LcGlybTRqellldnY5TjItR09WOVMtX2hfVDBDUXJlZHM?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01cmU2RHIxVGQ1bXlUZVhEV0Y1VGZqUzZJUGM0bGd0d0RoLW85cjlmcmxzeFYtWHUyakdINTROMzRfZXg3ZkdBOGxwMDV6dHpHTS1LcGlybTRqellldnY5TjItR09WOVMtX2hfVDBDUXJlZHM?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "以赛促教智创未来——2026年南昌大学人工智能创新应用能力竞赛暨第二届劳动能力大赛决赛举行 - 南昌大学",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEaTBEdWFobE1lbE5wNVBrR2J6N1VWQzdONG9tSE5XMFlEcjJBNEZlVktkTEJic0t2QktuYmRSN3huVElNUUMzd2JpRVlGcXVBV1J0bEItdXFhUFd6MlhRbWJSbnRUdTByb0h4N3FwWjN1Z2s?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEaTBEdWFobE1lbE5wNVBrR2J6N1VWQzdONG9tSE5XMFlEcjJBNEZlVktkTEJic0t2QktuYmRSN3huVElNUUMzd2JpRVlGcXVBV1J0bEItdXFhUFd6MlhRbWJSbnRUdTByb0h4N3FwWjN1Z2s?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "“人工智能+”推动我国城市治理迈向数智化 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdDg2NWlwS2JUS01YeW9aekl2T1JKckFvblROMFJvOWRvU2ZwMGpMdDRZWUFxZGhFX0hpWWJZb3dtVlhXQjVPVmVaQWxwMEphakRRNWRnNjFTdjdRYkhzc19zM3ZLSUFkbkl0OVpRbG5Tc3hCT19BeWVQWlZjbWJYazh5dHBrTEhHSHZXWDhpWQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdDg2NWlwS2JUS01YeW9aekl2T1JKckFvblROMFJvOWRvU2ZwMGpMdDRZWUFxZGhFX0hpWWJZb3dtVlhXQjVPVmVaQWxwMEphakRRNWRnNjFTdjdRYkhzc19zM3ZLSUFkbkl0OVpRbG5Tc3hCT19BeWVQWlZjbWJYazh5dHBrTEhHSHZXWDhpWQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "香港演艺界研讨AI赋能影视行业发展 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15SWZ3U01WeW9qUjFEZEI2YzhuQnc1YmZpRHhIODZlZjAxcnVXcFZaRUUwQmNOZDlIejNMZ09ONWx6aGpRa1B3OUI0a1J4OXU5ZXZVRS1hQk1JM3hqVXE3MHBvRGFLOTJGNEE?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15SWZ3U01WeW9qUjFEZEI2YzhuQnc1YmZpRHhIODZlZjAxcnVXcFZaRUUwQmNOZDlIejNMZ09ONWx6aGpRa1B3OUI0a1J4OXU5ZXZVRS1hQk1JM3hqVXE3MHBvRGFLOTJGNEE?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI赋能教学提质 新工科重塑育人——天津科技大学人工智能学院顺利举办专题教学研讨会 - 天津科技大学",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iUElxNG0zTDRlSUJiNnNjTU5INUh2Tk13dVBJM2NqdzQ2Z0VMY1J4dzlsQ1JjUHREQ1VBcE1uYnFXbVZCZUEtRjRDZjB3c0lUSlRhOHktdmdsc2k1SXdlVlktZ2pNRHF4cnNTTDJHMnpUSTlrQnc?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iUElxNG0zTDRlSUJiNnNjTU5INUh2Tk13dVBJM2NqdzQ2Z0VMY1J4dzlsQ1JjUHREQ1VBcE1uYnFXbVZCZUEtRjRDZjB3c0lUSlRhOHktdmdsc2k1SXdlVlktZ2pNRHF4cnNTTDJHMnpUSTlrQnc?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "全球AI治理新闻No.56丨2026.11.24-2026.11.30 - 复旦发展研究院",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHVHhYU1dwd25lOGl2MmhxdWJlX3kyMlBfRUEzMVlXTE1LMlRqUzJPOEtIaE9wenJUSWVRWDJ5cDJ0UHVMMzk5SWlsTU1NMXZ3TkpTSFV5eFF2VTdQMzBWSmd5Wmw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHVHhYU1dwd25lOGl2MmhxdWJlX3kyMlBfRUEzMVlXTE1LMlRqUzJPOEtIaE9wenJUSWVRWDJ5cDJ0UHVMMzk5SWlsTU1NMXZ3TkpTSFV5eFF2VTdQMzBWSmd5Wmw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "第十七届创新发展论坛：AI赋能轨道交通科研与工程可视化 - 科学网—新闻",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IWV95WllNZ3R6Y2VYVUtnY1Q0UWViejdYQmdZaTF4Y3YxZmVFcTVjWTRUY1ZrV1l3SXE5M005Z0Q1TnQ2ZV8zeW1ubjFRLWU3TWJhaHA0ZWhqMHFieDlUVUlOT3VLUQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IWV95WllNZ3R6Y2VYVUtnY1Q0UWViejdYQmdZaTF4Y3YxZmVFcTVjWTRUY1ZrV1l3SXE5M005Z0Q1TnQ2ZV8zeW1ubjFRLWU3TWJhaHA0ZWhqMHFieDlUVUlOT3VLUQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "不止于引领：AI时代中国的全球角色｜读懂中国 - 广州日报新花城",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObzZVZXVuRUhuZEtfWjBiUldIUFBmdXJMQ19QYXlEamxnanNtMk1OQUNPNk5MMVBkb0JqeV81a3ZwX1RsbzFpTUt3ejVwNjQ5dWdEWmRIZGJZSUd0TS1yLUk0SVpQSjRqSXJUVzNKYjhIZWdtZXJnemplcmE0ZHFQSkp4bllBNi1mdUE?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObzZVZXVuRUhuZEtfWjBiUldIUFBmdXJMQ19QYXlEamxnanNtMk1OQUNPNk5MMVBkb0JqeV81a3ZwX1RsbzFpTUt3ejVwNjQ5dWdEWmRIZGJZSUd0TS1yLUk0SVpQSjRqSXJUVzNKYjhIZWdtZXJnemplcmE0ZHFQSkp4bllBNi1mdUE?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "全栈AI赋能千行百业 山东电信“6+1”智能化平台体系绘就数字齐鲁新图景 - 中国日报网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSa0tXOG1PbDR4bGVwanBYUHE1QkEzcXdwb0Q0Tnh2UEZoaEkzd1Y0bU5DNTM0TkFWMXB3LXE0MWlPX2dsakxqR1c3eFVvNDBoRUNPWGV4UTVNM2xyWDlaMkIzY2w4SlFHbmw0c0VNRVRTbkh6ZThUNlZhTWM?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSa0tXOG1PbDR4bGVwanBYUHE1QkEzcXdwb0Q0Tnh2UEZoaEkzd1Y0bU5DNTM0TkFWMXB3LXE0MWlPX2dsakxqR1c3eFVvNDBoRUNPWGV4UTVNM2xyWDlaMkIzY2w4SlFHbmw0c0VNRVRTbkh6ZThUNlZhTWM?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "国医大师李佃贵：AI赋能中医药 守正向善护民生 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EN1IwcHM3QVhzQTZZcF93OUV3NGNfMy1rczNheENCLW5OOWFQMEs5RkZPYlNHZ0lvNjZicmJsUng4aF91SFoxRnk4RkN0RlpETXhmUG84OEM2RXhpOU9QeU1jSm5od28xM2RveHU5ZUFmN0hvd3N2NkZUUjZ1Q1U?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EN1IwcHM3QVhzQTZZcF93OUV3NGNfMy1rczNheENCLW5OOWFQMEs5RkZPYlNHZ0lvNjZicmJsUng4aF91SFoxRnk4RkN0RlpETXhmUG84OEM2RXhpOU9QeU1jSm5od28xM2RveHU5ZUFmN0hvd3N2NkZUUjZ1Q1U?oc=5"
+    }
+  ]
+}
