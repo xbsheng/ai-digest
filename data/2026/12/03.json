@@ -1,0 +1,427 @@
+{
+  "date": "2026-12-03",
+  "fetchedAt": "2026-12-03T21:31:39.993Z",
+  "total": 50,
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "score": 336,
+      "comments": 111,
+      "discuss": "https://news.ycombinator.com/item?id=50747624"
+    },
+    {
+      "source": "hackernews",
+      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "score": 86,
+      "comments": 74,
+      "discuss": "https://news.ycombinator.com/item?id=50749819"
+    },
+    {
+      "source": "hackernews",
+      "title": "Flux 3.1 Image",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "score": 45,
+      "comments": 7,
+      "discuss": "https://news.ycombinator.com/item?id=50750293"
+    },
+    {
+      "source": "hackernews",
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "score": 16,
+      "comments": 3,
+      "discuss": "https://news.ycombinator.com/item?id=50752383"
+    },
+    {
+      "source": "hackernews",
+      "title": "Frontier AI has found a classical attack on elliptic curve discrete log",
+      "url": "https://twitter.com/drakefjustin/status/2128545577956782355",
+      "score": 16,
+      "comments": 5,
+      "discuss": "https://news.ycombinator.com/item?id=50750600"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: What would happen if AI companys monetize their math research?",
+      "url": "https://news.ycombinator.com/item?id=50749677",
+      "score": 13,
+      "comments": 4,
+      "discuss": "https://news.ycombinator.com/item?id=50749677"
+    },
+    {
+      "source": "hackernews",
+      "title": "World's largest wildlife crossing–over California Highway 101–opened yesterday",
+      "url": "https://www.washingtonpost.com/nation/2026/12/02/worlds-largest-wildlife-crossing-aims-improve-dating-lives-cougars/",
+      "score": 13,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50748654"
+    },
+    {
+      "source": "hackernews",
+      "title": "Bitcoin drops to 2 year low after NSA warns AI discoveries threaten cryptography",
+      "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography",
+      "score": 11,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50749931"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Free PDF road maps of all of the US, Canada, and Mexico in 3.6 GB",
+      "url": "https://ourcommonknowledge.com",
+      "score": 9,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50747123"
+    },
+    {
+      "source": "hackernews",
+      "title": "Sans AI is a font to use on websites that AI crawlers can't read",
+      "url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai",
+      "score": 8,
+      "comments": 3,
+      "discuss": "https://news.ycombinator.com/item?id=50747664"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: What are you using for an IDE these days?",
+      "url": "https://news.ycombinator.com/item?id=50752017",
+      "score": 6,
+      "comments": 5,
+      "discuss": "https://news.ycombinator.com/item?id=50752017"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Why Aren't You Vibecoding?",
+      "url": "https://news.ycombinator.com/item?id=50750281",
+      "score": 6,
+      "comments": 25,
+      "discuss": "https://news.ycombinator.com/item?id=50750281"
+    },
+    {
+      "source": "hackernews",
+      "title": "Try Pillowfort, an experimental game creation tool built with game creators",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+      "score": 6,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50750172"
+    },
+    {
+      "source": "hackernews",
+      "title": "MedGemma 2: Our most capable open model for health AI developers",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "score": 6,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50749334"
+    },
+    {
+      "source": "hackernews",
+      "title": "'No longer a drill': OpenAI, Anthropic and Microsoft call for urgent switch",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+      "score": 6,
+      "comments": 3,
+      "discuss": "https://news.ycombinator.com/item?id=50748968"
+    },
+    {
+      "source": "arxiv",
+      "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+      "url": "http://arxiv.org/abs/2612.04361v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Qixin Xiao, Zhengjie Xu, Ye Li",
+      "discuss": "http://arxiv.org/abs/2612.04361v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "url": "http://arxiv.org/abs/2612.04357v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Hyunseo Yang, Byungwoo Jeon, Jinheon Baek",
+      "discuss": "http://arxiv.org/abs/2612.04357v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+      "url": "http://arxiv.org/abs/2612.04353v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Hongbo Chen, Zihao Ren",
+      "discuss": "http://arxiv.org/abs/2612.04353v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+      "url": "http://arxiv.org/abs/2612.04348v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Adolfo Gonzalez, Victor Parada",
+      "discuss": "http://arxiv.org/abs/2612.04348v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "url": "http://arxiv.org/abs/2612.04338v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Shwetha Ram, Fabian Caba Heilbron, Pankaj Nathani",
+      "discuss": "http://arxiv.org/abs/2612.04338v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+      "url": "http://arxiv.org/abs/2612.04336v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Sounak Banerjee, Deepak Edakkattil Gopinath, Bonnie Yang",
+      "discuss": "http://arxiv.org/abs/2612.04336v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+      "url": "http://arxiv.org/abs/2612.04328v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Suyu Ye, Yash Jangir, Tianmin Shu",
+      "discuss": "http://arxiv.org/abs/2612.04328v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+      "url": "http://arxiv.org/abs/2612.04327v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Shubham Sanjeev Kolhe, Jie Fu",
+      "discuss": "http://arxiv.org/abs/2612.04327v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
+      "url": "http://arxiv.org/abs/2612.04324v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Guangyuan Dong, Xuanbo Su, Yufei Luo",
+      "discuss": "http://arxiv.org/abs/2612.04324v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+      "url": "http://arxiv.org/abs/2612.04323v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Teun van der Weij, Paul M. Schindler, Joschka Braun",
+      "discuss": "http://arxiv.org/abs/2612.04323v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
+      "url": "http://arxiv.org/abs/2612.04322v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Jekaterina Novikova, Lovedeep Gondara, Sagarika Suresh",
+      "discuss": "http://arxiv.org/abs/2612.04322v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
+      "url": "http://arxiv.org/abs/2612.04321v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Yihao Qiao, Sihao Hu",
+      "discuss": "http://arxiv.org/abs/2612.04321v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Generative Curriculum Learning",
+      "url": "http://arxiv.org/abs/2612.04319v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Animesh Jha, Karthik Mohan, Haakon Mongstad",
+      "discuss": "http://arxiv.org/abs/2612.04319v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "AeroPartBench: Error Dilution and Cancellation in the Evaluation of Neural Aerodynamics",
+      "url": "http://arxiv.org/abs/2612.04313v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Peiyu Zang, Chenheng Xu, Yixin Zhu",
+      "discuss": "http://arxiv.org/abs/2612.04313v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind",
+      "url": "http://arxiv.org/abs/2612.04312v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Mauricio Manhaes, Christine Miller, Nicholas Schroeder",
+      "discuss": "http://arxiv.org/abs/2612.04312v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Grab, Drop, Glue: Formalizing Deep Learning's Data Flows",
+      "url": "http://arxiv.org/abs/2612.04311v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Vincent Abbott, Gioele Zardini",
+      "discuss": "http://arxiv.org/abs/2612.04311v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+      "url": "http://arxiv.org/abs/2612.04309v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Md Touhidul Islam, Khan Thamid Hasan, Md Shah Imran Shovon",
+      "discuss": "http://arxiv.org/abs/2612.04309v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
+      "url": "http://arxiv.org/abs/2612.04304v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Saar Shoer, Etowah Adams, Robert Steele",
+      "discuss": "http://arxiv.org/abs/2612.04304v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+      "url": "http://arxiv.org/abs/2612.04294v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Swapnil Gandhi, Christos Kozyrakis",
+      "discuss": "http://arxiv.org/abs/2612.04294v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Cost-Dependent Decision Thresholds for Blocking Suspicious Transactions with Machine Learning",
+      "url": "http://arxiv.org/abs/2612.04292v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Milton Alejandro Cuervo Ramirez, Oswald David Gutierrez Cortina, Diego Alejandro Rendon Suaza",
+      "discuss": "http://arxiv.org/abs/2612.04292v1"
+    },
+    {
+      "source": "google-news",
+      "title": "多国学者聚港研讨人机共生时代AI全球治理 - 国务院港澳事务办公室",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWblBlU0sxVHZldFFMSUVhTDVnTEp6MEVNbVo3RjRXOE84dFRtaVRwZFdXZEpFMnJabjNjaE1tZUVPQ2pRUVNjRzNET19BTnY3Uks2QkhDVFhuV2lwdUhZU3g0VVowUTNra2lveVVDMkNpcmNJQzZVdUZn?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWblBlU0sxVHZldFFMSUVhTDVnTEp6MEVNbVo3RjRXOE84dFRtaVRwZFdXZEpFMnJabjNjaE1tZUVPQ2pRUVNjRzNET19BTnY3Uks2QkhDVFhuV2lwdUhZU3g0VVowUTNra2lveVVDMkNpcmNJQzZVdUZn?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "央行将稳妥推进人工智能在金融领域应用 - 北京商报",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91dm9JYkQ0VHRfczZTckRFSGo4QmZqU1R3aE41ckZyZDZIa0dnUjRSTENIN3RDZTlrV3pxMkdiWmxnVmFZanl5YzYta25uU2ZjS1Y5cU81bXk0YkVjS0E?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91dm9JYkQ0VHRfczZTckRFSGo4QmZqU1R3aE41ckZyZDZIa0dnUjRSTENIN3RDZTlrV3pxMkdiWmxnVmFZanl5YzYta25uU2ZjS1Y5cU81bXk0YkVjS0E?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI能筛出更多靶向治疗适用患者 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KSjZmMDBKdmtrOGRtWS1sWlFGcGY2eWt5NGFVaHZLMGpCOTRLZFczRVAwdC1KMG9NOU9DM1ZFS2tjcU9PNVRyTERzQVFVLWVFczJWNVY3Z3BETjQ5Yy1wQWJ1SG8zWWhnaVBxUnhsU1A?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KSjZmMDBKdmtrOGRtWS1sWlFGcGY2eWt5NGFVaHZLMGpCOTRLZFczRVAwdC1KMG9NOU9DM1ZFS2tjcU9PNVRyTERzQVFVLWVFczJWNVY3Z3BETjQ5Yy1wQWJ1SG8zWWhnaVBxUnhsU1A?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "大型科技公司对人工智能加密发出警告，令中东的数字化雄心壮志敲响警钟。 - Al-Monitor",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WVVVOclhWeVdsTDNzZlYxN3REV0E5aGtXZ1pvX0hsSm5XT2k1bUxYMHh1UVU0eFdGa3l1NFFzd0lUbEFfUDlmTV9pdVdpd1pxcklGMklZajJFTHhWaE9aWXozd2Q?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WVVVOclhWeVdsTDNzZlYxN3REV0E5aGtXZ1pvX0hsSm5XT2k1bUxYMHh1UVU0eFdGa3l1NFFzd0lUbEFfUDlmTV9pdVdpd1pxcklGMklZajJFTHhWaE9aWXozd2Q?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "工业和信息化部：推动AI领域“小巨人”企业突破1000家 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZUNEZ3ZqM2RleGJBbWtRbDl3aU9URHRxT3Zpckd4VGNQcjVWcFJrNi1sSnJmM3VoNUhhdnlFZHJhXzVIN1JNcEJ1T3N1T1Jsd3prdlljc3ctQkY2QzQxR2hpUnFBOHJkUnAzQTJRTW9nRmpjSzhMd0FPTjBobzA2QndEQzAwVERLOHE2N0owbw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZUNEZ3ZqM2RleGJBbWtRbDl3aU9URHRxT3Zpckd4VGNQcjVWcFJrNi1sSnJmM3VoNUhhdnlFZHJhXzVIN1JNcEJ1T3N1T1Jsd3prdlljc3ctQkY2QzQxR2hpUnFBOHJkUnAzQTJRTW9nRmpjSzhMd0FPTjBobzA2QndEQzAwVERLOHE2N0owbw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "亿万富豪投资风向曝光：押注AI“卖铲人” 亚洲吸引力上升 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9vRzRVSmR4WUI4Ym91MjNJQktoejVGMUo0Mmg0b0YzU1QwZHNkYnYtTzh4a2hyZjZyZ09ITlBhSDhnSTF4S3R6Mg?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9vRzRVSmR4WUI4Ym91MjNJQktoejVGMUo0Mmg0b0YzU1QwZHNkYnYtTzh4a2hyZjZyZ09ITlBhSDhnSTF4S3R6Mg?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI赋能义乌外贸再爆单 - 求是",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQUmFDbk1EUWNvVllpRm02VkdUWWJPejM3d0V1YTVGS2gxNlY3Rjl0QndEQkV1SEtlY29yQXYzT09BbkgxMnF1N3BqTTdTUGhydE5aMjFNN2N2LThFc1JvRXl3UWlYT25VYVk0S29TT2xoUUZ4SGt4d0xGYUU?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQUmFDbk1EUWNvVllpRm02VkdUWWJPejM3d0V1YTVGS2gxNlY3Rjl0QndEQkV1SEtlY29yQXYzT09BbkgxMnF1N3BqTTdTUGhydE5aMjFNN2N2LThFc1JvRXl3UWlYT25VYVk0S29TT2xoUUZ4SGt4d0xGYUU?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "中山东区赴深圳招商，揽下6个人工智能和机器人项目 - 中山网",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQ2FPTWhIU01YU3JTMkQwYm5Kck5YSUxEYWl5Ml9YVDV1bUxlcUdZRnJMZkY3LS1jaUZNQzd1YXpFaFJZbzBrb0Jkak1EbFR0ZUxkMVM4VThmbnRQcGtTakpzbFhWbllrQ2ZvNGNFUQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQ2FPTWhIU01YU3JTMkQwYm5Kck5YSUxEYWl5Ml9YVDV1bUxlcUdZRnJMZkY3LS1jaUZNQzd1YXpFaFJZbzBrb0Jkak1EbFR0ZUxkMVM4VThmbnRQcGtTakpzbFhWbllrQ2ZvNGNFUQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "2026（第二届）“人工智能+”产业生态大会在京举行 - 人民网财经",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5MDhkbU4xT0xwUnJPSVY2ZTZGX014UURlTmJwMHR5V2ViRk44MllJdWNhUGtsR3o1dFVCYURJWnptQWNqc3M3Y200eUZKNGlieVNYc2ExSVYybk5HdmVpVExIS3JYWS1ZNHBwNFNR?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5MDhkbU4xT0xwUnJPSVY2ZTZGX014UURlTmJwMHR5V2ViRk44MllJdWNhUGtsR3o1dFVCYURJWnptQWNqc3M3Y200eUZKNGlieVNYc2ExSVYybk5HdmVpVExIS3JYWS1ZNHBwNFNR?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "工信部组织开展“智赋万企”人工智能赋能中小企业全国行活动 - 安全内参",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0WWtEUVJzY202dWxZSUt1a2JIRUhqb1dKLTNzNnIzV2Q0Rk1KaDJxRlF6YmdVbTUzS2ppX2xJaDR5bktHRzlOWElENTFtdw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0WWtEUVJzY202dWxZSUt1a2JIRUhqb1dKLTNzNnIzV2Q0Rk1KaDJxRlF6YmdVbTUzS2ppX2xJaDR5bktHRzlOWElENTFtdw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "中国人民银行：进一步完善人工智能企业融资支持体系 - zqrb.cn",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53TkNteWRKdm5YcHNRTWV2MVdaWVhGWkl4ZUdmamk1NDJKYlhvQXYyNzVHNEVrdmJnSU5YUVU5aHlCWFZTZkJaVk5NaUx1ZW1WN1JNOGRuT3F6TGk5ZVVWeXJ2WEVQSUpDU19hM3BNZUV0X0JyeVBfeWhwNlU?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53TkNteWRKdm5YcHNRTWV2MVdaWVhGWkl4ZUdmamk1NDJKYlhvQXYyNzVHNEVrdmJnSU5YUVU5aHlCWFZTZkJaVk5NaUx1ZW1WN1JNOGRuT3F6TGk5ZVVWeXJ2WEVQSUpDU19hM3BNZUV0X0JyeVBfeWhwNlU?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "腾讯云姚一兆：推动AI从技术突破走向产业纵深 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT29rdnJHLU1LZkE5TXVYdlRqQ2d1VjZVd0ZyalhDbUJsM09XanR4eWh0dFZfRldBaHJjcVdFcnBPQlYwcDdmUUdmZ1RVeFNYbGlZNmNFVFh4bG1qbE44Q21VOWRwYlRHdnB2dXptN2FfNFpYMWc0NmRQU3hDRXhDblFVYw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT29rdnJHLU1LZkE5TXVYdlRqQ2d1VjZVd0ZyalhDbUJsM09XanR4eWh0dFZfRldBaHJjcVdFcnBPQlYwcDdmUUdmZ1RVeFNYbGlZNmNFVFh4bG1qbE44Q21VOWRwYlRHdnB2dXptN2FfNFpYMWc0NmRQU3hDRXhDblFVYw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI离我们究竟有多远？兰州大学人工智能学院把一堂科普课送进榆中一中 - 兰州大学新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40UDc4Mi1KcEdaXzBZS0VtOHZVTHlhN0hKMkhoZnc2WGxqYmFfUnZDWlNOV05GTVNaMS1sTl9uWHpuU25FVVdHcW9LUm9MYlA0RjZCcHN1UDU?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40UDc4Mi1KcEdaXzBZS0VtOHZVTHlhN0hKMkhoZnc2WGxqYmFfUnZDWlNOV05GTVNaMS1sTl9uWHpuU25FVVdHcW9LUm9MYlA0RjZCcHN1UDU?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "云计算大厂物理AI布局公开！自研AI芯片被世界模型用上，超百万台机器人部署经验开放 - 智东西",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5UUHRSWTdzX05UM2NKeG9oaEZsS3FvQ21xQXppby02MTZRVU5NMjJOXzgzbVBRVF9ibzBhWGhlcnNHb1FZa1NuXw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5UUHRSWTdzX05UM2NKeG9oaEZsS3FvQ21xQXppby02MTZRVU5NMjJOXzgzbVBRVF9ibzBhWGhlcnNHb1FZa1NuXw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "京东入局个人AI助手 - 国际科技创新中心",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtczBHSkZyVnpuX2hLNE5GZmlGWXk1TEVKSlpHWFlRX3dfdVZLRXhtSkNNVzlnMzI4R1duUk5BWm9xY0tHU3Rib3lScTZ3TnFXcGM5bEw4MFhwUEg1Qk1YMjBVdzlwS19RTE5RQVpPR3E?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtczBHSkZyVnpuX2hLNE5GZmlGWXk1TEVKSlpHWFlRX3dfdVZLRXhtSkNNVzlnMzI4R1duUk5BWm9xY0tHU3Rib3lScTZ3TnFXcGM5bEw4MFhwUEg1Qk1YMjBVdzlwS19RTE5RQVpPR3E?oc=5"
+    }
+  ]
+}
