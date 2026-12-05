@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-05",
+  "fetchedAt": "2026-12-05T03:38:16.419Z",
+  "total": 50,
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Who is accountable for the acts of AI systems?",
+      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+      "score": 47,
+      "comments": 63,
+      "discuss": "https://news.ycombinator.com/item?id=50765531"
+    },
+    {
+      "source": "hackernews",
+      "title": "Minimax M4 Benchmarks on Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/minimax-m4",
+      "score": 46,
+      "comments": 19,
+      "discuss": "https://news.ycombinator.com/item?id=50766453"
+    },
+    {
+      "source": "hackernews",
+      "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "score": 46,
+      "comments": 29,
+      "discuss": "https://news.ycombinator.com/item?id=50765013"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://offlaneai.com/",
+      "score": 29,
+      "comments": 10,
+      "discuss": "https://news.ycombinator.com/item?id=50766754"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI may not be a bubble. But the way we're financing it might be",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
+      "score": 25,
+      "comments": 7,
+      "discuss": "https://news.ycombinator.com/item?id=50766296"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+      "url": "https://superdurable.io/",
+      "score": 13,
+      "comments": 9,
+      "discuss": "https://news.ycombinator.com/item?id=50767278"
+    },
+    {
+      "source": "hackernews",
+      "title": "Port your codebase to Rust with AI coding agents",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "score": 10,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50767806"
+    },
+    {
+      "source": "hackernews",
+      "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+      "score": 9,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50767190"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+      "score": 7,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50764484"
+    },
+    {
+      "source": "hackernews",
+      "title": "Martin Shkreli Claims OpenAI Has Disclosed a P=BQP Result to US Intelligence",
+      "url": "https://officechai.com/ai/martin-shkreli-claims-openai-has-disclosed-a-pbqp-result-to-us-intelligence-says-p-256-curve-has-a-practical-break/",
+      "score": 6,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50768192"
+    },
+    {
+      "source": "hackernews",
+      "title": "What do teachers do that AI tutors cannot?",
+      "url": "https://punyamishra.com/2026/12/04/what-do-teachers-do-that-ai-tutors-cannot/",
+      "score": 6,
+      "comments": 5,
+      "discuss": "https://news.ycombinator.com/item?id=50766177"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Can AI agents secretly play chess?",
+      "url": "https://infotheorylab.github.io/Covert_Chess/",
+      "score": 6,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50765872"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Is building a SaaS business still worth it?",
+      "url": "https://news.ycombinator.com/item?id=50765512",
+      "score": 6,
+      "comments": 8,
+      "discuss": "https://news.ycombinator.com/item?id=50765512"
+    },
+    {
+      "source": "hackernews",
+      "title": "If Character.AI is sold, who protects the private chats of its global users?",
+      "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/",
+      "score": 6,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50765009"
+    },
+    {
+      "source": "hackernews",
+      "title": "Claude Coke: Would AI agents buy cocaine from the dark web?",
+      "url": "https://x.com/gaborhollbeck/status/2128920442702590252?a=VTPRSBuTs1AXvj9RhPQ&s=20",
+      "score": 5,
+      "comments": 4,
+      "discuss": "https://news.ycombinator.com/item?id=50766825"
+    },
+    {
+      "source": "google-news",
+      "title": "人工智能打开中国中亚合作新空间 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iVmhoX2VwMGRKV2hHQ2VPckxLRC16eGwzWS1pb2hYZkhRcDZiNkxfZUVQRGRkQXBrU29QQ0FwbDNSdHA2c19IdEoyTW9GYUx1V0ZtUS1YQlZRV0ExRWRaZUxJTU4zUVduVjZBOVY3Tml4c1JrRXhBd1dIc1Y4bWc?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iVmhoX2VwMGRKV2hHQ2VPckxLRC16eGwzWS1pb2hYZkhRcDZiNkxfZUVQRGRkQXBrU29QQ0FwbDNSdHA2c19IdEoyTW9GYUx1V0ZtUS1YQlZRV0ExRWRaZUxJTU4zUVduVjZBOVY3Tml4c1JrRXhBd1dIc1Y4bWc?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "特朗普力挺黄仁勋留任英伟达 白宫同步推进AI监管 - 美国之音",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSk0ySXlWOVNZdFBXcnhZWFViUzgxN0FwUTlzdjZqRWRHUjhDTnV2Z0p4N0o1eVdlaEFCa0t6OWREcERyS3ZGNVdiVTRpOFRFdVE4Y2lTSk5iUXRIX2FBa1RCTE84RDE3cXpnM2padmJ0ck9KUlZnTEdhUUVteVd3enNCNV9UUGvSAYcBQVVfeXFMTUpNMkl5VjlTWXRQV3J4WVhVYlM4MTdBcFE5c3Y2akVkR1I4Q051dmdKeDdKNXlXZWhBQmtLejlkRHBEckt2RjVXYlU0aThURXVROGNpU0pOYlF0SF9hQWtUQkxPOEQxN3F6ZzNqWnZidHJPSlJWZ0xHYVFFbXlXd3pzQjVfVFBr?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSk0ySXlWOVNZdFBXcnhZWFViUzgxN0FwUTlzdjZqRWRHUjhDTnV2Z0p4N0o1eVdlaEFCa0t6OWREcERyS3ZGNVdiVTRpOFRFdVE4Y2lTSk5iUXRIX2FBa1RCTE84RDE3cXpnM2padmJ0ck9KUlZnTEdhUUVteVd3enNCNV9UUGvSAYcBQVVfeXFMTUpNMkl5VjlTWXRQV3J4WVhVYlM4MTdBcFE5c3Y2akVkR1I4Q051dmdKeDdKNXlXZWhBQmtLejlkRHBEckt2RjVXYlU0aThURXVROGNpU0pOYlF0SF9hQWtUQkxPOEQxN3F6ZzNqWnZidHJPSlJWZ0xHYVFFbXlXd3pzQjVfVFBr?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "从一片田到一块化石，南宁AI“出海”解锁新场景 - 广西新闻网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YZFJEN2Jod01BeXd6UjRjaXJzRWJwSHM3VEJBOFdDWnpHdXJ0UkN0Y3dNV1I3dkVlZW5LVlEwZkpGanVnRFJNb0QtQ2FROFQ3QVhsMHU2OERVcW9pWVlXaF9YTHhqOHkzYTNWWXJuZVJHRVRuWDFReUVWRzFkdFk?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YZFJEN2Jod01BeXd6UjRjaXJzRWJwSHM3VEJBOFdDWnpHdXJ0UkN0Y3dNV1I3dkVlZW5LVlEwZkpGanVnRFJNb0QtQ2FROFQ3QVhsMHU2OERVcW9pWVlXaF9YTHhqOHkzYTNWWXJuZVJHRVRuWDFReUVWRzFkdFk?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI抛售潮席卷华尔街 金价大幅反弹比特币失守5万美元 | 环球市场 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zal9EcVRrVmV3VDgzYkJJSm5ROGFsN0RQR00yb2lodzdHMXctMjhobWdfZEVFOXhSRV94OXhwYk13ZWJnOWVTMw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zal9EcVRrVmV3VDgzYkJJSm5ROGFsN0RQR00yb2lodzdHMXctMjhobWdfZEVFOXhSRV94OXhwYk13ZWJnOWVTMw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "北京丰台这场创新大赛，AI与专业投资人一起说了算 - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BanlhV3ZSVDBRa05WTldtbDl4ZEtRb0lnYlBUT1JTWFQ0b1pDY0ZHb3R0WXFDTG5XTGhTX0dUcThkaHBsaVJfUnB2MW1Zbzc4OWhJRmZMWElnNk5VbjZxTzZsUkt3d0NoRUdEaTlJWUI3dw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BanlhV3ZSVDBRa05WTldtbDl4ZEtRb0lnYlBUT1JTWFQ0b1pDY0ZHb3R0WXFDTG5XTGhTX0dUcThkaHBsaVJfUnB2MW1Zbzc4OWhJRmZMWElnNk5VbjZxTzZsUkt3d0NoRUdEaTlJWUI3dw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "百型智能韩美：出海企业避免AI单点应用，相信AI长期价值 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa24wbUxSZEM5cm9LYWJyUk1vdnlFdXZncXpsbUs0QmtibmlicTRVZkdDaXUxcnhidG9VaU0yREpIN1JjY3M2dWxaSFp6ZFpUWVpfSVliZVlOWjIzNTg4TDdqVDRWTkxUV2h0NTZSUlc5VmpiOFM0ZWRPVHF1ajdhVmN2LVFUVlJjcTVoVExnTQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa24wbUxSZEM5cm9LYWJyUk1vdnlFdXZncXpsbUs0QmtibmlicTRVZkdDaXUxcnhidG9VaU0yREpIN1JjY3M2dWxaSFp6ZFpUWVpfSVliZVlOWjIzNTg4TDdqVDRWTkxUV2h0NTZSUlc5VmpiOFM0ZWRPVHF1ajdhVmN2LVFUVlJjcTVoVExnTQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "全球油气领域人工智能应用提速 迈入规模化商用新阶段 - 华龙网",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lOVFtY01Wcm1hdTlFX2tCQlIzM0ZCV1VZLVYteXZnbC05ZWUyNnZkd0Uybl9id1dLLWM3U050SDROdXNKY1pUU1Y0azdUaFQzUVhvTFdjY3RQM3o1MzlCcnpsbUFkZVoxVmRv?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lOVFtY01Wcm1hdTlFX2tCQlIzM0ZCV1VZLVYteXZnbC05ZWUyNnZkd0Uybl9id1dLLWM3U050SDROdXNKY1pUU1Y0azdUaFQzUVhvTFdjY3RQM3o1MzlCcnpsbUFkZVoxVmRv?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？ - InfoQ.cn",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtQTFUWHY5RHJhUGRBLU1HVjBjNUNiUXQxeFBGRUlrVUQyM1RSQTFYYThGU2txOG1GTlZ4VjlBdVVtRzVHUFBwVXQ2TVd2UVBiUHBXMHF6SHpuTXdBMmc?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtQTFUWHY5RHJhUGRBLU1HVjBjNUNiUXQxeFBGRUlrVUQyM1RSQTFYYThGU2txOG1GTlZ4VjlBdVVtRzVHUFBwVXQ2TVd2UVBiUHBXMHF6SHpuTXdBMmc?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "跨年迎新消费季开场，AI新场景与冬日市集共燃跨年消费 - 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UVjJxYV9jOEExRkNROUJNUVhKcnZKNUIwUXpFanAyRFJHOWFDeHN3M2l2OXNnWHowN0lkRlJMcnAxdHdfX0Y3NEdyQXR0RXktVS00T1FmQWtxZw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UVjJxYV9jOEExRkNROUJNUVhKcnZKNUIwUXpFanAyRFJHOWFDeHN3M2l2OXNnWHowN0lkRlJMcnAxdHdfX0Y3NEdyQXR0RXktVS00T1FmQWtxZw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "豆包开始卖AI同事：字节想让AI真正进入企业 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LZEVDU2FKcnpEQkVPMnBzV3RlYXVjQzRaeWlDWHItNkZtekxHRDlnRFVPSWRwWTMxb0Z4N203dnZpNUpYZVItZmRaNGhaTldoemNmeDJXdVdXQ0pHTE40Ng?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LZEVDU2FKcnpEQkVPMnBzV3RlYXVjQzRaeWlDWHItNkZtekxHRDlnRFVPSWRwWTMxb0Z4N203dnZpNUpYZVItZmRaNGhaTldoemNmeDJXdVdXQ0pHTE40Ng?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "用了 AI 之后，我变得不幸福了 - 爱范儿",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9XZVVOLVg3aUVzaHNleWw3aWVQaWhnTzhlMjNlT3A0UmFXZXRFWEoyZmNkQUZHSzNNeV9KaWdLVXVKa2M?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9XZVVOLVg3aUVzaHNleWw3aWVQaWhnTzhlMjNlT3A0UmFXZXRFWEoyZmNkQUZHSzNNeV9KaWdLVXVKa2M?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "云知声黄伟：AI的商业价值正在从信息价值走向任务价值-证券之星 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YM0V3NmdJRzFWVXZsOENMQ05LM2VyR3VvM19HYUxPZ3lJSHlCLVFxUHRQc2htbkpJMWdEWXdNS3l4TW5DSjY2VUlGZVJlTzFEcUFmdmtidWJDMnk1VFE?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YM0V3NmdJRzFWVXZsOENMQ05LM2VyR3VvM19HYUxPZ3lJSHlCLVFxUHRQc2htbkpJMWdEWXdNS3l4TW5DSjY2VUlGZVJlTzFEcUFmdmtidWJDMnk1VFE?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI微短剧《咱家不烧心》第三集：摸肚子会脐带绕颈？别信这些恐吓话术！ - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbndNYTFsdGVIdm9iaG15ZFhkOUcxb1FRS2Yxa2FYQ3pJMmtTdzN6YURtTkR2QkZxdF9NSlRNSjE3czdpZ0hDeTh1VVUxb1pFVlp3ODlGWmVtSWtDb2lUTkJJbDMydHpIeFhCUkpKNkROVU1INWVqU3NZbVp1SHZyYzZMZWo?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbndNYTFsdGVIdm9iaG15ZFhkOUcxb1FRS2Yxa2FYQ3pJMmtTdzN6YURtTkR2QkZxdF9NSlRNSjE3czdpZ0hDeTh1VVUxb1pFVlp3ODlGWmVtSWtDb2lUTkJJbDMydHpIeFhCUkpKNkROVU1INWVqU3NZbVp1SHZyYzZMZWo?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "焦点科技卢颐：AI赋能外贸供需两端，落地中小企业要算清ROI - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcVh2TkFLOGVYSFZJMWd6WkZ5Y0lGdTBieXRtbzhnOTEtem1yTUhHdHB4Z3R0QmNpdDM1SXlsMGlSRmFmalpvVkRJb1E1WTBaQXdrcFFPX21DalV2Wi1ja0VPQlFqa2FhX3d6X3NsRUh1aHBLbmxzdmZWaFJNMlJlajkzandMUmVQUTktOVhyRQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcVh2TkFLOGVYSFZJMWd6WkZ5Y0lGdTBieXRtbzhnOTEtem1yTUhHdHB4Z3R0QmNpdDM1SXlsMGlSRmFmalpvVkRJb1E1WTBaQXdrcFFPX21DalV2Wi1ja0VPQlFqa2FhX3d6X3NsRUh1aHBLbmxzdmZWaFJNMlJlajkzandMUmVQUTktOVhyRQ?oc=5"
+    }
+  ]
+}
