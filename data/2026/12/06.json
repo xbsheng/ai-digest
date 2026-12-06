@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-06",
+  "fetchedAt": "2026-12-06T03:10:02.764Z",
+  "total": 50,
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "score": 342,
+      "comments": 119,
+      "discuss": "https://news.ycombinator.com/item?id=50774578"
+    },
+    {
+      "source": "hackernews",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "score": 169,
+      "comments": 58,
+      "discuss": "https://news.ycombinator.com/item?id=50777949"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "score": 122,
+      "comments": 49,
+      "discuss": "https://news.ycombinator.com/item?id=50773867"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "score": 78,
+      "comments": 11,
+      "discuss": "https://news.ycombinator.com/item?id=50774533"
+    },
+    {
+      "source": "hackernews",
+      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+      "score": 56,
+      "comments": 5,
+      "discuss": "https://news.ycombinator.com/item?id=50775498"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
+      "url": "https://news.ycombinator.com/item?id=50773852",
+      "score": 53,
+      "comments": 30,
+      "discuss": "https://news.ycombinator.com/item?id=50773852"
+    },
+    {
+      "source": "hackernews",
+      "title": "“I know better than you”: Evaluating silent instruction overrides",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "score": 37,
+      "comments": 24,
+      "discuss": "https://news.ycombinator.com/item?id=50778581"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI data centers are paying up to 20x more than homebuilders for land",
+      "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+      "score": 30,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50774430"
+    },
+    {
+      "source": "hackernews",
+      "title": "Vagueposting Is Fueling Encryption Panic",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "score": 27,
+      "comments": 7,
+      "discuss": "https://news.ycombinator.com/item?id=50776154"
+    },
+    {
+      "source": "hackernews",
+      "title": "American Friendly Fire Believed Responsible for Downed F-16 Near Iran",
+      "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
+      "score": 23,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50777633"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI is to academic research what the tractor was to farming",
+      "url": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
+      "score": 18,
+      "comments": 3,
+      "discuss": "https://news.ycombinator.com/item?id=50776770"
+    },
+    {
+      "source": "hackernews",
+      "title": "Collection of AI-checked math and CS formalizations in Lean 4",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "score": 15,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50776430"
+    },
+    {
+      "source": "hackernews",
+      "title": "DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers",
+      "url": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/",
+      "score": 12,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50778579"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost",
+      "url": "https://arxiv.org/abs/2612.02638",
+      "score": 12,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50775764"
+    },
+    {
+      "source": "hackernews",
+      "title": "Air France Crew Told to Track Passengers Who Didn't Eat or Drink",
+      "url": "https://onemileatatime.com/news/air-france-crew-told-secretly-track-passengers-didnt-eat-drink/",
+      "score": 10,
+      "comments": 3,
+      "discuss": "https://news.ycombinator.com/item?id=50779913"
+    },
+    {
+      "source": "google-news",
+      "title": "红熊AI董勇刚：让AI拥有记忆，助力智能经济加速落地 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyOEJqOTJfbkEwUnZpUGdlWFdYWUc0cjRUYndtMFhjbUdXbTl6cGxaVjhENnZfN3ZJekczc3g1NzFYU2gyTlRXSGhOX1VTZHhqZ2RXSjFkZlUwQVZTTEtSd25iRUVTUWxKMUNCamRodDdTM1Fob21sSVFUVTU?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyOEJqOTJfbkEwUnZpUGdlWFdYWUc0cjRUYndtMFhjbUdXbTl6cGxaVjhENnZfN3ZJekczc3g1NzFYU2gyTlRXSGhOX1VTZHhqZ2RXSjFkZlUwQVZTTEtSd25iRUVTUWxKMUNCamRodDdTM1Fob21sSVFUVTU?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "人工智能赋能中小企业全国行启动 - 人民日报",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2IzT1NqVGJIU2dsTHZ4cC1zTEt6bWZVaFBWTUZTd2RWd2hXdXI5dU0ySkxackRqd2xrX2Q1elRGREJFQmVzTUVKUmdaRjRwbXJwSU03MDBXdVdINTBpQ05EcWlxcXdKNWR0NElUMXd1N3JOZ280RE9obm5vMFpKRHNJYw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2IzT1NqVGJIU2dsTHZ4cC1zTEt6bWZVaFBWTUZTd2RWd2hXdXI5dU0ySkxackRqd2xrX2Q1elRGREJFQmVzTUVKUmdaRjRwbXJwSU03MDBXdVdINTBpQ05EcWlxcXdKNWR0NElUMXd1N3JOZ280RE9obm5vMFpKRHNJYw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "统计有赖于土著人民：人工智能时代的数据主权| الأمم المتحدة - Welcome to the United Nations",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE14SHVXbFJGSjhXNG1FSkdNTE9TWHBNR1RKbnBNWWxTeUdNcnl2Tm9laWdwZWFocy1IdFQxTXlSSWRucFgtMFJ2eg?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE14SHVXbFJGSjhXNG1FSkdNTE9TWHBNR1RKbnBNWWxTeUdNcnl2Tm9laWdwZWFocy1IdFQxTXlSSWRucFgtMFJ2eg?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI改写就业市场：岗位消失还是工作重组？ - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQUtTZU1va05HR09yTnUxek5yUnNhNFNacTJnRWZhOUhBZEI4UDFEV1FuZkI5cXc3MmJnVWhsZV9GN05lc2h5T0JuTS1mSUptRHZUdVpnZGtEVkR4NnVxZk5OdGVXUy1LTmg2Z2NvTHhLX0FUNVhVdWxSV3QtNFc4T0dGY2V1cFlURFhRMW1HVQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQUtTZU1va05HR09yTnUxek5yUnNhNFNacTJnRWZhOUhBZEI4UDFEV1FuZkI5cXc3MmJnVWhsZV9GN05lc2h5T0JuTS1mSUptRHZUdVpnZGtEVkR4NnVxZk5OdGVXUy1LTmg2Z2NvTHhLX0FUNVhVdWxSV3QtNFc4T0dGY2V1cFlURFhRMW1HVQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "拟服务超2万家 人工智能赋能中小企业全国行启动 - 湖北省人民政府",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05b0o3SGl4eEVyM2FzQjlrSzMzbktLSjJQWEgwa190SXFmNUo0RGJOR3pUWlY1T0MyeUdCYnYxcXpoQkUySko1VHphTXZES2NjS1N4Z2xNWDhqN1l1ODVyRHYzZ1JEdk5yTFVrbg?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05b0o3SGl4eEVyM2FzQjlrSzMzbktLSjJQWEgwa190SXFmNUo0RGJOR3pUWlY1T0MyeUdCYnYxcXpoQkUySko1VHphTXZES2NjS1N4Z2xNWDhqN1l1ODVyRHYzZ1JEdk5yTFVrbg?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "超越生成式 AI 试点、实现扩展的步骤 - IBM",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY0xFZEU1b0ZoNmNKS1hqcHdQTlpmd2JTdVZXVkFBaHhDNmRHMVNRUFN4akxZTzZFZkxzeW1SU3FoR28tUkVDLTFFR0JBODJiX09XNWFxY09ET0pBTndjVmdXalZqamlPQVpPMWU0MWlfOTJvTHptbHF0Sllpa2tOX2JUOGI2dF85bmlrS3VEQXBpbkFMVlBpV3A1UVU?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY0xFZEU1b0ZoNmNKS1hqcHdQTlpmd2JTdVZXVkFBaHhDNmRHMVNRUFN4akxZTzZFZkxzeW1SU3FoR28tUkVDLTFFR0JBODJiX09XNWFxY09ET0pBTndjVmdXalZqamlPQVpPMWU0MWlfOTJvTHptbHF0Sllpa2tOX2JUOGI2dF85bmlrS3VEQXBpbkFMVlBpV3A1UVU?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "Meta的AI代理Muse引不满，英国金融业要求科技公司分担AI欺诈责任 - 东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tMHNaamFmLVFaazE4QkNMbDNNUGdza3BwR0J1VFpJZU9rVlEzUTF2RGtIZ3l3eUpOUlhVV2pxZ3YweDM2UHhyVjl0V3ZtOE9rZnI0YUFETC1ZUUxmUE44dA?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tMHNaamFmLVFaazE4QkNMbDNNUGdza3BwR0J1VFpJZU9rVlEzUTF2RGtIZ3l3eUpOUlhVV2pxZ3YweDM2UHhyVjl0V3ZtOE9rZnI0YUFETC1ZUUxmUE44dA?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "谢娜街拍照牵出“AI盗图”争议，AI二创的版权边界在哪？ - 浙江新闻",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44NmtUQWdTUmlCaDZBRVpTWFZOZjBxdmtkV040Um5kdG5qSU1rVUZoYjhuR3NlVWxzc3BfaHJFNkNJX3NXeHBOLU9ObHJ3eE9WRmNyQkRsUW1yMURnWmNYeFpBRFRmWFNuSjY4aGR2T3dqNTA?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44NmtUQWdTUmlCaDZBRVpTWFZOZjBxdmtkV040Um5kdG5qSU1rVUZoYjhuR3NlVWxzc3BfaHJFNkNJX3NXeHBOLU9ObHJ3eE9WRmNyQkRsUW1yMURnWmNYeFpBRFRmWFNuSjY4aGR2T3dqNTA?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "中金公司刘中玉：工业AI迎来三大变化，正从数字世界走向物理世界 - 中国经营网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50Z3RMeklrcy1UUWd5VmZvZkRnc3Z0cTUtakM2MEtSX3o5VjIzMXBZbVFXQjgwYVRDcTdDamgzVXZCalRTb1dVMzFwemJnTGg0bjBLSHVleTR3Mk9RWnZkXzdn?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50Z3RMeklrcy1UUWd5VmZvZkRnc3Z0cTUtakM2MEtSX3o5VjIzMXBZbVFXQjgwYVRDcTdDamgzVXZCalRTb1dVMzFwemJnTGg0bjBLSHVleTR3Mk9RWnZkXzdn?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "权威认证！君逸数码入选四川省2026年度人工智能应用服务商名单 - 同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kRG5UeFUxbkI5UVRxdWlvaGRYYkZhZFRVYzhSQlpxUzlNTWdLMUxNRVd0N1ZsakVSQUR3ZUJtWERWckZwa3Z2UFRmMy1ZSl9KN1I2Vmg2M2UyV1F4SW9pMnZR?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kRG5UeFUxbkI5UVRxdWlvaGRYYkZhZFRVYzhSQlpxUzlNTWdLMUxNRVd0N1ZsakVSQUR3ZUJtWERWckZwa3Z2UFRmMy1ZSl9KN1I2Vmg2M2UyV1F4SW9pMnZR?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "2026全球校园人工智能算法精英大赛成果对接会在宁举办 - 新华网江苏频道",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YN1UtNWZPeXVQNUtKdndMWGNRSGZLV29iOEZYVlhpQm1NSks4bGJVQWtsU3lYUE93V3RfVWNDYWpGbFVfcUJFQUVCQVJzYmpydGFORkdXMUczRWZxeVRPV01ZS2ZRMEh2RGJnRVVoT09uZTlFVXc?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YN1UtNWZPeXVQNUtKdndMWGNRSGZLV29iOEZYVlhpQm1NSks4bGJVQWtsU3lYUE93V3RfVWNDYWpGbFVfcUJFQUVCQVJzYmpydGFORkdXMUczRWZxeVRPV01ZS2ZRMEh2RGJnRVVoT09uZTlFVXc?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "降低 AI 智能体性能的隐藏风险 - IBM",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVjZkUTVsM3VLV3lqcjBLMDVORzZYd3JLbFZUWlpNMW9jOVRvWXhxbE52S2dVNk96V0ZwQnMxWmNUdWdENnBqR0dVUEthdlI4UnR0TmMxcFY1U3FPSXhIeldkMUJxS0VxMS0xQnJQejJPUWRLQVJmMW5QMWN6dm5tZDU4Y0lzUTZxNUNhNEYycWRLNFJWbnJnZXo1aGk?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVjZkUTVsM3VLV3lqcjBLMDVORzZYd3JLbFZUWlpNMW9jOVRvWXhxbE52S2dVNk96V0ZwQnMxWmNUdWdENnBqR0dVUEthdlI4UnR0TmMxcFY1U3FPSXhIeldkMUJxS0VxMS0xQnJQejJPUWRLQVJmMW5QMWN6dm5tZDU4Y0lzUTZxNUNhNEYycWRLNFJWbnJnZXo1aGk?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "Meta把AI智能体装进“钥匙扣”：299美元的Muse Charm在美开售 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOZFZWVWRoNWxURHNhaDFSb2ZNMUc3by1qUS1iRkpIVGxZQUNvSzhaU2JOOFVPdThTakxWSFJtZ2R6d2ZMRlR2bg?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOZFZWVWRoNWxURHNhaDFSb2ZNMUc3by1qUS1iRkpIVGxZQUNvSzhaU2JOOFVPdThTakxWSFJtZ2R6d2ZMRlR2bg?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "中金公司刘中玉：新玩家加速涌入，工业AI产业价值链面临重构 - 中国经营网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6X0l4MFdlZmFsTHgwbFZ6QWhoWkY2cDRZOW5PM0JhaWVSY2FkNDlhWDVoM1hfaGhTUm9jQ1liMllPc0gzTHJ4WllNZlRvREVaS1dwd3VuN0FNS3JtNjFvX1Fn?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6X0l4MFdlZmFsTHgwbFZ6QWhoWkY2cDRZOW5PM0JhaWVSY2FkNDlhWDVoM1hfaGhTUm9jQ1liMllPc0gzTHJ4WllNZlRvREVaS1dwd3VuN0FNS3JtNjFvX1Fn?oc=5"
+    }
+  ]
+}
