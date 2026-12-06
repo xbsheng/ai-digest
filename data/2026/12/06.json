@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "fetchedAt": "2026-12-06T03:10:02.764Z",
+  "fetchedAt": "2026-12-06T03:13:13.486Z",
   "total": 50,
   "items": [
     {
@@ -234,6 +234,22 @@
       "score": 0,
       "comments": 0,
       "discuss": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6X0l4MFdlZmFsTHgwbFZ6QWhoWkY2cDRZOW5PM0JhaWVSY2FkNDlhWDVoM1hfaGhTUm9jQ1liMllPc0gzTHJ4WllNZlRvREVaS1dwd3VuN0FNS3JtNjFvX1Fn?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "Edge AI Daily 早报（12月6日） - 钛媒体",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwQklnd091MzdHeGdFVktlYnZGbi15WnE4LW5mM0pGWDRCSlp0S0VKLWlKTVFOX1kwN2tiVVJWekljSUtJWm5UdmVIVUc?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwQklnd091MzdHeGdFVktlYnZGbi15WnE4LW5mM0pGWDRCSlp0S0VKLWlKTVFOX1kwN2tiVVJWekljSUtJWm5UdmVIVUc?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI冲击金融安全网！全球银行防线恐提前告急 欧美监管集体施压 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBmRlRQY0lwU09JYnN5YlZKb2YtUE9xT1VkRlRJOGtkOXlQZEFlQTNiU29IWF9JNjdwNHY0cVdtUWNpSFdxcWM0Yg?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBmRlRQY0lwU09JYnN5YlZKb2YtUE9xT1VkRlRJOGtkOXlQZEFlQTNiU29IWF9JNjdwNHY0cVdtUWNpSFdxcWM0Yg?oc=5"
     }
   ]
 }
