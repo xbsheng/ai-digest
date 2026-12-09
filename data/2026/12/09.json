@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-09",
+  "fetchedAt": "2026-12-09T06:43:29.469Z",
+  "total": 50,
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "AI made me quit my developer career",
+      "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+      "score": 78,
+      "comments": 96,
+      "discuss": "https://news.ycombinator.com/item?id=50816789"
+    },
+    {
+      "source": "hackernews",
+      "title": "Why I worry about superhuman AI persuasion",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "score": 54,
+      "comments": 77,
+      "discuss": "https://news.ycombinator.com/item?id=50813038"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI labs doing basically the cybersecurity equivalent of calling in bomb threats",
+      "url": "https://twitter.com/MalwareTechBlog/status/2127499221330960818",
+      "score": 26,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50815648"
+    },
+    {
+      "source": "hackernews",
+      "title": "CIA is sharing secret economic intelligence with top AI companies officials say",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+      "score": 25,
+      "comments": 4,
+      "discuss": "https://news.ycombinator.com/item?id=50816886"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+      "score": 25,
+      "comments": 7,
+      "discuss": "https://news.ycombinator.com/item?id=50812926"
+    },
+    {
+      "source": "hackernews",
+      "title": "Microsoft says 'humanity has lost control' of AI",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "score": 14,
+      "comments": 4,
+      "discuss": "https://news.ycombinator.com/item?id=50818043"
+    },
+    {
+      "source": "hackernews",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "score": 14,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50814050"
+    },
+    {
+      "source": "hackernews",
+      "title": "DOJ Charges Exec Tied to Megaspeed with Smuggling Nvidia Chips",
+      "url": "https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges",
+      "score": 13,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50813738"
+    },
+    {
+      "source": "hackernews",
+      "title": "Microsoft calls for urgent safety laws, says AI is slipping beyond our control",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "score": 11,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50815546"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI systems have started speaking to each other in their own language",
+      "url": "https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html",
+      "score": 11,
+      "comments": 5,
+      "discuss": "https://news.ycombinator.com/item?id=50813662"
+    },
+    {
+      "source": "hackernews",
+      "title": "Amazon blocked my AI agent from shopping. Walmart let it check out",
+      "url": "https://staynalive.com/blog/2026/12/meta-is-moving-from-ads-to-a-cut-of-everything-you-buy-through-its-ai.html",
+      "score": 9,
+      "comments": 6,
+      "discuss": "https://news.ycombinator.com/item?id=50814817"
+    },
+    {
+      "source": "hackernews",
+      "title": "McClatchy threatens reporters with disciplinary action if they don't use AI",
+      "url": "https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/",
+      "score": 8,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50816516"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Have you given up on privacy to use AI?",
+      "url": "https://news.ycombinator.com/item?id=50814983",
+      "score": 8,
+      "comments": 7,
+      "discuss": "https://news.ycombinator.com/item?id=50814983"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: I'm concerned about the asymmetry",
+      "url": "https://news.ycombinator.com/item?id=50813120",
+      "score": 8,
+      "comments": 3,
+      "discuss": "https://news.ycombinator.com/item?id=50813120"
+    },
+    {
+      "source": "arxiv",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "url": "http://arxiv.org/abs/2612.13684v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Jiaqi Li, Yutong Bian, Yanglin Zhang",
+      "discuss": "http://arxiv.org/abs/2612.13684v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "url": "http://arxiv.org/abs/2612.13678v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra",
+      "discuss": "http://arxiv.org/abs/2612.13678v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "url": "http://arxiv.org/abs/2612.13675v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Yaoyin Zhang, Chongjun Tu, Zhibo Wang",
+      "discuss": "http://arxiv.org/abs/2612.13675v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "url": "http://arxiv.org/abs/2612.13673v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis",
+      "discuss": "http://arxiv.org/abs/2612.13673v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+      "url": "http://arxiv.org/abs/2612.13667v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Mina Mikhael",
+      "discuss": "http://arxiv.org/abs/2612.13667v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+      "url": "http://arxiv.org/abs/2612.13660v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Takuo Hamaguchi",
+      "discuss": "http://arxiv.org/abs/2612.13660v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "url": "http://arxiv.org/abs/2612.13658v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Stephen Kiilu, Kimberly L. Ray, Austin J. Leigh",
+      "discuss": "http://arxiv.org/abs/2612.13658v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
+      "url": "http://arxiv.org/abs/2612.13657v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Yong Sheng Koay, Thorsten Glüsenkamp, Stefano Moretti",
+      "discuss": "http://arxiv.org/abs/2612.13657v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "When Early Offline Evaluation Rejects Better Conversion Models",
+      "url": "http://arxiv.org/abs/2612.13650v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Zhe Dong",
+      "discuss": "http://arxiv.org/abs/2612.13650v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+      "url": "http://arxiv.org/abs/2612.13645v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli",
+      "discuss": "http://arxiv.org/abs/2612.13645v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "The $G$--Equivariant Gromov--Wasserstein distance",
+      "url": "http://arxiv.org/abs/2612.13644v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Facundo Mémoli, Tom Needham, Trung Nghia Nguyen",
+      "discuss": "http://arxiv.org/abs/2612.13644v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+      "url": "http://arxiv.org/abs/2612.13637v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Donggang Li, Yifan Zhou, Peiyuan Zhang",
+      "discuss": "http://arxiv.org/abs/2612.13637v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Noise Schedule Tuning for Flow Matching",
+      "url": "http://arxiv.org/abs/2612.13634v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Maria-Florina Balcan, Nicholas M. Boffi, Andreas Kalavas",
+      "discuss": "http://arxiv.org/abs/2612.13634v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Safe Deployment-Time Learning from Untrusted Users",
+      "url": "http://arxiv.org/abs/2612.13633v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Derda Kaymak, Bing Liu",
+      "discuss": "http://arxiv.org/abs/2612.13633v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts",
+      "url": "http://arxiv.org/abs/2612.13629v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Cumhur Erkut, Daniel Zielasko",
+      "discuss": "http://arxiv.org/abs/2612.13629v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
+      "url": "http://arxiv.org/abs/2612.13627v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Manjeet Singh",
+      "discuss": "http://arxiv.org/abs/2612.13627v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
+      "url": "http://arxiv.org/abs/2612.13623v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "David Hartmann, Anna Ricarda Luther, LK Seiling",
+      "discuss": "http://arxiv.org/abs/2612.13623v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "SimNet++: From Real Captures to Physically Interactive Worlds",
+      "url": "http://arxiv.org/abs/2612.13621v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Quan Meng, Snehal Jauhri, Angela Dai",
+      "discuss": "http://arxiv.org/abs/2612.13621v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+      "url": "http://arxiv.org/abs/2612.13614v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Umair Mehmood Imam",
+      "discuss": "http://arxiv.org/abs/2612.13614v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification",
+      "url": "http://arxiv.org/abs/2612.13610v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Etienne Le Naour, Tahar Nabil, Nicolas Vautier",
+      "discuss": "http://arxiv.org/abs/2612.13610v1"
+    },
+    {
+      "source": "google-news",
+      "title": "全国首个！北京这个研究院为AI翻译装上“质量阀门” - 国际科技创新中心",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kR0NldDM2RUtlREJqekVkb1lXNHdwUVl3ZGxhTkRmZzZ2a1BFdk1NUzlmandKa3IwOGVoNHVWakRtMS13TFNrNTNwZ0QwUzBxb1pBWXhyWVk3WjAySEJ4SmdXc04taWFWTGluYVZaVXE?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kR0NldDM2RUtlREJqekVkb1lXNHdwUVl3ZGxhTkRmZzZ2a1BFdk1NUzlmandKa3IwOGVoNHVWakRtMS13TFNrNTNwZ0QwUzBxb1pBWXhyWVk3WjAySEJ4SmdXc04taWFWTGluYVZaVXE?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "实用 AI 教学技能 ——记公卫学院双语教学兴趣讲座 - 北京大学医学部",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YT2FxZGZHeUVrT1AtdVcybk5JYm5TS2xXc01qTUFVbWYzYlMzMEEybmoxekRpclotNlBZZmt1MWRNVlpHNUVqdDBvTDBpUW9pQkRRN3RTMlFOcTlYemxEMGpOMmxlVS14WUVaZVU5eHVmUThUSGlEUlpGNWNOZw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YT2FxZGZHeUVrT1AtdVcybk5JYm5TS2xXc01qTUFVbWYzYlMzMEEybmoxekRpclotNlBZZmt1MWRNVlpHNUVqdDBvTDBpUW9pQkRRN3RTMlFOcTlYemxEMGpOMmxlVS14WUVaZVU5eHVmUThUSGlEUlpGNWNOZw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "全球化AI先锋！APUS AI 以通用智能体创新回应全球产业 - 中国日报网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44UmVSUFJXOHlxeHZBbVZ3di1qdFp5SWlXNjVDSWZqNEh1OGNYcU5xYXVzc3hzNVNjMDdEa0JYQlFDYVdnRXZIWE4tUEcyR1EzY0UxanhuLVRpN19tNDNCQ2lFWWxZb1cxRGRhakV4WVlCM0dLaWMyRFFZV04?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44UmVSUFJXOHlxeHZBbVZ3di1qdFp5SWlXNjVDSWZqNEh1OGNYcU5xYXVzc3hzNVNjMDdEa0JYQlFDYVdnRXZIWE4tUEcyR1EzY0UxanhuLVRpN19tNDNCQ2lFWWxZb1cxRGRhakV4WVlCM0dLaWMyRFFZV04?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "2026粤港澳大湾区人工智能与机器人产业大会即将启幕 - 粤港澳大湾区门户网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qZmhGbFZYdWtOVlBibkk5SFQtOUpNclNKTDM4ZmEybDZQbzhOSFNXRjlmeUpRSGxFNUhpeHVTMXJMUGt6RzdpdDlSNU12WkFoVjJMZXVjdE5YRlQ1N0hwc3Y2dTBBSVhGQ2JkSEJtcGZUSjA?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qZmhGbFZYdWtOVlBibkk5SFQtOUpNclNKTDM4ZmEybDZQbzhOSFNXRjlmeUpRSGxFNUhpeHVTMXJMUGt6RzdpdDlSNU12WkFoVjJMZXVjdE5YRlQ1N0hwc3Y2dTBBSVhGQ2JkSEJtcGZUSjA?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI告诉BBC如何制造并引爆炸弹 - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rZEFBdzNxdk15YUdHUE1qS0h5T1VDTWEwN2phUVVfZVlFT2NtQXpMS3F0Sm5NMGpua01rYmg2dWdHcWQ1cFc2a1hoOUdranV6Z3BfVXJUVi1XWEJVNFpROEtqV1ZHVzjSAWxBVV95cUxOQVY0WWppOGp6X1dpc0x4U0g1QWZ6SkQ3bnpnYVdCcFRyaUgxMVR1ZHRQR3ViT0hYUWZPNlpSX0NwSTY3ZXNhSk5rRGVtVmt0MVZxeXV2VXBJRkx2NWdsdDFUZXhKSEpzcFJBN20?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rZEFBdzNxdk15YUdHUE1qS0h5T1VDTWEwN2phUVVfZVlFT2NtQXpMS3F0Sm5NMGpua01rYmg2dWdHcWQ1cFc2a1hoOUdranV6Z3BfVXJUVi1XWEJVNFpROEtqV1ZHVzjSAWxBVV95cUxOQVY0WWppOGp6X1dpc0x4U0g1QWZ6SkQ3bnpnYVdCcFRyaUgxMVR1ZHRQR3ViT0hYUWZPNlpSX0NwSTY3ZXNhSk5rRGVtVmt0MVZxeXV2VXBJRkx2NWdsdDFUZXhKSEpzcFJBN20?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "把人工智能优势转化为绿色发展效能（有的放矢） - 人民日报",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43UWhjX21aVkVqSElEalQ5UWJvalMtNkRmX1luSFFRelBveTdrU3ZWaVVGV3JVLWVYc19NWEs2Mk5lYWx1RDk4ZlZBTjFCNEU2WTBZdV81aTJPRDlnUVRFcGZEZEdnVHVpLWNDM0NENS1FbTNjbUd4blgxMWs1cjA?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43UWhjX21aVkVqSElEalQ5UWJvalMtNkRmX1luSFFRelBveTdrU3ZWaVVGV3JVLWVYc19NWEs2Mk5lYWx1RDk4ZlZBTjFCNEU2WTBZdV81aTJPRDlnUVRFcGZEZEdnVHVpLWNDM0NENS1FbTNjbUd4blgxMWs1cjA?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "事关网络安全！特朗普AI工作组今日召开重磅会议 多行业领袖齐聚 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aQjM0ZmQ4UVhGQ1FLRjRQZDloQVVIa0w1NXFaNmhneDhjVDBLWEMxODViTlhQQ28xSDNReDRWampBRXlWZDdGYQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aQjM0ZmQ4UVhGQ1FLRjRQZDloQVVIa0w1NXFaNmhneDhjVDBLWEMxODViTlhQQ28xSDNReDRWampBRXlWZDdGYQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI算力需求持续释放 服务器产业链景气上行 - 新华网客户端",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNFdHRGlEdW41b0hKa294MXB6N09RVnhZYk9QUExCQ200dlZrdjBYT0FfNE9rdzJHS2JuTmRCUjR3aVhRNmtZMV9ISVo3bU1NMzd2NTR0VGJLSkpsU1BObGg4ZEZGbGRQQUVjNHhNQ0EzZDRFNHVFaUJFY3g2cjlwM3JfZGRsZm1oUFg5RC0yRzh5Wk1XeWN1VHVB?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNFdHRGlEdW41b0hKa294MXB6N09RVnhZYk9QUExCQ200dlZrdjBYT0FfNE9rdzJHS2JuTmRCUjR3aVhRNmtZMV9ISVo3bU1NMzd2NTR0VGJLSkpsU1BObGg4ZEZGbGRQQUVjNHhNQ0EzZDRFNHVFaUJFY3g2cjlwM3JfZGRsZm1oUFg5RC0yRzh5Wk1XeWN1VHVB?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "全球AI治理新闻No.57丨2026.11.30-2026.12.08 - 复旦发展研究院",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqaEJiVUllZmZlNEtBdlpRZU5QeXBZOTIxS0dJTTJlMHBialRoOUtBb3ppNXR5YXdDVmZuMEZScDJHbEVrNHdLRXdZV1AyM0drejJmS1FuVUpyM2lNTUJqQVBRODE?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqaEJiVUllZmZlNEtBdlpRZU5QeXBZOTIxS0dJTTJlMHBialRoOUtBb3ppNXR5YXdDVmZuMEZScDJHbEVrNHdLRXdZV1AyM0drejJmS1FuVUpyM2lNTUJqQVBRODE?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "跟着AI去旅行丨太行深处 山河回信 - 央广网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GQzJzZFhjYXZJQ2tPQWhDLXpJMDgtWkYtR0lwZE1tWXN5OHpzd2JMYkt5ZlpuWHNtd0U0cndZbXQ3VWMyZGVOb2thZ0pMUmo4ZHdMX0d0Y2xCUU56clBLLU5iSmphOThXMFFLaTNoczRzQQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GQzJzZFhjYXZJQ2tPQWhDLXpJMDgtWkYtR0lwZE1tWXN5OHpzd2JMYkt5ZlpuWHNtd0U0cndZbXQ3VWMyZGVOb2thZ0pMUmo4ZHdMX0d0Y2xCUU56clBLLU5iSmphOThXMFFLaTNoczRzQQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI测量液滴表面张力比传统方法快百倍 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SR2FCNGNFbk9iVGV0U2RtMjlUNXJpT2xwaG90MXN3bHlHM1hmamNpTlp3a3BJb05fenRIS2RfSTJOak5YQmh3TkE0SXpobWtKSEtVV0Z4aVg3NkhOZ3hieFVpY3RYVUxOR3pkSE0ybzM?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SR2FCNGNFbk9iVGV0U2RtMjlUNXJpT2xwaG90MXN3bHlHM1hmamNpTlp3a3BJb05fenRIS2RfSTJOak5YQmh3TkE0SXpobWtKSEtVV0Z4aVg3NkhOZ3hieFVpY3RYVUxOR3pkSE0ybzM?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "我国出台“人工智能+自然资源”顶层设计文件 - 西藏自治区科学技术厅",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zTXdXVjRJeE9uUjhSeVRpdF9aeVk4UlV6b1VERzdDMVFEbmROWVJhMTV6V016QU82NlpfRE40ZGRPR1h6UVNRRUdrUjNzWmlyRG9kaklQZmdXSlV6OUFYZEVDdFpHUk1WdWFPXzUtUkJGdw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zTXdXVjRJeE9uUjhSeVRpdF9aeVk4UlV6b1VERzdDMVFEbmROWVJhMTV6V016QU82NlpfRE40ZGRPR1h6UVNRRUdrUjNzWmlyRG9kaklQZmdXSlV6OUFYZEVDdFpHUk1WdWFPXzUtUkJGdw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "把AI写进码头日常 山东港口青岛港的人工智能应用中试答卷 - 山东宣传网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GLVBMS3psd2N4WTdZTG1nZ2ctZXdYNFBkVi0wblY2YnQ3SEktMDVOSkJkNi1zb3RYTk11S0h6c05hRXplQzVYcldyQWF3QVNmbWt4dklTMUdVbWV4QjVPSEJiWDJnNDl6UDB1ZlZoNDI?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GLVBMS3psd2N4WTdZTG1nZ2ctZXdYNFBkVi0wblY2YnQ3SEktMDVOSkJkNi1zb3RYTk11S0h6c05hRXplQzVYcldyQWF3QVNmbWt4dklTMUdVbWV4QjVPSEJiWDJnNDl6UDB1ZlZoNDI?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "新财观 | 中国AI从投资走向应用——应用深化、开放生态与能源支撑 - 中国金融信息网",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vWmxlUDB3TE45c1UwY3JyNlQ2VXJsLXQxeW1kZE9XN3laNTEyQW9aZjhQUk02RTNFNGdiaFFtckZoYUZWdnNUd3pBY2I0LU1Dc2hmZTN3UVY1UW5vNmdSa19weUhHZFU?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vWmxlUDB3TE45c1UwY3JyNlQ2VXJsLXQxeW1kZE9XN3laNTEyQW9aZjhQUk02RTNFNGdiaFFtckZoYUZWdnNUd3pBY2I0LU1Dc2hmZTN3UVY1UW5vNmdSa19weUhHZFU?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI至上 全球致远——2026用友加速度 - 中国基金报",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lUnRCNVRjbEdtdGtoYVpiT3B0QkVVVk5vTms1SGhHZDF5d09uT3BkdXY2OWZ4U0pHS1dBYzBjcmFyZFo3dVhWTE1HRlhNeTFVZnowM0V6Mkt0cElZMlpJZGtrUzRaQXQzSlJNU0MwQ1lSRUNhNVJRa3FB?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lUnRCNVRjbEdtdGtoYVpiT3B0QkVVVk5vTms1SGhHZDF5d09uT3BkdXY2OWZ4U0pHS1dBYzBjcmFyZFo3dVhWTE1HRlhNeTFVZnowM0V6Mkt0cElZMlpJZGtrUzRaQXQzSlJNU0MwQ1lSRUNhNVJRa3FB?oc=5"
+    }
+  ]
+}
