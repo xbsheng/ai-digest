@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-10",
+  "fetchedAt": "2026-12-10T10:22:03.789Z",
+  "total": 35,
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "score": 341,
+      "comments": 236,
+      "discuss": "https://news.ycombinator.com/item?id=50833479"
+    },
+    {
+      "source": "hackernews",
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "score": 86,
+      "comments": 96,
+      "discuss": "https://news.ycombinator.com/item?id=50830140"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: NearAuth – Your phone being next to your laptop is the second factor",
+      "url": "https://nearauth.ai/continuous-authentication",
+      "score": 36,
+      "comments": 44,
+      "discuss": "https://news.ycombinator.com/item?id=50829555"
+    },
+    {
+      "source": "hackernews",
+      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "url": "https://github.com/apple-aiml-research/ml-simplefold",
+      "score": 27,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50834275"
+    },
+    {
+      "source": "hackernews",
+      "title": "Why Nvidia's Business Interests Align with Open-Source AI (Eric S. Raymond)",
+      "url": "https://twitter.com/esrtweet/status/2130063069682290955",
+      "score": 15,
+      "comments": 5,
+      "discuss": "https://news.ycombinator.com/item?id=50834079"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
+      "url": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b",
+      "score": 15,
+      "comments": 4,
+      "discuss": "https://news.ycombinator.com/item?id=50829407"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Hackers Proving That AI Safety Guardrails Are a Joke",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-jailbreakers-hackers/689673/",
+      "score": 13,
+      "comments": 6,
+      "discuss": "https://news.ycombinator.com/item?id=50830537"
+    },
+    {
+      "source": "hackernews",
+      "title": "Bipartisan duo wants to trace AI model use",
+      "url": "https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use",
+      "score": 11,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50832697"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI attacks hit at least 17 states' unemployment systems, 7 take portals offline",
+      "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+      "score": 9,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50832074"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Where Is the AI Productivity?",
+      "url": "https://news.ycombinator.com/item?id=50835699",
+      "score": 7,
+      "comments": 5,
+      "discuss": "https://news.ycombinator.com/item?id=50835699"
+    },
+    {
+      "source": "hackernews",
+      "title": "China's different view on AI's global impact",
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/europe-america-ai-destroy-world-china-adapting",
+      "score": 7,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50835292"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI Is Creating a World of Thinkers and Think-Nots (PG)",
+      "url": "https://paulgraham.com/writes.html",
+      "score": 7,
+      "comments": 3,
+      "discuss": "https://news.ycombinator.com/item?id=50829851"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Problem",
+      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+      "score": 6,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50835206"
+    },
+    {
+      "source": "arxiv",
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "url": "http://arxiv.org/abs/2612.15491v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Yunjae Won, Hyeonbin Hwang, Minjoon Seo",
+      "discuss": "http://arxiv.org/abs/2612.15491v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "On the science of autonomous research and discovery I",
+      "url": "http://arxiv.org/abs/2612.15488v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada",
+      "discuss": "http://arxiv.org/abs/2612.15488v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "url": "http://arxiv.org/abs/2612.15487v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Congrong Xu, Siyuan Bian, Jun Gao",
+      "discuss": "http://arxiv.org/abs/2612.15487v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+      "url": "http://arxiv.org/abs/2612.15475v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Nidhal Jegham, Chan Young Koh, Boris Gamazaychikov",
+      "discuss": "http://arxiv.org/abs/2612.15475v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "url": "http://arxiv.org/abs/2612.15470v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Xvyuan Liu, Honglin Zhang, Zhiheng Zheng",
+      "discuss": "http://arxiv.org/abs/2612.15470v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+      "url": "http://arxiv.org/abs/2612.15467v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Yongjun He, Boran Han, Annan Yu",
+      "discuss": "http://arxiv.org/abs/2612.15467v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+      "url": "http://arxiv.org/abs/2612.15466v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Hongzhou Lin, Mikhail Belkin",
+      "discuss": "http://arxiv.org/abs/2612.15466v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+      "url": "http://arxiv.org/abs/2612.15449v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Md Mizanur Rahaman Nayan, Azad J Naeemi",
+      "discuss": "http://arxiv.org/abs/2612.15449v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+      "url": "http://arxiv.org/abs/2612.15448v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Weibo Gao, Xingyu Wu, Kay Chen Tan",
+      "discuss": "http://arxiv.org/abs/2612.15448v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+      "url": "http://arxiv.org/abs/2612.15445v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Yuxiao Qu, David Acuna, Jan Kautz",
+      "discuss": "http://arxiv.org/abs/2612.15445v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Can Language Models Learn from Failures Alone at Test Time?",
+      "url": "http://arxiv.org/abs/2612.15433v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Songtao Wang, Quang Hieu Pham, Xi Ye",
+      "discuss": "http://arxiv.org/abs/2612.15433v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "$π^2$-Flow: Analyzing and Improving $π$-Flow",
+      "url": "http://arxiv.org/abs/2612.15428v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Yong-Hyun Park, Guande He, Jiatao Gu",
+      "discuss": "http://arxiv.org/abs/2612.15428v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+      "url": "http://arxiv.org/abs/2612.15426v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Melis Ocal, Alexander Timans, Putri A. van der Linden",
+      "discuss": "http://arxiv.org/abs/2612.15426v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+      "url": "http://arxiv.org/abs/2612.15424v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Yuanhao Ban, Hengguang Zhou, Jiaqi Feng",
+      "discuss": "http://arxiv.org/abs/2612.15424v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "One-Step Feature Learning in Two-Layer Networks: Polynomial Features",
+      "url": "http://arxiv.org/abs/2612.15423v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Ethan Young, Guido Montúfar, Rishi Sonthalia",
+      "discuss": "http://arxiv.org/abs/2612.15423v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "When English Says Only \"You\": Script and Social Register in LLM Generation",
+      "url": "http://arxiv.org/abs/2612.15419v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Madhu Sudhan Rao Beesetty, Surbhi Sharma, Deepa Batlahalli Shivanna",
+      "discuss": "http://arxiv.org/abs/2612.15419v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning",
+      "url": "http://arxiv.org/abs/2612.15417v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Yixuan Wang, Yujie Tang, Guannan He",
+      "discuss": "http://arxiv.org/abs/2612.15417v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+      "url": "http://arxiv.org/abs/2612.15411v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Sourish Dey",
+      "discuss": "http://arxiv.org/abs/2612.15411v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "On the Physical Emulability of RIS-Assisted Over-the-Air Neural Computation",
+      "url": "http://arxiv.org/abs/2612.15405v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Mohamed Seif, Radwa Sultan",
+      "discuss": "http://arxiv.org/abs/2612.15405v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing",
+      "url": "http://arxiv.org/abs/2612.15402v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Ruoxi Liu, Philipp Koehn",
+      "discuss": "http://arxiv.org/abs/2612.15402v1"
+    }
+  ]
+}
