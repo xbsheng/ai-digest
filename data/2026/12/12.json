@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-12",
+  "fetchedAt": "2026-12-12T11:50:45.437Z",
+  "total": 50,
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "score": 424,
+      "comments": 194,
+      "discuss": "https://news.ycombinator.com/item?id=50859326"
+    },
+    {
+      "source": "hackernews",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "score": 171,
+      "comments": 49,
+      "discuss": "https://news.ycombinator.com/item?id=50863065"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "score": 70,
+      "comments": 22,
+      "discuss": "https://news.ycombinator.com/item?id=50861666"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI is about to bestow income inequality we've never seen before",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "score": 62,
+      "comments": 32,
+      "discuss": "https://news.ycombinator.com/item?id=50860283"
+    },
+    {
+      "source": "hackernews",
+      "title": "Google raises Gemini 4 prices by 25%",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "score": 38,
+      "comments": 8,
+      "discuss": "https://news.ycombinator.com/item?id=50858149"
+    },
+    {
+      "source": "hackernews",
+      "title": "Maryland declares emergency over cyberattacks targeting government agencies",
+      "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292",
+      "score": 30,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50859293"
+    },
+    {
+      "source": "hackernews",
+      "title": "Is AI killing Advent of Code? It's half the size it used to be",
+      "url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
+      "score": 22,
+      "comments": 38,
+      "discuss": "https://news.ycombinator.com/item?id=50863489"
+    },
+    {
+      "source": "hackernews",
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "url": "https://news.ycombinator.com/item?id=50864361",
+      "score": 17,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50864361"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenAI is looking to IPO in early 2027",
+      "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
+      "score": 14,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50860085"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI's 'Three Mile Island' Is Coming in 2027",
+      "url": "https://www.wsj.com/opinion/ais-three-mile-island-is-coming-in-2027-4e352d23",
+      "score": 13,
+      "comments": 4,
+      "discuss": "https://news.ycombinator.com/item?id=50857001"
+    },
+    {
+      "source": "hackernews",
+      "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
+      "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "score": 12,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50861626"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
+      "url": "https://github.com/A79-ai/ampup-memory",
+      "score": 12,
+      "comments": 5,
+      "discuss": "https://news.ycombinator.com/item?id=50856791"
+    },
+    {
+      "source": "hackernews",
+      "title": "A free IDE for writing LaTeX live",
+      "url": "https://literati.ai/",
+      "score": 10,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50860033"
+    },
+    {
+      "source": "hackernews",
+      "title": "Reasons I Am Holding the Line on AI Programming",
+      "url": "https://www.boringcactus.com/2026/11/30/not-ai-programming.html",
+      "score": 10,
+      "comments": 4,
+      "discuss": "https://news.ycombinator.com/item?id=50857213"
+    },
+    {
+      "source": "hackernews",
+      "title": "Seoul stocks crash over 5% on AI funding fears, Fed rates",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/11/korea-KOSPI-Korea-Stock-Index-shares-crash-five-percent-AI/9431796979607/",
+      "score": 9,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50857987"
+    },
+    {
+      "source": "google-news",
+      "title": "井贤栋谈蚂蚁AI布局：将持续投入AI应用，让AI惠及每一个人 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zSHFMWGdIaXhrV3dZWWtSUnloTmdxMmNqeWtzTDZ3dFFMM3lEUDg3azZ6RzRjVURyRmY4NUxGcTBJS3g1OHVEVk9fMWtmRlFZb3FkaE1laFZib2kxOUlSbEZkTGxqNXpjSUhIdXNad09WU01xb0wtVVVJeUo?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zSHFMWGdIaXhrV3dZWWtSUnloTmdxMmNqeWtzTDZ3dFFMM3lEUDg3azZ6RzRjVURyRmY4NUxGcTBJS3g1OHVEVk9fMWtmRlFZb3FkaE1laFZib2kxOUlSbEZkTGxqNXpjSUhIdXNad09WU01xb0wtVVVJeUo?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "北京大学中层干部人工智能素养提升专题研修班举行 - 北京大学新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PSi1pVzltOVhlRU84TEdGYy15TnFFM0FmM2xUUllTUFVuZGZkT083UzUtd1F4dUlFcDRIczJxSjU5TFRsVGk0aFBSWjJLbE9QLUtWUnJ3Tk0?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PSi1pVzltOVhlRU84TEdGYy15TnFFM0FmM2xUUllTUFVuZGZkT083UzUtd1F4dUlFcDRIczJxSjU5TFRsVGk0aFBSWjJLbE9QLUtWUnJ3Tk0?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "北京医疗机构明年普遍落地人工智能产品 百年老院为机房配上“AI管家” - 北京市人民政府门户网站",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LLUh0VDlJczU0U3g1akloZ2JJUjU1VUV2OHNQY2htNTgyUG1ESUtJMkY2aWRCNnlEMTN1UldycS1HenJVUmNNRG5fZzVsQ3NjTFBhd21wRnhCcWw1bzlidU9sRnk1OEZQVkh1Z1BqWlZ6akNEUFdsVi1sRGN4TXM?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LLUh0VDlJczU0U3g1akloZ2JJUjU1VUV2OHNQY2htNTgyUG1ESUtJMkY2aWRCNnlEMTN1UldycS1HenJVUmNNRG5fZzVsQ3NjTFBhd21wRnhCcWw1bzlidU9sRnk1OEZQVkh1Z1BqWlZ6akNEUFdsVi1sRGN4TXM?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "人工智能元数空间发布AI for Science全链条创新加速- 中国日报网 - China Daily",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9RaGN4V2RlNzRPLUVGXzdqcGk1cExadmZFYjF6Y0ZCSldiRlZCMUIwcll6Q044SlFkcW10dmJVSXdvRXNiU0xzUk12dkx3ZlVYMnFDTHIycGxlLS10UjFFWVFCMmtBYkZZSHlvZFNodU9oTTFxRGIwNTVrRQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9RaGN4V2RlNzRPLUVGXzdqcGk1cExadmZFYjF6Y0ZCSldiRlZCMUIwcll6Q044SlFkcW10dmJVSXdvRXNiU0xzUk12dkx3ZlVYMnFDTHIycGxlLS10UjFFWVFCMmtBYkZZSHlvZFNodU9oTTFxRGIwNTVrRQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版） - 东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tcEptQUw2b3J5dng4ZVpVa1VOVC1hZGYtWno3dWZTODVMQUdXbEV4ektoc2dqZ0VULTBqc0ZObXFfZ1pjX0JjMGtweC1sMTdoZWNHeDRlWTF4OGxHWHZKT3ZDRFlOZw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tcEptQUw2b3J5dng4ZVpVa1VOVC1hZGYtWno3dWZTODVMQUdXbEV4ektoc2dqZ0VULTBqc0ZObXFfZ1pjX0JjMGtweC1sMTdoZWNHeDRlWTF4OGxHWHZKT3ZDRFlOZw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "从“备选”走向“主桌” RISC-V竞逐AI增量市场 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBIYWl2V0lPcUdpMnhBbjgzNFJ4TjNJM0FHR3RFVmE0Q3NtX1h0REVKRHk3djc1eUhWa3c4V2lnX2V5MjJUQngySA?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBIYWl2V0lPcUdpMnhBbjgzNFJ4TjNJM0FHR3RFVmE0Q3NtX1h0REVKRHk3djc1eUhWa3c4V2lnX2V5MjJUQngySA?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI走进物理世界，广东走到哪一步了？ - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON21lR1J0TGVuVjg4VXpwRVlKLVFQVjU4QzVCZDRBNFdOWWo2THNoOEhxVVdEVlhEVEFHdDMya3NYRklYX3lkWnN1a19HenZQRUV1X2hDd0x2ZkpfNWJZenVocW1ldjYwNXBibU5MN1FINXluNVZfVEtNRzRaTEFXVlVrc1MwYTJKOXNtTA?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON21lR1J0TGVuVjg4VXpwRVlKLVFQVjU4QzVCZDRBNFdOWWo2THNoOEhxVVdEVlhEVEFHdDMya3NYRklYX3lkWnN1a19HenZQRUV1X2hDd0x2ZkpfNWJZenVocW1ldjYwNXBibU5MN1FINXluNVZfVEtNRzRaTEFXVlVrc1MwYTJKOXNtTA?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "“交能智汇通”再添新品 AI赋能零碳货运走廊建设 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UZU5IRXl5Tld6YWhSOXlJUUttWnpPNTIwY0x2dVBhaUYzR2ZpUkRHeldVdzZOY3QxcVBEVzJBUVlEclF5Ymp4Qms3NEJjVktyLXl1cm5oWE04ZGJkOFYwUVpXNG0zb0NnLU1CUkdJRm0?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UZU5IRXl5Tld6YWhSOXlJUUttWnpPNTIwY0x2dVBhaUYzR2ZpUkRHeldVdzZOY3QxcVBEVzJBUVlEclF5Ymp4Qms3NEJjVktyLXl1cm5oWE04ZGJkOFYwUVpXNG0zb0NnLU1CUkdJRm0?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "走进千行百业，AI需要一套全球通用语言 - 观察者网",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OZ1RaYThzM3lXeGNPek8zYlo5YkNrWHlESHAtMlNZV2Q0NzM3VGM1VFM0clBmTjlNeHBZanl1ME5oVnNaOGI0MXhPZVRNQXF4cy0zZWxFVDNjYXhza2hBVk01dGtDdlBySXF2UA?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OZ1RaYThzM3lXeGNPek8zYlo5YkNrWHlESHAtMlNZV2Q0NzM3VGM1VFM0clBmTjlNeHBZanl1ME5oVnNaOGI0MXhPZVRNQXF4cy0zZWxFVDNjYXhza2hBVk01dGtDdlBySXF2UA?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI眼镜密集上新 全彩显示成下一个竞争锚点 - 中国经营网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1palhCWDM3TmxRUXJEUTk5QUQ4d24tczExTjFlbktaVDM5X2huampuWW1vc0JkbkxZckV6MWx5WlNSTVg0Y2MydE5hT0JvR0w3OXR3LU9BcWR4bW9mVEdTOWxn?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1palhCWDM3TmxRUXJEUTk5QUQ4d24tczExTjFlbktaVDM5X2huampuWW1vc0JkbkxZckV6MWx5WlNSTVg0Y2MydE5hT0JvR0w3OXR3LU9BcWR4bW9mVEdTOWxn?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "华尔街老兵强调AI建设放缓实际上是利好 整体发展不会受政治影响 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HeUw1YzQ1RzhLN0hGbzBlcVotdnlVLWFYYkJhd25tN0xwMjNmb0h2a2d1ejc4SlJhaFNSZnpNSHVQejFscVVFSA?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HeUw1YzQ1RzhLN0hGbzBlcVotdnlVLWFYYkJhd25tN0xwMjNmb0h2a2d1ejc4SlJhaFNSZnpNSHVQejFscVVFSA?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "Anthropic早期投资人指责AI实验室重利润轻安全 呼吁暂停训练新模型 - 东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rVE5hZ0xiVERnOEUxaFkxWkw0U2J1d2dfbWJHY3h4NEdFODhMUEpyU1lWcUladWM2NTFiaWZqcGt1a0xJN3U4ZUJZUUtxRmNWcHNiNk9sb3lCQ3BFSWcxRzJPdHQydw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rVE5hZ0xiVERnOEUxaFkxWkw0U2J1d2dfbWJHY3h4NEdFODhMUEpyU1lWcUladWM2NTFiaWZqcGt1a0xJN3U4ZUJZUUtxRmNWcHNiNk9sb3lCQ3BFSWcxRzJPdHQydw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "浪潮信息彭震：AI更像“好学却易犯错的青年” 企业AI转型必须走出“个人效率工具”的误区 - 东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CWnhfbkJZZ0xtLWc0YmltQXNiZm1PREIxSi0wSi1EODFubmlKOWQtRHhLX2pFbV9lZ0pZcUE2LU5KSTJfLXVsclVfcGloSWNJY0E3SVJlOTNETkFhOHJQSHlqUmxtQQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CWnhfbkJZZ0xtLWc0YmltQXNiZm1PREIxSi0wSi1EODFubmlKOWQtRHhLX2pFbV9lZ0pZcUE2LU5KSTJfLXVsclVfcGloSWNJY0E3SVJlOTNETkFhOHJQSHlqUmxtQQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "亚马逊高管勾勒AI硬件路线图：2027年起公司将陆续推出多款移动AI设备 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9KbVBCU0otc1o0ZXBxSVoxSWJuOGMwX09EckFsbVEzVTdseE1ZenZ6R3BZczdnbG1SX29ZT05faXR2aWtSZU5Maw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9KbVBCU0otc1o0ZXBxSVoxSWJuOGMwX09EckFsbVEzVTdseE1ZenZ6R3BZczdnbG1SX29ZT05faXR2aWtSZU5Maw?oc=5"
+    }
+  ]
+}
