@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-13",
+  "fetchedAt": "2026-12-13T09:36:51.532Z",
+  "total": 30,
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "score": 171,
+      "comments": 148,
+      "discuss": "https://news.ycombinator.com/item?id=50869544"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "score": 103,
+      "comments": 34,
+      "discuss": "https://news.ycombinator.com/item?id=50868134"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+      "url": "https://100toolkit.com/blog/uvb-76/",
+      "score": 50,
+      "comments": 21,
+      "discuss": "https://news.ycombinator.com/item?id=50869673"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Hacker News Power Tools",
+      "url": "https://veeragoni.github.io/hackernews-powertools/",
+      "score": 39,
+      "comments": 21,
+      "discuss": "https://news.ycombinator.com/item?id=50867755"
+    },
+    {
+      "source": "hackernews",
+      "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+      "url": "https://twitter.com/kjaved_/status/2131425163702874339",
+      "score": 30,
+      "comments": 10,
+      "discuss": "https://news.ycombinator.com/item?id=50870210"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "score": 25,
+      "comments": 5,
+      "discuss": "https://news.ycombinator.com/item?id=50868301"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "score": 17,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50869724"
+    },
+    {
+      "source": "hackernews",
+      "title": "SciFi Book Awards Browser",
+      "url": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid",
+      "score": 16,
+      "comments": 10,
+      "discuss": "https://news.ycombinator.com/item?id=50872955"
+    },
+    {
+      "source": "hackernews",
+      "title": "A.I. Wealth Is Transforming Philanthropy",
+      "url": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
+      "score": 16,
+      "comments": 10,
+      "discuss": "https://news.ycombinator.com/item?id=50869116"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Would knowing the interview process upfront change where you apply?",
+      "url": "https://news.ycombinator.com/item?id=50869529",
+      "score": 13,
+      "comments": 15,
+      "discuss": "https://news.ycombinator.com/item?id=50869529"
+    },
+    {
+      "source": "hackernews",
+      "title": "Astra 6.3 users are finding unknown shipwrecks",
+      "url": "https://twitter.com/georgepickett/status/2131802968613949635",
+      "score": 13,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50868623"
+    },
+    {
+      "source": "hackernews",
+      "title": "JD Vance warns CEOs that growing economic inequality will lead to US socialism",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
+      "score": 12,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50872525"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Local Git hook for active code review (Help needed)",
+      "url": "https://afonsopaiva.github.io/kanko/",
+      "score": 11,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50872399"
+    },
+    {
+      "source": "hackernews",
+      "title": "An AI Firm Found Chinese Code in 22 Security-Vetted US Military SW Packages",
+      "url": "https://www.ibtimes.com/air-force-restricts-platform-one-over-code-dependencies-3810786",
+      "score": 10,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50872368"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI Effect",
+      "url": "https://en.wikipedia.org/wiki/AI_effect",
+      "score": 10,
+      "comments": 3,
+      "discuss": "https://news.ycombinator.com/item?id=50872297"
+    },
+    {
+      "source": "google-news",
+      "title": "OECD调查：每天用AI工作的人仅占6% 全球AI应用仍停留在浅层 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nNElTdWZUUE5naWpvUXhGTWdyU2ZGZk5UTG9QYVIxV1ZnaEMtcndLbkFaNEFVR0VkSlFQNkdyd0Fna0xFc0MtaA?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nNElTdWZUUE5naWpvUXhGTWdyU2ZGZk5UTG9QYVIxV1ZnaEMtcndLbkFaNEFVR0VkSlFQNkdyd0Fna0xFc0MtaA?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "香港：AI让特殊教育更暖心 - 人民日报",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc1J3WnlaZlpLa2RHRFpHMS1VMEpvbWtVSmtJSW5CSG5mRjRvZjdyaDdBS0F1dkVZWno2NXN1SnVpTE8wQ0pLR2NjYUhyejdOWkJ1NmdGbEhmOG5FeXRDdFhwNGdRLWVwMHg2ZVZrX2I5S1lpMW9FekRwU1p4WC1KVlRyWQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc1J3WnlaZlpLa2RHRFpHMS1VMEpvbWtVSmtJSW5CSG5mRjRvZjdyaDdBS0F1dkVZWno2NXN1SnVpTE8wQ0pLR2NjYUhyejdOWkJ1NmdGbEhmOG5FeXRDdFhwNGdRLWVwMHg2ZVZrX2I5S1lpMW9FekRwU1p4WC1KVlRyWQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "学生开发的AI工具成为北大附中科技节开幕式主角 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhNkVQVG5oa0NUNFBadFo3LVJfa3Q3SFNraV90UjdYR2hLQ1RCUlBFSHRXVUptdHhnSkZ3QVd3b1RQZzJJVmZCaHNYWVJjVlhwNExOZTFwT1VIeV8xaWhWU3pUaW9Lb204M2RoSzRHNVo?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhNkVQVG5oa0NUNFBadFo3LVJfa3Q3SFNraV90UjdYR2hLQ1RCUlBFSHRXVUptdHhnSkZ3QVd3b1RQZzJJVmZCaHNYWVJjVlhwNExOZTFwT1VIeV8xaWhWU3pUaW9Lb204M2RoSzRHNVo?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "【专题报道 | 前方视野】人工智能介入核武器决策：人类能否守住核战争的最后防线？ - UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93V24tcGdWOWhpWTNXV0JMZGJmZExVaXdPTmk3UlllQU5sMVZyRDVDN3ROWERldnkzYlVLa09oc01fenlSU0pwRWFXZFNhNnN6d2Q3UHp1Zw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93V24tcGdWOWhpWTNXV0JMZGJmZExVaXdPTmk3UlllQU5sMVZyRDVDN3ROWERldnkzYlVLa09oc01fenlSU0pwRWFXZFNhNnN6d2Q3UHp1Zw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "探讨中韩人工智能法律研究与实务合作 这场交流活动在渝举行 - 华龙网",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsRlpaRUtXUy1SQ0dIclNTckNqNEF2Q0ZWSlRHMl9rTkpBNzhDd1BidTVjc3JtRzVnRDl3a0ExYWR5bjdHZzU2X21pTU42cm9XWlI5S0M2TUxwOUpma2NqTVg0V3c1NldPazFZ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsRlpaRUtXUy1SQ0dIclNTckNqNEF2Q0ZWSlRHMl9rTkpBNzhDd1BidTVjc3JtRzVnRDl3a0ExYWR5bjdHZzU2X21pTU42cm9XWlI5S0M2TUxwOUpma2NqTVg0V3c1NldPazFZ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "六项AI智能体亮相宝山，生物医药的“智能时刻”来了！ - 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UekZBSkVlZ3dBSkFEQTlFZU92cFQzc1RiaGVNR0t2MHdPbTk4S3k3OVpUS2Y4MjllTF9EWHd2WEhhTkdGSldWNi1MN1N4NEVtSUpiYmdJQTNJZw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UekZBSkVlZ3dBSkFEQTlFZU92cFQzc1RiaGVNR0t2MHdPbTk4S3k3OVpUS2Y4MjllTF9EWHd2WEhhTkdGSldWNi1MN1N4NEVtSUpiYmdJQTNJZw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "对话“硅谷创投教父”：AI不是泡沫，无论多少算力都会被用完 - 观察者网",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XRHFHaTVpb2J6Rl9tTDhONEVTbEVPNllpTFRpSWtXMm8tQ3FHMGZ3WE1xSkZBQnRfMzZoM3BCeFlfRUxRb1h4R1ZJMWZpbG9Qb3ZnRTNWZ1VZRGtQbXZ3aS1mNFI?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XRHFHaTVpb2J6Rl9tTDhONEVTbEVPNllpTFRpSWtXMm8tQ3FHMGZ3WE1xSkZBQnRfMzZoM3BCeFlfRUxRb1h4R1ZJMWZpbG9Qb3ZnRTNWZ1VZRGtQbXZ3aS1mNFI?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon 北京 - InfoQ.cn",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JTERVdlBieGdjTjhzMlN3d3RKRzJrMmxlTTV5RWJEVV9IWHZEanBRenlVY2RwdnhHcDcweWFNV1ZoN044amh5bnZFb1B3Zkk0OVBRWlBTSGs2dTRCYnc?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JTERVdlBieGdjTjhzMlN3d3RKRzJrMmxlTTV5RWJEVV9IWHZEanBRenlVY2RwdnhHcDcweWFNV1ZoN044amh5bnZFb1B3Zkk0OVBRWlBTSGs2dTRCYnc?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "清华专家：如何不被AI代替思考，可能才是新一轮就业竞争关键 - 北京日报",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY3NobWtycXZlcmd5NnBocEk4SzlWaVFIZE1lWWk4NFhyYXA3d25scmNzMW54a0pfQmRValdSRTZxbXJDeDlGSjJaeGNTRVpBVGk2S1Q3aGN1Zk92dHNoazVZTmk3OVJuQ1RwamVXUXU4VkpGMHZkTXNLczNrRlJ4bQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY3NobWtycXZlcmd5NnBocEk4SzlWaVFIZE1lWWk4NFhyYXA3d25scmNzMW54a0pfQmRValdSRTZxbXJDeDlGSjJaeGNTRVpBVGk2S1Q3aGN1Zk92dHNoazVZTmk3OVJuQ1RwamVXUXU4VkpGMHZkTXNLczNrRlJ4bQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "把握人工智能“金砖机遇”（环球热点） _经济观察 - 人民论坛网",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9na1lyQ1hFUmIxVi0tNFlDT05YMW9qQkJick5ReXFuMUk1Tlhma2kxazRpeVN2aVhvVXZ0SzhKLVFLc0hsalp0YmdOSzFVN2d6X21JM1VsMVUzQQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9na1lyQ1hFUmIxVi0tNFlDT05YMW9qQkJick5ReXFuMUk1Tlhma2kxazRpeVN2aVhvVXZ0SzhKLVFLc0hsalp0YmdOSzFVN2d6X21JM1VsMVUzQQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "应该是AI的利好了 - 中国基金报",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lTEc5YktKWFR3RjRaNUJZUklZX0JXaTZLc2VxUWM5NFdtbEtEUHY2SzVYTjU1YVZ2TE92UWNLeURkRmt2TUluaGtTWHdsaUFXd1JhQklwQjRlUzFDc1ItR3N1TVdMQlFnRktGVVlFUzVGS1U3bzVxS2tn?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lTEc5YktKWFR3RjRaNUJZUklZX0JXaTZLc2VxUWM5NFdtbEtEUHY2SzVYTjU1YVZ2TE92UWNLeURkRmt2TUluaGtTWHdsaUFXd1JhQklwQjRlUzFDc1ItR3N1TVdMQlFnRktGVVlFUzVGS1U3bzVxS2tn?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI引力“上”场｜执象机器人：以自研模型赋能智慧康养 - 新华网浙江",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVFF3V3U4d1AzcktFeWtCQXpXanpLRENwdUxCUUNNUkxpcTJfYnJGeHcxYlRLcEJyVG52MjZpcC1VeHdWNF8wWmZxNTZySUxZQ3FxYXRScHR1bWlhcmFGbzFWRERNZVJ4VjJQLUVWR3cwV1dTMWM1SUVxVUFDeDQzS253?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVFF3V3U4d1AzcktFeWtCQXpXanpLRENwdUxCUUNNUkxpcTJfYnJGeHcxYlRLcEJyVG52MjZpcC1VeHdWNF8wWmZxNTZySUxZQ3FxYXRScHR1bWlhcmFGbzFWRERNZVJ4VjJQLUVWR3cwV1dTMWM1SUVxVUFDeDQzS253?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI智能体算力需求狂飙！马斯克：两三年后消耗token将达到人类千倍 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1SaWdzTDB1RnRoVlpmc29aZ1VkTzhCR25HN3h1RDRZT01PTDNzV3Q5bmZsdmtiWjdMdUNNZjhWZGF5clNiT3p3cQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1SaWdzTDB1RnRoVlpmc29aZ1VkTzhCR25HN3h1RDRZT01PTDNzV3Q5bmZsdmtiWjdMdUNNZjhWZGF5clNiT3p3cQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "陆军《战魂》AI微短剧《白刃格斗英雄连》上线 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YWWtzSDgya1ZsODd2YnFVRUVkckVwN1hQWndlV25VNTNOTFFHeUlLOW5oVXF4LUppREhRLVoxUmY2RFJaUV9OOWxUd1pCTHJPZzBXNW9IRWFjSTZocl9TNzhnbElacWpPUGp4WHVXMTY?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YWWtzSDgya1ZsODd2YnFVRUVkckVwN1hQWndlV25VNTNOTFFHeUlLOW5oVXF4LUppREhRLVoxUmY2RFJaUV9OOWxUd1pCTHJPZzBXNW9IRWFjSTZocl9TNzhnbElacWpPUGp4WHVXMTY?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI时代，文学创作形式变了吗？刘震云：还是习惯用纸笔 - 北京日报",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMGQyVTgwdjczLUk3ZUV2eTVqdENqMzljaXRWX19pTGNDWnhjYU5TbjMyWUxkM2YzYkhlblhzTUowRzNKT1E3MmFaanE1OHlRZzY5VXhvZ1NrbG16eGJaZnRkMkQ1U3Y5YnJkdFVveUdoM3J4Z3ptSUxzTzNZajl2ajczRHA3QkRXWFJDbENaX05ZLXhIdzBRQlRPQ1diNmV0VFZieU14b1YtbXZQY2c?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMGQyVTgwdjczLUk3ZUV2eTVqdENqMzljaXRWX19pTGNDWnhjYU5TbjMyWUxkM2YzYkhlblhzTUowRzNKT1E3MmFaanE1OHlRZzY5VXhvZ1NrbG16eGJaZnRkMkQ1U3Y5YnJkdFVveUdoM3J4Z3ptSUxzTzNZajl2ajczRHA3QkRXWFJDbENaX05ZLXhIdzBRQlRPQ1diNmV0VFZieU14b1YtbXZQY2c?oc=5"
+    }
+  ]
+}
