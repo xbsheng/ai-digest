@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
-  "fetchedAt": "2026-12-13T09:36:51.532Z",
-  "total": 30,
+  "fetchedAt": "2026-12-13T09:39:12.911Z",
+  "total": 50,
   "items": [
     {
       "source": "hackernews",
@@ -242,6 +242,30 @@
       "score": 0,
       "comments": 0,
       "discuss": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMGQyVTgwdjczLUk3ZUV2eTVqdENqMzljaXRWX19pTGNDWnhjYU5TbjMyWUxkM2YzYkhlblhzTUowRzNKT1E3MmFaanE1OHlRZzY5VXhvZ1NrbG16eGJaZnRkMkQ1U3Y5YnJkdFVveUdoM3J4Z3ptSUxzTzNZajl2ajczRHA3QkRXWFJDbENaX05ZLXhIdzBRQlRPQ1diNmV0VFZieU14b1YtbXZQY2c?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "习近平清洗上海市委书记陈吉宁的背后：AI政策分歧 - 华尔街日报中文网",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTkJrcVctc1FJVkJHVDhBVmlZSXBGWkowMWFsN3BXYnREaHdYWVV4TlpkdGxjQ1BNaURmUmxYUXdNbUlNaUIxOWdGQmphX1M4QjBwZjVwMGpiVTZrMXhQRWtJbGhnRFJQcHhyUFg4aHZEMWxfZHE2SncxYUVkZEc4YmxSMFFlakpHYmNDSTA4OUg4RHVjaXNwWg?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTkJrcVctc1FJVkJHVDhBVmlZSXBGWkowMWFsN3BXYnREaHdYWVV4TlpkdGxjQ1BNaURmUmxYUXdNbUlNaUIxOWdGQmphX1M4QjBwZjVwMGpiVTZrMXhQRWtJbGhnRFJQcHhyUFg4aHZEMWxfZHE2SncxYUVkZEc4YmxSMFFlakpHYmNDSTA4OUg4RHVjaXNwWg?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发 - InfoQ.cn",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aalNBcG9Ha2NmSXpMSndCX3l5QWtMX1JDNnZHaFMweGlXVC15bDAtTXVRMGRfTzl2OFltYUJCVUxLREFHSERpcVVSMUZpdlZhdk84Y0MyZ2ZvWXNKaWc?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aalNBcG9Ha2NmSXpMSndCX3l5QWtMX1JDNnZHaFMweGlXVC15bDAtTXVRMGRfTzl2OFltYUJCVUxLREFHSERpcVVSMUZpdlZhdk84Y0MyZ2ZvWXNKaWc?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "香港WAIC|当楼宇开始思考：AI正在重构一栋楼的价值 - 观察者网",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10dVhycGhLOGs5Zkt3dlVPVVBCblNfR3hmOGl3UkZrVXFZQUMtWWpmVkRpeTVJU3BUMkNidjNQT3RaOFFSTDhZVnFOQk45aDdINGZXWEZWNDhsSWVOQ2lsWUlQNnpPbU9JNi1xQmt5V3ZBT0lZ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10dVhycGhLOGs5Zkt3dlVPVVBCblNfR3hmOGl3UkZrVXFZQUMtWWpmVkRpeTVJU3BUMkNidjNQT3RaOFFSTDhZVnFOQk45aDdINGZXWEZWNDhsSWVOQ2lsWUlQNnpPbU9JNi1xQmt5V3ZBT0lZ?oc=5"
     }
   ]
 }
