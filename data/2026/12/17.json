@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-17",
+  "fetchedAt": "2026-12-17T02:21:18.262Z",
+  "total": 50,
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "score": 327,
+      "comments": 123,
+      "discuss": "https://news.ycombinator.com/item?id=50927980"
+    },
+    {
+      "source": "hackernews",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "score": 234,
+      "comments": 96,
+      "discuss": "https://news.ycombinator.com/item?id=50925298"
+    },
+    {
+      "source": "hackernews",
+      "title": "Muse Ember 1.1",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "score": 127,
+      "comments": 52,
+      "discuss": "https://news.ycombinator.com/item?id=50925648"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "score": 114,
+      "comments": 22,
+      "discuss": "https://news.ycombinator.com/item?id=50927560"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenCode – Degraded Performance",
+      "url": "https://opencode.ai/status/",
+      "score": 26,
+      "comments": 9,
+      "discuss": "https://news.ycombinator.com/item?id=50926021"
+    },
+    {
+      "source": "hackernews",
+      "title": "Evaluating AI agents on open-ended computer architecture design",
+      "url": "https://arxiv.org/abs/2612.21142",
+      "score": 15,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50925475"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: What happened to Anthropic's C compiler?",
+      "url": "https://news.ycombinator.com/item?id=50924910",
+      "score": 9,
+      "comments": 3,
+      "discuss": "https://news.ycombinator.com/item?id=50924910"
+    },
+    {
+      "source": "hackernews",
+      "title": "Muse Video 2 and Muse Image 2",
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "score": 8,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50927093"
+    },
+    {
+      "source": "hackernews",
+      "title": "Axiom Math and the OpenSSL Foundation formally verified OpenSSL's TLS 1.3 client",
+      "url": "https://axiommath.ai/research/verifying-openssl/",
+      "score": 8,
+      "comments": 3,
+      "discuss": "https://news.ycombinator.com/item?id=50924049"
+    },
+    {
+      "source": "hackernews",
+      "title": "No voice model won. Loop engineering did",
+      "url": "https://sentanis.ai/blog/fnol-voice-agent-benchmarks",
+      "score": 6,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50924144"
+    },
+    {
+      "source": "hackernews",
+      "title": "Half of all AI companies could fail in the next 5 years, former Cisco CEO warns",
+      "url": "https://finance.yahoo.com/technology/article/half-of-all-ai-companies-could-fail-in-the-next-5-years-former-cisco-ceo-warns-174137394.html",
+      "score": 5,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50924197"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI anxiety moves from layoff worries to existential fears",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/ai-anxiety-moves-layoff-worries-existential-fears-2026-12-16/",
+      "score": 5,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50924007"
+    },
+    {
+      "source": "hackernews",
+      "title": "Why Airbus A320neo Successor May Need Folding Wingtips Just to Fit Standard Gate",
+      "url": "https://simpleflying.com/why-airbus-a320neo-successor-folding-wingtips-fit-standard-118-foot-gate/",
+      "score": 4,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50927141"
+    },
+    {
+      "source": "hackernews",
+      "title": "Kentucky Attorney General joins multi-state lawsuit against major AI companies",
+      "url": "https://www.wkyufm.org/news/2026-12-16/kentucky-attorney-general-joins-multi-state-lawsuit-against-major-ai-companies-seeking-industry-regulations",
+      "score": 4,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50925708"
+    },
+    {
+      "source": "google-news",
+      "title": "人权高专：必须加强人工智能监管 确保人权和人类控制 - UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IV2g4T2Rsa0RpOXZlRzdUV3A0RnVwREJVSDRjUmthRTZCR3NpcjAwbk04bjlqWVlUNUsyT1V0LWhBNjBnZXg3a1V2LWwybXpIWEdfWjMzUQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IV2g4T2Rsa0RpOXZlRzdUV3A0RnVwREJVSDRjUmthRTZCR3NpcjAwbk04bjlqWVlUNUsyT1V0LWhBNjBnZXg3a1V2LWwybXpIWEdfWjMzUQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI时代更需要共同阅读（人民锐评） - 人民日报",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EUlZFUVAzSi1JMlo2TzhYU0ZudVhTakVpZGxZbG5RcXN1SXJMWWxlckY0X2ZjRGkyR3E2QkRGQkp1TXRMTGNzb1o4dXNVTmdxZGcwaVdqcnR4R3dvUmdTdVQwYUhlRjY2QklRdVViQU1KNEVHWHVCNDZReDZTMjg?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EUlZFUVAzSi1JMlo2TzhYU0ZudVhTakVpZGxZbG5RcXN1SXJMWWxlckY0X2ZjRGkyR3E2QkRGQkp1TXRMTGNzb1o4dXNVTmdxZGcwaVdqcnR4R3dvUmdTdVQwYUhlRjY2QklRdVViQU1KNEVHWHVCNDZReDZTMjg?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "学校与阿里巴巴签署高校AI公益支持计划捐赠协议 - 大连理工大学新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WbmxxaERPRzA2YnRjNUVHb25sSUhQZF9kNGpvcVRia3J0bUEyYTNGOFlIaXJLY0lINTJRYlJ3WjFPWU5LSHlqcnRYME5mX0VldUNxNWxlUFo?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WbmxxaERPRzA2YnRjNUVHb25sSUhQZF9kNGpvcVRia3J0bUEyYTNGOFlIaXJLY0lINTJRYlJ3WjFPWU5LSHlqcnRYME5mX0VldUNxNWxlUFo?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "2027年，人工智能将走向何方 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFcnBsazhXbU9TbWJtSVhEejhyMy1NXzJlbFAycDNOQTBpcmprTUZaOG5lTWoxWUdIWXg2Q1JHUTZveHBJWndCcUxiR1ZEaFVLQS1CMUNUcnZfaHBOaTA2a0toWnBIbTMzc05NeWkxdUg?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFcnBsazhXbU9TbWJtSVhEejhyMy1NXzJlbFAycDNOQTBpcmprTUZaOG5lTWoxWUdIWXg2Q1JHUTZveHBJWndCcUxiR1ZEaFVLQS1CMUNUcnZfaHBOaTA2a0toWnBIbTMzc05NeWkxdUg?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "生成式AI如何规范使用？一图读懂—— - 中国教育和科研计算机网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpZUlBTlQwMWhrLUZJUmRaMFNpeGZBNFlEOU56ZVhUS0ROdkNfUTJYVENJYUdYUS1pbi1CbG5paTVMeHNLWUxXWktiRjJRZktKY0NjeWxhUXo4QUNlelEtWFQyVlJsNms3X0d0X1g3S2wxdw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpZUlBTlQwMWhrLUZJUmRaMFNpeGZBNFlEOU56ZVhUS0ROdkNfUTJYVENJYUdYUS1pbi1CbG5paTVMeHNLWUxXWktiRjJRZktKY0NjeWxhUXo4QUNlelEtWFQyVlJsNms3X0d0X1g3S2wxdw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "“十五五”时期人工智能赋能长征国家文化公园治理的优势与路径 - 七一网",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT0FxY2RKUzNrb1ZuTURSMkd0eXhuWEo4Z3VFRG9YZmE5LTRHeDI2S015d2hOUTcxM3BkLWQwNDIwMjhFdEs0TzI1aG5OMFBWUWZQemRZNjF3eGExdUN6SzZscVZ4SG8zMTFHVEV2bWdzdDBMTHFOaDRQMFFINS15TTRGY2hoZUpwd0EtbWtOX1MwNXd3NTFjQQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT0FxY2RKUzNrb1ZuTURSMkd0eXhuWEo4Z3VFRG9YZmE5LTRHeDI2S015d2hOUTcxM3BkLWQwNDIwMjhFdEs0TzI1aG5OMFBWUWZQemRZNjF3eGExdUN6SzZscVZ4SG8zMTFHVEV2bWdzdDBMTHFOaDRQMFFINS15TTRGY2hoZUpwd0EtbWtOX1MwNXd3NTFjQQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "打造人工智能公共算力平台 - 光明网",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6M1V0RHRfYTJEM1pTRHI1UC1FWHRpU2MxNXBrME55ODJ3eFpIQmNZbldYSXFXODNCSjJ3djNqOUc2TXhnUnJka1huMWFNUENKc3E4TVpKRG01SUMzUjA5SA?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6M1V0RHRfYTJEM1pTRHI1UC1FWHRpU2MxNXBrME55ODJ3eFpIQmNZbldYSXFXODNCSjJ3djNqOUc2TXhnUnJka1huMWFNUENKc3E4TVpKRG01SUMzUjA5SA?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "浙江义乌：创意叠加AI 羊年年货赶单忙 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15SGFFeWRFOEJraGxYak5WUEdkR2dtNTdfR0RKMGhBbmE4bjc0bmRPdlJmRDJERm1FUWd2dldVa2JiaWhpYVdYZnZRNVJNNXdFaTBERFBjc2syWFJxM1FIZThJV1JIdlBiRk1LNG41M2l0M2hQcEZaVFZldlI?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15SGFFeWRFOEJraGxYak5WUEdkR2dtNTdfR0RKMGhBbmE4bjc0bmRPdlJmRDJERm1FUWd2dldVa2JiaWhpYVdYZnZRNVJNNXdFaTBERFBjc2syWFJxM1FIZThJV1JIdlBiRk1LNG41M2l0M2hQcEZaVFZldlI?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "津企参与制作 用AI“拍” 赛车戏 - 天津日报",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV0EyRVRJTUFYWDJMUGMwdnhDTVliSHNGUGtxVTFnSHN1Ni1sYU5lVFlwU3hJLTZVNG9naVNHcHdDT0tsUWFqYlpvM0VVMHNsSnNvVzUwcmJWOHlLME1FQmJnZmgwcHdrUDIyR3JjZDJNdHJ1cUVOenNqZWxaNWhYclVR?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV0EyRVRJTUFYWDJMUGMwdnhDTVliSHNGUGtxVTFnSHN1Ni1sYU5lVFlwU3hJLTZVNG9naVNHcHdDT0tsUWFqYlpvM0VVMHNsSnNvVzUwcmJWOHlLME1FQmJnZmgwcHdrUDIyR3JjZDJNdHJ1cUVOenNqZWxaNWhYclVR?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "以空间智能打开物理AI产业化新空间 - 中国经济网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kUTZaNXFSb1dnbFRTOTdpbWFJa0ZKdXNkVGsyTl93MnFaaHpQbng4dDlCRElVLWkwTG04TFNUdEcyZVkzT2R3Q2F0bVFldld0aFBmeHA4cWl3MWlEbWdhSDRXWTlvems1LWZiNlhVbEhqNWRVcWdn?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kUTZaNXFSb1dnbFRTOTdpbWFJa0ZKdXNkVGsyTl93MnFaaHpQbng4dDlCRElVLWkwTG04TFNUdEcyZVkzT2R3Q2F0bVFldld0aFBmeHA4cWl3MWlEbWdhSDRXWTlvems1LWZiNlhVbEhqNWRVcWdn?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "“没必要当炮灰”：中国AI企业为何不愿使用国产芯片 - 纽约时报中文网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qRFFJLTljQmQtbVZIZXg4NVhoUE8wRmVQMDNYNDRSUXNmekxMWElZbkRaOXBsalBITXJjM183ZENuM0l4RlJDSWVjVGYwTHFYRHEzVGdJVjVCTy1LUTYtZXA2bVFiTDhlV2tpMElHYmI?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qRFFJLTljQmQtbVZIZXg4NVhoUE8wRmVQMDNYNDRSUXNmekxMWElZbkRaOXBsalBITXJjM183ZENuM0l4RlJDSWVjVGYwTHFYRHEzVGdJVjVCTy1LUTYtZXA2bVFiTDhlV2tpMElHYmI?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "美国四州联手起诉中美AI巨头 要求实施独立安全监管 - RFI",
+      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPSlEwWEZuMW9FWk5vTTR3MkJVM1F4N01VRThJS3pDb19xQm5QT1drN1JCNlRXR19STm54Sk9MbURFU2N2Q0ZGVnl3ZnBPYV82MG1lT2hhU3YzTWEyLUNYZFdqQ2lrbkVUT29pekNmaldaV1ZJUFY0a29jQ0lBVjMzV2VXd0ZfamhybEtKWkJ4U0J1eVc5S0Rld21kYThhamtpenoxcGRPc0lOd2l3TkFrX3RfVEp3UVdiS2hoSVFXNVV4TUlEb0YwMF9UWjd4bS1FRWVOUVp5c2hJTUxGeGhHX1luMTJiMndiOEp6T05LM3FzQU0yYnZmQVNlRkx2ZUV0R2h4MWUyWlVzY0FMdmRqbnI0VzZYM0Y5bUstS2lrck5SRVZva0g5cGkxTnFlWWwzZlNKdzNEcmlzQTM3a2RVTXNQaFFIWnphQjl2aWFRdzlEYmx6dXRfMEpZODJ5NV9CZnBVWVB1UjhudE0?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPSlEwWEZuMW9FWk5vTTR3MkJVM1F4N01VRThJS3pDb19xQm5QT1drN1JCNlRXR19STm54Sk9MbURFU2N2Q0ZGVnl3ZnBPYV82MG1lT2hhU3YzTWEyLUNYZFdqQ2lrbkVUT29pekNmaldaV1ZJUFY0a29jQ0lBVjMzV2VXd0ZfamhybEtKWkJ4U0J1eVc5S0Rld21kYThhamtpenoxcGRPc0lOd2l3TkFrX3RfVEp3UVdiS2hoSVFXNVV4TUlEb0YwMF9UWjd4bS1FRWVOUVp5c2hJTUxGeGhHX1luMTJiMndiOEp6T05LM3FzQU0yYnZmQVNlRkx2ZUV0R2h4MWUyWlVzY0FMdmRqbnI0VzZYM0Y5bUstS2lrck5SRVZva0g5cGkxTnFlWWwzZlNKdzNEcmlzQTM3a2RVTXNQaFFIWnphQjl2aWFRdzlEYmx6dXRfMEpZODJ5NV9CZnBVWVB1UjhudE0?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "科学研究 - 【丰田的AI战略】一边自己研发，一边拥抱华为 - 客观日本",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WNzhjTDh0NldKajl1MmJET2h3VTRCRkktd043SER2RXgwamRaNmdrV0xQZ2Z2Qm0yZXROVkNtMC1UZEhVYUZpMFZXOGZ2YWJ6MHJkbnJfV1AwMUJVSHVlOXllbVJXcVJuX0dqMWRnOXZxLXhhbEhhbXJTQQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WNzhjTDh0NldKajl1MmJET2h3VTRCRkktd043SER2RXgwamRaNmdrV0xQZ2Z2Qm0yZXROVkNtMC1UZEhVYUZpMFZXOGZ2YWJ6MHJkbnJfV1AwMUJVSHVlOXllbVJXcVJuX0dqMWRnOXZxLXhhbEhhbXJTQQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI浪潮之思⑤| “数智水管”一松一紧，怎样调节才能让学生更聪明 - 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00Wkk0Wnk5NXBFdDUxVTE2ci1HVl9OUDJnX2d4QTFwUzAxOEFIUXp3TllfelJFVlV2MXhtcTVkbEFzSDNOUHdIeG5STllVcUlqME9OWDloWThBUQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00Wkk0Wnk5NXBFdDUxVTE2ci1HVl9OUDJnX2d4QTFwUzAxOEFIUXp3TllfelJFVlV2MXhtcTVkbEFzSDNOUHdIeG5STllVcUlqME9OWDloWThBUQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI融资凛冬加速到来？Anthropic罕见出手：为数据中心租赁方分担利息 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85WFJ1ZFR2aUJzTjNKLUZDdVdoV1B3TV9yMEZrRDd6ZDFlRE1UUHRDazlnSngycVpXNEUtTzJBRjJBVmVUd3ZNbg?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85WFJ1ZFR2aUJzTjNKLUZDdVdoV1B3TV9yMEZrRDd6ZDFlRE1UUHRDazlnSngycVpXNEUtTzJBRjJBVmVUd3ZNbg?oc=5"
+    }
+  ]
+}
