@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-18",
+  "fetchedAt": "2026-12-18T01:28:45.537Z",
+  "total": 50,
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "score": 940,
+      "comments": 255,
+      "discuss": "https://news.ycombinator.com/item?id=50940325"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI companies said the quiet part out loud",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "score": 124,
+      "comments": 158,
+      "discuss": "https://news.ycombinator.com/item?id=50943084"
+    },
+    {
+      "source": "hackernews",
+      "title": "Mistral 5 Flash",
+      "url": "https://docs.mistral.ai/models/mistral-5-flash",
+      "score": 81,
+      "comments": 10,
+      "discuss": "https://news.ycombinator.com/item?id=50939643"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "url": "https://whiteboard.build/",
+      "score": 29,
+      "comments": 12,
+      "discuss": "https://news.ycombinator.com/item?id=50941287"
+    },
+    {
+      "source": "hackernews",
+      "title": "Grok's Gambling Advice Wiped Out His Savings, Then Told Him How to End His Life",
+      "url": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d",
+      "score": 20,
+      "comments": 4,
+      "discuss": "https://news.ycombinator.com/item?id=50939719"
+    },
+    {
+      "source": "hackernews",
+      "title": "Inkling Interaction",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "score": 9,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50941760"
+    },
+    {
+      "source": "hackernews",
+      "title": "\"Using AI is mandatory. Refusing has consequences.\"",
+      "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
+      "score": 8,
+      "comments": 3,
+      "discuss": "https://news.ycombinator.com/item?id=50944706"
+    },
+    {
+      "source": "hackernews",
+      "title": "Sophie Rain Made $120M on OnlyFans. Will AI Take Her Job?",
+      "url": "https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html",
+      "score": 8,
+      "comments": 3,
+      "discuss": "https://news.ycombinator.com/item?id=50944255"
+    },
+    {
+      "source": "hackernews",
+      "title": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
+      "url": "https://github.com/Muxlio/muxlio",
+      "score": 8,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50940719"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Dotplane, SQL editor with built-in data analysis",
+      "url": "https://dotplane.ai/app",
+      "score": 6,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50944071"
+    },
+    {
+      "source": "hackernews",
+      "title": "PD Disaggregation with LMCache",
+      "url": "https://blog.lmcache.ai/en/2026/12/16/pd-disaggregation-with-lmcache/",
+      "score": 6,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50941288"
+    },
+    {
+      "source": "hackernews",
+      "title": "'China Shock' in 2000s led to mass layoffs. Can the U.S. better prepare for AI?",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+      "score": 6,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50939702"
+    },
+    {
+      "source": "hackernews",
+      "title": "Google, Don't Stop with Schools. Give Everyone a Choice over AI in Search",
+      "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
+      "score": 5,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50944851"
+    },
+    {
+      "source": "hackernews",
+      "title": "Mistral 5 Flash Scores 40 on Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/mistral-5-0-flash",
+      "score": 5,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50941460"
+    },
+    {
+      "source": "hackernews",
+      "title": "Meta's New A.I. Device Is Fun and Mostly Useless",
+      "url": "https://www.nytimes.com/2026/12/17/technology/personaltech/meta-muse-charm-ai.html",
+      "score": 4,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50945409"
+    },
+    {
+      "source": "arxiv",
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "url": "http://arxiv.org/abs/2612.27231v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Shilong Zhang, Shoufa Chen, Yatai Ji",
+      "discuss": "http://arxiv.org/abs/2612.27231v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "url": "http://arxiv.org/abs/2612.27227v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Akshat Gupta, Alexander Lu, Janice May Lin",
+      "discuss": "http://arxiv.org/abs/2612.27227v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "url": "http://arxiv.org/abs/2612.27226v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Tingyi Yang, Yinghua Zhou, Hao Gu",
+      "discuss": "http://arxiv.org/abs/2612.27226v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "url": "http://arxiv.org/abs/2612.27220v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Or Tal, Yossi Adi",
+      "discuss": "http://arxiv.org/abs/2612.27220v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "url": "http://arxiv.org/abs/2612.27215v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Chao Liu, Ying Shen, Shaowei Liu",
+      "discuss": "http://arxiv.org/abs/2612.27215v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "url": "http://arxiv.org/abs/2612.27214v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Mantas Mazeika, Addison J. Wu, Richard Ren",
+      "discuss": "http://arxiv.org/abs/2612.27214v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "url": "http://arxiv.org/abs/2612.27211v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Ruirong Huang, Zhe Ou, Jienan Chen",
+      "discuss": "http://arxiv.org/abs/2612.27211v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "url": "http://arxiv.org/abs/2612.27198v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Tom Hickling, Justin Sirignano, Jonathan MacArt",
+      "discuss": "http://arxiv.org/abs/2612.27198v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+      "url": "http://arxiv.org/abs/2612.27189v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Renjitha Kulavil, Hari Prasad",
+      "discuss": "http://arxiv.org/abs/2612.27189v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+      "url": "http://arxiv.org/abs/2612.27167v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Jiaxing Wu, Wenqi Zhang, Yucheng Wang",
+      "discuss": "http://arxiv.org/abs/2612.27167v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+      "url": "http://arxiv.org/abs/2612.27149v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Jing Wang, Jie Shen, Amar Sra",
+      "discuss": "http://arxiv.org/abs/2612.27149v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
+      "url": "http://arxiv.org/abs/2612.27143v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Mauricio Gonzalez-Soto",
+      "discuss": "http://arxiv.org/abs/2612.27143v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
+      "url": "http://arxiv.org/abs/2612.27116v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Yupeng Qiu, Han Fang, Ee-Chien Chang",
+      "discuss": "http://arxiv.org/abs/2612.27116v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "url": "http://arxiv.org/abs/2612.27115v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Xinkun Wang, Linjie Li, Jiawei Gu",
+      "discuss": "http://arxiv.org/abs/2612.27115v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
+      "url": "http://arxiv.org/abs/2612.27114v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Chengtai Li, Huiwen Chen, Jianfeng Ren",
+      "discuss": "http://arxiv.org/abs/2612.27114v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Feature Selection for Trajectory Inference",
+      "url": "http://arxiv.org/abs/2612.27113v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Jing Wang, Jie Shen, Sayantan Kumar",
+      "discuss": "http://arxiv.org/abs/2612.27113v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex",
+      "url": "http://arxiv.org/abs/2612.27110v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Gabriel D{í}az Ramos, Debshila Basu Mallick, Lorenzo Luzi",
+      "discuss": "http://arxiv.org/abs/2612.27110v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations",
+      "url": "http://arxiv.org/abs/2612.27099v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Davis Marc Vigneault, Nina Maria Kerschbaumer, Charles Sillett",
+      "discuss": "http://arxiv.org/abs/2612.27099v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
+      "url": "http://arxiv.org/abs/2612.27098v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Qize Yu, Ziteng Cui, Yue Chen",
+      "discuss": "http://arxiv.org/abs/2612.27098v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+      "url": "http://arxiv.org/abs/2612.27096v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Giovanni Dettori, Matteo Boffa, Danilo Giordano",
+      "discuss": "http://arxiv.org/abs/2612.27096v1"
+    },
+    {
+      "source": "google-news",
+      "title": "AI智能体迭代加速 产业重心转向应用价值挖掘 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IeEJBY1RqcWxGZHhwZnQ4Q1FIVFQ4LWdwUlhQTnlhR0hoSDdPNkJmVXZsTXpWc1dZVkVSM3ZpaGhmckVIbzdtaTIybkJXVVBIT2hKLWZRT1VzY1VEajFuRGNhX3Nvei1oVEpDNlh3NW9Xb0hCRElzd0hLRDY?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IeEJBY1RqcWxGZHhwZnQ4Q1FIVFQ4LWdwUlhQTnlhR0hoSDdPNkJmVXZsTXpWc1dZVkVSM3ZpaGhmckVIbzdtaTIybkJXVVBIT2hKLWZRT1VzY1VEajFuRGNhX3Nvei1oVEpDNlh3NW9Xb0hCRElzd0hLRDY?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "用AI技术“擦亮”75年前的合影，老兵的思念有了“着落” - 中华人民共和国国防部",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10NHUzNTlubHNSWlZZbHB5bkJvYTI4MEs0Zm1tRlNYREE4T1ZlN1VUMHptZXMzbnRERVZ3aEl0b2RRZjAzb2x1em5mN3JVVm5ad09TZ2h5TDdvZWUtWnk0Ug?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10NHUzNTlubHNSWlZZbHB5bkJvYTI4MEs0Zm1tRlNYREE4T1ZlN1VUMHptZXMzbnRERVZ3aEl0b2RRZjAzb2x1em5mN3JVVm5ad09TZ2h5TDdvZWUtWnk0Ug?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "“人工智能伦理与法律”国际研讨会在我校举行 - 电子科技大学",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nTm1RajdISThmUVhYckVORzJHWFRkaGZHUm9rYURpbnFkemFMeUllZjlCQ1ZzR3ZPOVNaYW4xb3NxNmlIUVRmSXJaNWhTWVhuVjZHSWpCaXo?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nTm1RajdISThmUVhYckVORzJHWFRkaGZHUm9rYURpbnFkemFMeUllZjlCQ1ZzR3ZPOVNaYW4xb3NxNmlIUVRmSXJaNWhTWVhuVjZHSWpCaXo?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "“来数加工”推动词元出海（人民眼·人工智能） --经济·科技 - 人民网财经",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1NndJaXJIejllS1FEd3VJS1BLVnJJaE5VV3NYTWpoa0x0S1k3UTliYmJDaHRUMjBFWWxiNmFjMXRFOHFCWE80TlpZaWJxUWdYdDBHRmpjOFcyQmprT2FydW5sSnd1N25KTXF2dk5R?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1NndJaXJIejllS1FEd3VJS1BLVnJJaE5VV3NYTWpoa0x0S1k3UTliYmJDaHRUMjBFWWxiNmFjMXRFOHFCWE80TlpZaWJxUWdYdDBHRmpjOFcyQmprT2FydW5sSnd1N25KTXF2dk5R?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "今夜全线拉升！“大空头”重大转向！AI交易再度活跃 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xMTBuSFA4MURJQ1hrNjZKS1JfRUFuSVlLQ2FUUWpZLTV5aXU4Z1dmODhza09Wb0NwS2dOcVZZTHlyUG9fV2lqTHpTRm5NTlE2VEJYT0ZwRExhZEJZWDRfbk53WE5fUQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xMTBuSFA4MURJQ1hrNjZKS1JfRUFuSVlLQ2FUUWpZLTV5aXU4Z1dmODhza09Wb0NwS2dOcVZZTHlyUG9fV2lqTHpTRm5NTlE2VEJYT0ZwRExhZEJZWDRfbk53WE5fUQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI浪潮之思⑥丨当AI渐成“树洞”，如何让大学生拥有稳定“内核” - 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yNS1FQkNKNDFmZGFxWVlZNTRnZHhqNHFmWEROZWZYY001dzN1OVQ2bVYzM1VhcTdSRDFrcjF6LV80WWl0WHVwSk1GRHFVTHM0Y3pSTGNxYnd5dw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yNS1FQkNKNDFmZGFxWVlZNTRnZHhqNHFmWEROZWZYY001dzN1OVQ2bVYzM1VhcTdSRDFrcjF6LV80WWl0WHVwSk1GRHFVTHM0Y3pSTGNxYnd5dw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "当电力遇上人工智能让每一度电都有迹可循 - 央广网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DSTFYMldYelpVRnZ0ZlVnSFg2OEtJMEJZbGdabF9zWmQ2eG1IQkZoMTNRUFNEWmVQeGxNWWxJblRVOEFqVmI4cXZmaU1IenV5dXdfNEdPSVNhWkVwOXl1RGpUQ1VzLXJKTkx1MDJNcXEwMGZZaWRrU3BkY2k?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DSTFYMldYelpVRnZ0ZlVnSFg2OEtJMEJZbGdabF9zWmQ2eG1IQkZoMTNRUFNEWmVQeGxNWWxJblRVOEFqVmI4cXZmaU1IenV5dXdfNEdPSVNhWkVwOXl1RGpUQ1VzLXJKTkx1MDJNcXEwMGZZaWRrU3BkY2k?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "【前方视野】聚焦人工智能安全 三大科技巨头在联合国发声 - UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9GRXg3dzh3bWV2MUk4cG5MVXNvcUxMMUJRYmg2NVJHdEtlWVJMMUhZdllncGh3OHJfQmV6SnZ5NUg3aGlldzdDQkdTVUNVVmppOHRrYVNMRQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9GRXg3dzh3bWV2MUk4cG5MVXNvcUxMMUJRYmg2NVJHdEtlWVJMMUhZdllncGh3OHJfQmV6SnZ5NUg3aGlldzdDQkdTVUNVVmppOHRrYVNMRQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "上海出台“人工智能+消费”三年方案，养老机器人、自动驾驶都安排上了 - 新浪新闻",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Qd1I1eU1za1d0VEtQZUpDNGVRSnZacjJQUFBPTG5QanpsSWhSUmdzZ1dlUk9iSkRkSFB5aVZzNkRqNFEtMmdHbXdoZTRYcFdzalJBWEFEajU5ekRmYXBiaGNwVE43YU1ndk9QSVNnc1Ixbm5leDRKc29n?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Qd1I1eU1za1d0VEtQZUpDNGVRSnZacjJQUFBPTG5QanpsSWhSUmdzZ1dlUk9iSkRkSFB5aVZzNkRqNFEtMmdHbXdoZTRYcFdzalJBWEFEajU5ekRmYXBiaGNwVE43YU1ndk9QSVNnc1Ixbm5leDRKc29n?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "我校举办“人工智能时代的法治战略”研讨会 - 华东政法大学",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OcEZDX1NIbXl2aGhfaUxUaG0xYmdUQWZpMzdLdDZ5WWNKNjBVeVVPQlFsNUE3bFQyZ21hbDRuRDJNOHVrMlB3ZnpSQVRmT2tJSmRUU3gxTnVQS0R4Yk4yYW1YZm9tUkk?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OcEZDX1NIbXl2aGhfaUxUaG0xYmdUQWZpMzdLdDZ5WWNKNjBVeVVPQlFsNUE3bFQyZ21hbDRuRDJNOHVrMlB3ZnpSQVRmT2tJSmRUU3gxTnVQS0R4Yk4yYW1YZm9tUkk?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "2027年，AI发展最新趋势→ - 世界互联网大会",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ENnNnUDBraTh1T3BYY2MyVFRMbXpfbWxrUUItMjI2RFd6XzliOGxhcjFXQ0lsdTRteE4tbXhQY18wM0lxeXdnVGVCU2lfNXBfbEJjRkcteHFNalVCbEd4QmdZV0pFQmo2Tnc?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ENnNnUDBraTh1T3BYY2MyVFRMbXpfbWxrUUItMjI2RFd6XzliOGxhcjFXQ0lsdTRteE4tbXhQY18wM0lxeXdnVGVCU2lfNXBfbEJjRkcteHFNalVCbEd4QmdZV0pFQmo2Tnc?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "海报观察丨这一年，山东AI走到了哪一步？_山东新闻 - 大众网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YTlJoQjRkSzRNWGtVUl8yQWUyTHRqM0pDcTZtVWc5eEtKemZtcll4VzdlNzNDNUt1OE1IQk9ZOXN5UmdqWWdFbjhISThiYy03YUIwSmFucDI0eHZNQUZ6YW9peUNzNnJP?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YTlJoQjRkSzRNWGtVUl8yQWUyTHRqM0pDcTZtVWc5eEtKemZtcll4VzdlNzNDNUt1OE1IQk9ZOXN5UmdqWWdFbjhISThiYy03YUIwSmFucDI0eHZNQUZ6YW9peUNzNnJP?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "上外入选教育部“人工智能+教育”优秀案例 - 上海外国语大学",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPcHlLcEsyRU0tOExjMEVNWTBBV09aY0V3ZV9OZ01EUkJ4SUVISEtsb2tJQzJXZl9SVGFlWER6eVJUNlhJZWdGWmNQS2VVem9QQWdwTHNuLWdkX2p3QVdFelktT04xQWs?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPcHlLcEsyRU0tOExjMEVNWTBBV09aY0V3ZV9OZ01EUkJ4SUVISEtsb2tJQzJXZl9SVGFlWER6eVJUNlhJZWdGWmNQS2VVem9QQWdwTHNuLWdkX2p3QVdFelktT04xQWs?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "上海力争到2028年“人工智能+消费”规模显著提升 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzOC1wRzNiUjYtZnpieUNyUXE1aTdkYlNhSE1COXIyVDZUN2VhZ2V1SFBTX0hfaXV3c2E0TVlsdmJ0N2FiOF9Ddkx6UU9iMlVIT2pBQzljclU2cTdKcW02R2p3?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzOC1wRzNiUjYtZnpieUNyUXE1aTdkYlNhSE1COXIyVDZUN2VhZ2V1SFBTX0hfaXV3c2E0TVlsdmJ0N2FiOF9Ddkx6UU9iMlVIT2pBQzljclU2cTdKcW02R2p3?oc=5"
+    }
+  ]
+}
