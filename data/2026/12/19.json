@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-19",
+  "fetchedAt": "2026-12-19T01:15:09.988Z",
+  "total": 35,
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "score": 275,
+      "comments": 93,
+      "discuss": "https://news.ycombinator.com/item?id=50957517"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "score": 137,
+      "comments": 210,
+      "discuss": "https://news.ycombinator.com/item?id=50954030"
+    },
+    {
+      "source": "hackernews",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "score": 131,
+      "comments": 213,
+      "discuss": "https://news.ycombinator.com/item?id=50956920"
+    },
+    {
+      "source": "hackernews",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "score": 103,
+      "comments": 56,
+      "discuss": "https://news.ycombinator.com/item?id=50955160"
+    },
+    {
+      "source": "hackernews",
+      "title": "Paying Podcasters to Improve Open-Weight AI for Conversational Hindi",
+      "url": "https://zencastr.com/blog/paying-podcasters-to-improve-conversational-hindi",
+      "score": 20,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50955073"
+    },
+    {
+      "source": "hackernews",
+      "title": "Neel Nanda: I'm resigning from Google DeepMind",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+      "score": 16,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50956607"
+    },
+    {
+      "source": "hackernews",
+      "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "score": 16,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50956464"
+    },
+    {
+      "source": "hackernews",
+      "title": "Apple charges $29 for an AirTag. A $3 ESP32 does it for free on Apple's network",
+      "url": "https://twitter.com/kouhxp/status/2133978701066871204",
+      "score": 12,
+      "comments": 7,
+      "discuss": "https://news.ycombinator.com/item?id=50954585"
+    },
+    {
+      "source": "hackernews",
+      "title": "Youtubers using AI to generate videos",
+      "url": "https://news.ycombinator.com/item?id=50958206",
+      "score": 10,
+      "comments": 7,
+      "discuss": "https://news.ycombinator.com/item?id=50958206"
+    },
+    {
+      "source": "hackernews",
+      "title": "Evidence of distillation in AI models' outputs",
+      "url": "https://epoch.ai/publications/evidence-of-distillation",
+      "score": 8,
+      "comments": 4,
+      "discuss": "https://news.ycombinator.com/item?id=50958284"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: What's the best $20/month AI plan out there?",
+      "url": "https://news.ycombinator.com/item?id=50957706",
+      "score": 7,
+      "comments": 7,
+      "discuss": "https://news.ycombinator.com/item?id=50957706"
+    },
+    {
+      "source": "hackernews",
+      "title": "How we moved 80% of our AI workload to a 4B model",
+      "url": "https://www.morphik.ai/guides/why-we-finetuned-a-4b-model-to-code-invoices",
+      "score": 7,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50955200"
+    },
+    {
+      "source": "hackernews",
+      "title": "She Made $120M on OnlyFans. Will A.I. Take Her Job?",
+      "url": "https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html",
+      "score": 6,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50959496"
+    },
+    {
+      "source": "hackernews",
+      "title": "State Attorneys General Sue to Halt AI R&D",
+      "url": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
+      "score": 6,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50958474"
+    },
+    {
+      "source": "arxiv",
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "url": "http://arxiv.org/abs/2612.29450v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber",
+      "discuss": "http://arxiv.org/abs/2612.29450v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "url": "http://arxiv.org/abs/2612.29447v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer",
+      "discuss": "http://arxiv.org/abs/2612.29447v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "url": "http://arxiv.org/abs/2612.29444v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker",
+      "discuss": "http://arxiv.org/abs/2612.29444v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Joint Discrete Diffusion",
+      "url": "http://arxiv.org/abs/2612.29437v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Andreas Bjerregaard, Ole Winther",
+      "discuss": "http://arxiv.org/abs/2612.29437v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+      "url": "http://arxiv.org/abs/2612.29435v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Zehao Chen, Guojun Liu",
+      "discuss": "http://arxiv.org/abs/2612.29435v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Hybrid Analytic Differentiability for Physics Simulation",
+      "url": "http://arxiv.org/abs/2612.29429v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Eliot Xing, Eric Heiden, Miles Macklin",
+      "discuss": "http://arxiv.org/abs/2612.29429v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "url": "http://arxiv.org/abs/2612.29424v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Qingle Liu, Chunyu Liu, Wenyi Li",
+      "discuss": "http://arxiv.org/abs/2612.29424v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+      "url": "http://arxiv.org/abs/2612.29421v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Tommaso Galliena, Austin T. Wang, Angel X. Chang",
+      "discuss": "http://arxiv.org/abs/2612.29421v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Executable annotations of SAE features",
+      "url": "http://arxiv.org/abs/2612.29416v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Aditya N. Singh",
+      "discuss": "http://arxiv.org/abs/2612.29416v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "url": "http://arxiv.org/abs/2612.29415v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Jungwon Choi, Saehoon Kim, Byungseok Roh",
+      "discuss": "http://arxiv.org/abs/2612.29415v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+      "url": "http://arxiv.org/abs/2612.29411v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Tian Gao, Zhengxu Yan, Anubha Mahajan",
+      "discuss": "http://arxiv.org/abs/2612.29411v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+      "url": "http://arxiv.org/abs/2612.29410v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Arnav Mantro, Leslie Barrett",
+      "discuss": "http://arxiv.org/abs/2612.29410v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+      "url": "http://arxiv.org/abs/2612.29405v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Benito van der Zander, Esfandiar Mohammadi, Maciej Liśkiewicz",
+      "discuss": "http://arxiv.org/abs/2612.29405v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+      "url": "http://arxiv.org/abs/2612.29403v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Subrata Ashe, Thomas Rochman, Naren Nallapareddy",
+      "discuss": "http://arxiv.org/abs/2612.29403v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+      "url": "http://arxiv.org/abs/2612.29399v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Soroosh Tayebi Arasteh, Andreas Maier, Daniel Truhn",
+      "discuss": "http://arxiv.org/abs/2612.29399v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+      "url": "http://arxiv.org/abs/2612.29398v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Matthew Gombolay",
+      "discuss": "http://arxiv.org/abs/2612.29398v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+      "url": "http://arxiv.org/abs/2612.29397v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Fanzhe Yan, An Wang, Hankun Dai",
+      "discuss": "http://arxiv.org/abs/2612.29397v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+      "url": "http://arxiv.org/abs/2612.29395v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Sebastian Benthall",
+      "discuss": "http://arxiv.org/abs/2612.29395v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "url": "http://arxiv.org/abs/2612.29393v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Boyang Deng, Carl Vondrick, Raja Giryes",
+      "discuss": "http://arxiv.org/abs/2612.29393v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+      "url": "http://arxiv.org/abs/2612.29391v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Sai T. Reddy, Evangelos Stamkopoulos, Théo Schifferli",
+      "discuss": "http://arxiv.org/abs/2612.29391v1"
+    }
+  ]
+}
