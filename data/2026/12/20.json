@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "fetchedAt": "2026-12-20T00:50:37.001Z",
+  "fetchedAt": "2026-12-20T00:54:31.950Z",
   "total": 50,
   "items": [
     {
@@ -226,6 +226,30 @@
       "score": 0,
       "comments": 0,
       "discuss": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5qXzIxN1gtc0dTMjA5eFpRWkVEYjFQNkRlUlBEN05FYWRFNm9SSWE2VTJYaHFDd3ozUEVCUmNESVdsQ0pGcVVjaQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "人工智能产业科协在杭州成立 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtb2tieHZ0MFBsb3o0ZXUyT0Vuenltc2VXcXFSSlVhNTVxbzhzclpBVzdadG1HMFhXMURYSUlYb1JzekdZalYtRncxcDJibkxZQm4yeXF0SHFqNEhLaWdrbWl5NA?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtb2tieHZ0MFBsb3o0ZXUyT0Vuenltc2VXcXFSSlVhNTVxbzhzclpBVzdadG1HMFhXMURYSUlYb1JzekdZalYtRncxcDJibkxZQm4yeXF0SHFqNEhLaWdrbWl5NA?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "澳门回归27周年！AI短片带你回到激动人心的那一天 - 珠海网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IeHYyeUhPblRUck9MX2JxcUczQWdJMF9IRGdkdXhmbzN5MU1FZHlwNWRkRDZZRl9qY1I2XzgwVllCckpxdVdXRmhncExFSkthdWxsMFQ0aTl5VGNiakhkZHNoSFEtMmJMcFFCZEhBNkVCMlF0Sy1N?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IeHYyeUhPblRUck9MX2JxcUczQWdJMF9IRGdkdXhmbzN5MU1FZHlwNWRkRDZZRl9qY1I2XzgwVllCckpxdVdXRmhncExFSkthdWxsMFQ0aTl5VGNiakhkZHNoSFEtMmJMcFFCZEhBNkVCMlF0Sy1N?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "诺奖得主被指论文数据“随机生成”，AI打假查出500篇问题论文 - 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMHlKRmRQbEhidzkzb2dSY19ELVEyelBWLWdGTVRUaHhITHZHQXNNVFdmdkI1NTVUenppYjdRMU1oVFVrUTBGYlF0MUExM19qblFHTnZtQ2tWUQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMHlKRmRQbEhidzkzb2dSY19ELVEyelBWLWdGTVRUaHhITHZHQXNNVFdmdkI1NTVUenppYjdRMU1oVFVrUTBGYlF0MUExM19qblFHTnZtQ2tWUQ?oc=5"
     }
   ]
 }
