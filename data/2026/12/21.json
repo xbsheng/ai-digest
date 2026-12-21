@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-21",
+  "fetchedAt": "2026-12-21T01:14:01.473Z",
+  "total": 50,
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "score": 249,
+      "comments": 52,
+      "discuss": "https://news.ycombinator.com/item?id=50979897"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Future of AI?",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "score": 158,
+      "comments": 333,
+      "discuss": "https://news.ycombinator.com/item?id=50977135"
+    },
+    {
+      "source": "hackernews",
+      "title": "'Strict liability': The legal standard states are using to try to rein in AI",
+      "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+      "score": 19,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50982629"
+    },
+    {
+      "source": "hackernews",
+      "title": "The Chefs Won: Why AI Made Generalists the Winners in Engineering",
+      "url": "https://tangenteffect.com/posts/the-chefs-won/",
+      "score": 14,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50981622"
+    },
+    {
+      "source": "hackernews",
+      "title": "FAA Officials Privately Push for A.I. To Take over Some Air Traffic Duties",
+      "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+      "score": 12,
+      "comments": 11,
+      "discuss": "https://news.ycombinator.com/item?id=50982781"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic is starting to look like the bad guy",
+      "url": "https://www.transformernews.ai/p/anthropic-is-starting-to-look-like-clark-rsi-amodei-ai-risk",
+      "score": 11,
+      "comments": 4,
+      "discuss": "https://news.ycombinator.com/item?id=50980764"
+    },
+    {
+      "source": "hackernews",
+      "title": "Meta's Muse will use AI conversations to inform ads on Facebook and Instagram",
+      "url": "https://adage.com/technology/meta/aa-muse-data-advertising-policy/",
+      "score": 9,
+      "comments": 5,
+      "discuss": "https://news.ycombinator.com/item?id=50981120"
+    },
+    {
+      "source": "hackernews",
+      "title": "Did AI Just Read Trump and Epstein's Lips from 1992? [video]",
+      "url": "https://www.youtube.com/watch?v=es0ezExKniE",
+      "score": 6,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50982945"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI Scandals Have Publishing in Its Sports Doping Era",
+      "url": "https://countercraft.substack.com/p/ai-scandals-have-publishing-in-its",
+      "score": 6,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50982097"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
+      "url": "https://motionscript.dev",
+      "score": 6,
+      "comments": 5,
+      "discuss": "https://news.ycombinator.com/item?id=50980645"
+    },
+    {
+      "source": "hackernews",
+      "title": "Researchers develop energy-efficient LLM that cuts energy use 96%",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
+      "score": 6,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50980492"
+    },
+    {
+      "source": "hackernews",
+      "title": "'AI has done away with writing as a proof of effort'",
+      "url": "https://blog.keyvan.net/p/ai-has-done-away-with-writing-as",
+      "score": 6,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50979372"
+    },
+    {
+      "source": "hackernews",
+      "title": "I passionately hate video tutorials",
+      "url": "https://lenser.ai/videos.html",
+      "score": 6,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50976418"
+    },
+    {
+      "source": "hackernews",
+      "title": "Nano Banana 3 can reliably generate images that are not \"AI Slop\"",
+      "url": "https://minimaxir.com/2026/12/nano-banana-3/",
+      "score": 5,
+      "comments": 4,
+      "discuss": "https://news.ycombinator.com/item?id=50982027"
+    },
+    {
+      "source": "hackernews",
+      "title": "His exam results sparked suspicions of AI cheating then was found dead",
+      "url": "https://www.bbc.com/news/articles/cwgklldrp8lko",
+      "score": 5,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=50978652"
+    },
+    {
+      "source": "google-news",
+      "title": "AI 时代的可持续发展 - IBM",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yTE83YUxwVmJEVHZqcHlvbzZrdWppQm92UGQ0R0M5NGFzV0YwckRUczFkY1k0R003aW94RVNCVFRpX0gyekVZMktZczhQUnhvbE8wTVNJN2FKS0x3clpTdzhDZ0tVRHE1blFkTEQ4X1diNG8?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yTE83YUxwVmJEVHZqcHlvbzZrdWppQm92UGQ0R0M5NGFzV0YwckRUczFkY1k0R003aW94RVNCVFRpX0gyekVZMktZczhQUnhvbE8wTVNJN2FKS0x3clpTdzhDZ0tVRHE1blFkTEQ4X1diNG8?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI放大网络攻击威胁！金融行业警铃大作 网安股获融资客加仓(名单) - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TUlplX3NDNmJVZExDbXh5aC1MdjJqQk9MNzJNY1B0a2RvSzF2blVpbUdsNDV1N1h5X2lZQVBoS29INnczaGZCRmJ3ZWIxTFFBY1c5aU5FcmRzdlU1aXRMQw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TUlplX3NDNmJVZExDbXh5aC1MdjJqQk9MNzJNY1B0a2RvSzF2blVpbUdsNDV1N1h5X2lZQVBoS29INnczaGZCRmJ3ZWIxTFFBY1c5aU5FcmRzdlU1aXRMQw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI成网络攻击“利器”，全球打响网络安全防御战-中新网 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OSUlTTGpUZTVZSmFoQWVuemF2QW1rblFHT3VpbFVHU3hZWmE2TUM0SzRneTh4UUhaam95VkxsWTdZcmtMQ1hWVlhOV0p2MDVZLVZJV190M2U0Nml1NDlVX1BSMHhEaHFx?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OSUlTTGpUZTVZSmFoQWVuemF2QW1rblFHT3VpbFVHU3hZWmE2TUM0SzRneTh4UUhaam95VkxsWTdZcmtMQ1hWVlhOV0p2MDVZLVZJV190M2U0Nml1NDlVX1BSMHhEaHFx?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "参议院通过新法案，限制向中国出口先进人工智能芯片 - 美国之音",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT0pURHJlQmZpLWpHd0NteG9PY3B3Nk1aMmFCYTVZVDF6bGlvQXdpVFN1LW9PWWd3dGNvWDVDYm9qNGNxZmZ2TzZqZWlPUWNnMlVfWE1OQld2Qjl6OG9IdklUcWtDMnBvVXZHaHlkenF5V0IwTWVmV0c4R0RURmxMbkVabnd2LVhxQ00weTVob3RKMHlBVzkyWlk2bnhfVGtUMmRUbnByMknSAasBQVVfeXFMT1dUODNxRkFKSlJ3emk1U2FDZUJYZVBRZEx1V3NqNlo0ZXZmT2dDMTZfakdITG5CU19McTA4U1h0bVF6NWo4aWp6QUhHWnFhbU1SR2NGdzhGOTFJVWtlU1dBdER6dTU5bGVwdnRLcVktMFRwMXNtTmZGZ3FNTnl0Yk4zYk9OVlUyaWh2Tl9GUkNNdDRGRWlwbGtqOEVzYWZUM2FwUEwxalpMYjNF?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT0pURHJlQmZpLWpHd0NteG9PY3B3Nk1aMmFCYTVZVDF6bGlvQXdpVFN1LW9PWWd3dGNvWDVDYm9qNGNxZmZ2TzZqZWlPUWNnMlVfWE1OQld2Qjl6OG9IdklUcWtDMnBvVXZHaHlkenF5V0IwTWVmV0c4R0RURmxMbkVabnd2LVhxQ00weTVob3RKMHlBVzkyWlk2bnhfVGtUMmRUbnByMknSAasBQVVfeXFMT1dUODNxRkFKSlJ3emk1U2FDZUJYZVBRZEx1V3NqNlo0ZXZmT2dDMTZfakdITG5CU19McTA4U1h0bVF6NWo4aWp6QUhHWnFhbU1SR2NGdzhGOTFJVWtlU1dBdER6dTU5bGVwdnRLcVktMFRwMXNtTmZGZ3FNTnl0Yk4zYk9OVlUyaWh2Tl9GUkNNdDRGRWlwbGtqOEVzYWZUM2FwUEwxalpMYjNF?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "专访彭博全球首席经济学家：AI资产调整是明年全球经济最大风险 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVm9fcUQwNmNJUjEzR1dUcWFYUnl2OXd0TVlrMEd4b2ZneUFNdk8xdWVyNmdMX2ZtcnJ0QXRINkFTd3pJcEltSGw1VVd0aFNrTFh3RnQ3OEl3NnRNdUZNSl91NkMtSzhOdjBUemQ4eGhlSkVvU2dvdHk1elV0QjB1T3NXRS1HY0dBeXNYOQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVm9fcUQwNmNJUjEzR1dUcWFYUnl2OXd0TVlrMEd4b2ZneUFNdk8xdWVyNmdMX2ZtcnJ0QXRINkFTd3pJcEltSGw1VVd0aFNrTFh3RnQ3OEl3NnRNdUZNSl91NkMtSzhOdjBUemQ4eGhlSkVvU2dvdHk1elV0QjB1T3NXRS1HY0dBeXNYOQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI短剧全量人审落地，国内承制方先承压 - 同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rVHg3MWVoRGluZnBaeTBndFRNOXZIUGltOWpTNG1jZTRUa2JvQ296ak5YWVpBNldVZzJhbjJpZHppdHRoeGhROC1ockxjVDhFS0FaSDNpVXpjWnJnOFZ5aw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rVHg3MWVoRGluZnBaeTBndFRNOXZIUGltOWpTNG1jZTRUa2JvQ296ak5YWVpBNldVZzJhbjJpZHppdHRoeGhROC1ockxjVDhFS0FaSDNpVXpjWnJnOFZ5aw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "北京亦庄企业云客牵头发布行业首个白皮书，为企业级AI工作手机“立标准” - 国际科技创新中心",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWnYtb2NGazM2YklzVEdtUHNHemxOX2NiM0Mwa1d6eEpIYWRyU25yYWVreFNWOVFtYTdMT1pvOWM3cVg5SThoSTBlQ0w0ak5DUzVMTUVZaUxwalUteU5VaFFFNFJ1ZFRHYWcwVFZOdXFvdVJZLTlCQTB2V18yR2tYVjdYY0M?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWnYtb2NGazM2YklzVEdtUHNHemxOX2NiM0Mwa1d6eEpIYWRyU25yYWVreFNWOVFtYTdMT1pvOWM3cVg5SThoSTBlQ0w0ak5DUzVMTUVZaUxwalUteU5VaFFFNFJ1ZFRHYWcwVFZOdXFvdVJZLTlCQTB2V18yR2tYVjdYY0M?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "手搓词元：AI很热，人更鲜活丨天府新视界 - 川观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1icEl6c1lQRVNUVENRWG01TlBkaFZEZ19FOFlVQktMcnpnUE44MzhQV1lEcXkxdTViUS1YVFVqMVVJdFFMU0hhOWtUNTBMQQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1icEl6c1lQRVNUVENRWG01TlBkaFZEZ19FOFlVQktMcnpnUE44MzhQV1lEcXkxdTViUS1YVFVqMVVJdFFMU0hhOWtUNTBMQQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "人民时评：涵养克制使用AI的能力|中国科学技术大学|北京邮电大学|同济大学|Token|大学教育_手机新浪网 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVFNHUjdROXRnNUQ4NU1Gc2hjTHVZaEw2dEFBNW8zWFNTQjZJS2JxOGNuY3JqUnY3bDA3clBZLWxjQmJXSXB2UUNxVUZNT3dwWkY2YzhmMkdUX2FwWlU5NEVSSWdmckN2bDJqdlhobXhQQml6bUl4YzJxMFk0VWpGX2lTRUVDQmdwRXRR?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVFNHUjdROXRnNUQ4NU1Gc2hjTHVZaEw2dEFBNW8zWFNTQjZJS2JxOGNuY3JqUnY3bDA3clBZLWxjQmJXSXB2UUNxVUZNT3dwWkY2YzhmMkdUX2FwWlU5NEVSSWdmckN2bDJqdlhobXhQQml6bUl4YzJxMFk0VWpGX2lTRUVDQmdwRXRR?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "江苏青年 行动作答 把“人工智能+”落到车间与案头 - 紫牛新闻",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uMHNRSXAySDltNUl6NlktcUxTVW9ybmlTeWQ0ZjV0bUVQUzBSUFNPaGdoZHZiSUpxblEwbVE0VllxLTE1SnFWU05FWlppVnlDUC1tVnVKSW5QT3Z3a2tDYnc4VUs3VmFyZVhOTGZkNTFGRmRQc3drRDRR?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uMHNRSXAySDltNUl6NlktcUxTVW9ybmlTeWQ0ZjV0bUVQUzBSUFNPaGdoZHZiSUpxblEwbVE0VllxLTE1SnFWU05FWlppVnlDUC1tVnVKSW5QT3Z3a2tDYnc4VUs3VmFyZVhOTGZkNTFGRmRQc3drRDRR?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "上观时评 | 谁能为发展中国家架起AI之桥？ - 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lQ1VQd3FfSlhCZThTams5VFR1QVJkcjcySHJaMmdGN0pzWGdqSDVUNnFPWVRGNVhNU0JNaEVCMEk1RGpibm5xRFZKZDFmeTdWVVhhWEhFb0tBZw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lQ1VQd3FfSlhCZThTams5VFR1QVJkcjcySHJaMmdGN0pzWGdqSDVUNnFPWVRGNVhNU0JNaEVCMEk1RGpibm5xRFZKZDFmeTdWVVhhWEhFb0tBZw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "全球AI安全新标杆：开源模型网络攻防能力逼近国际前沿 - Baidu AI Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ScU95QTNfVTFWM0JMYmpDLUhhajJkY1VoRXBYLUpuZjQ5UUctUEdvOXhnUUxEWmV4akhWbm91X3NmcEJIMFFibndsRUh0cUpZdkYtWGJ2Wk1sSFE?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ScU95QTNfVTFWM0JMYmpDLUhhajJkY1VoRXBYLUpuZjQ5UUctUEdvOXhnUUxEWmV4akhWbm91X3NmcEJIMFFibndsRUh0cUpZdkYtWGJ2Wk1sSFE?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "2026年含AI量最高的企业，是劲酒和胖东来？ - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OOVN3Q0hhVXd1QVBzWTcxaTdMZTRYcGpwMkNPN3ZOTUZ5R0NJQW9LY1cxNnBDRFFxdDRHYXk0VnZnTVRvQjZ3RExZZTFZSTlyOE1YMjN2RjI5YTNUWGkxdg?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OOVN3Q0hhVXd1QVBzWTcxaTdMZTRYcGpwMkNPN3ZOTUZ5R0NJQW9LY1cxNnBDRFFxdDRHYXk0VnZnTVRvQjZ3RExZZTFZSTlyOE1YMjN2RjI5YTNUWGkxdg?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "大学生AI作业成本差异凸显教育公平问题：付费算力拉高课程标准 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBadGQ0TzU1dEt2UEdPUFpxdmlYb0IzVEhCR0NLRFVWRFZjMlgzUFFwZWZYU2U2alVzQjZqUVBsaTUwZEMyd1VZWWl0R3ZnbkphckF1eHNVektLbl9D?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBadGQ0TzU1dEt2UEdPUFpxdmlYb0IzVEhCR0NLRFVWRFZjMlgzUFFwZWZYU2U2alVzQjZqUVBsaTUwZEMyd1VZWWl0R3ZnbkphckF1eHNVektLbl9D?oc=5"
+    }
+  ]
+}
