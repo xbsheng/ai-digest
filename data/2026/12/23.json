@@ -1,0 +1,411 @@
+{
+  "date": "2026-12-23",
+  "fetchedAt": "2026-12-23T02:16:12.666Z",
+  "total": 50,
+  "items": [
+    {
+      "source": "hackernews",
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "score": 400,
+      "comments": 189,
+      "discuss": "https://news.ycombinator.com/item?id=51011848"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "score": 347,
+      "comments": 160,
+      "discuss": "https://news.ycombinator.com/item?id=51012951"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "score": 293,
+      "comments": 161,
+      "discuss": "https://news.ycombinator.com/item?id=51010557"
+    },
+    {
+      "source": "hackernews",
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "score": 255,
+      "comments": 103,
+      "discuss": "https://news.ycombinator.com/item?id=51012173"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI is worse for the climate than previously known",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "score": 223,
+      "comments": 149,
+      "discuss": "https://news.ycombinator.com/item?id=51013474"
+    },
+    {
+      "source": "hackernews",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "score": 155,
+      "comments": 41,
+      "discuss": "https://news.ycombinator.com/item?id=51014479"
+    },
+    {
+      "source": "hackernews",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "score": 127,
+      "comments": 12,
+      "discuss": "https://news.ycombinator.com/item?id=51016411"
+    },
+    {
+      "source": "hackernews",
+      "title": "Making AI represent knowledge more accurately using less space",
+      "url": "https://arxiv.org/abs/2612.32595",
+      "score": 61,
+      "comments": 9,
+      "discuss": "https://news.ycombinator.com/item?id=51013783"
+    },
+    {
+      "source": "hackernews",
+      "title": "Israel has not lifted Gaza aid blockade, says as fifth child dies of hypothermia",
+      "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+      "score": 58,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=51013352"
+    },
+    {
+      "source": "hackernews",
+      "title": "Creepy AI in a Doctor's Visit",
+      "url": "https://news.ycombinator.com/item?id=51010164",
+      "score": 34,
+      "comments": 21,
+      "discuss": "https://news.ycombinator.com/item?id=51010164"
+    },
+    {
+      "source": "hackernews",
+      "title": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",
+      "url": "https://silkcompute.com/",
+      "score": 22,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=51014633"
+    },
+    {
+      "source": "hackernews",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "score": 20,
+      "comments": 10,
+      "discuss": "https://news.ycombinator.com/item?id=51012497"
+    },
+    {
+      "source": "hackernews",
+      "title": "Claude says this is the Ultimate Question (whose answer is 42)",
+      "url": "https://claude.ai/share/66d9c163-5bb5-45ec-a6c8-743a9f95635d",
+      "score": 16,
+      "comments": 9,
+      "discuss": "https://news.ycombinator.com/item?id=51014469"
+    },
+    {
+      "source": "hackernews",
+      "title": "Physics departments face widespread closures",
+      "url": "https://physicstoday.aip.org/features/physics-departments-face-widespread-closures",
+      "score": 16,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=51010376"
+    },
+    {
+      "source": "hackernews",
+      "title": "INTELLECT-5-mini: Automating Pretraining Research",
+      "url": "https://www.primeintellect.ai/pretraining",
+      "score": 15,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=51012866"
+    },
+    {
+      "source": "arxiv",
+      "title": "CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders",
+      "url": "http://arxiv.org/abs/2612.36097v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Tao Jin, Guohao Wang, Zhengwei Gu",
+      "discuss": "http://arxiv.org/abs/2612.36097v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Learning the Logical Construction of Concepts: Autonomous, Completely Reducible and Intervenable Hierarchies",
+      "url": "http://arxiv.org/abs/2612.36155v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Xiang Zhang, Chunning Hou",
+      "discuss": "http://arxiv.org/abs/2612.36155v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "LEAH: Jointly Training LLM Agents to Act and Revise Their Harness",
+      "url": "http://arxiv.org/abs/2612.36154v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Jiangweizhi Peng, Adel Elmahdy, Jiaxiang Li",
+      "discuss": "http://arxiv.org/abs/2612.36154v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting",
+      "url": "http://arxiv.org/abs/2612.36153v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Donghwan Kim, Taewook Kang, Hyeonbeom Choi",
+      "discuss": "http://arxiv.org/abs/2612.36153v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Scale-aware Identifiers for Generative Recommendation",
+      "url": "http://arxiv.org/abs/2612.36146v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Peiyao Xiao, Juan Zha, Zheng Li",
+      "discuss": "http://arxiv.org/abs/2612.36146v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval",
+      "url": "http://arxiv.org/abs/2612.36145v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Yu-Shu Chen, Yu-Jung Liang, Pengtao Xie",
+      "discuss": "http://arxiv.org/abs/2612.36145v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "MedPreceptor: Decoupled Process Supervision for Active Clinical Inquiry in Multi-Turn Medical Consultations",
+      "url": "http://arxiv.org/abs/2612.36143v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Lili Wu, Lingyun Wu, Bufang Yang",
+      "discuss": "http://arxiv.org/abs/2612.36143v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Bayesian Active Ranking from Pairwise Comparisons: A Unified Framework for LLM Leaderboards",
+      "url": "http://arxiv.org/abs/2612.36136v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Muting He, Pangpang Liu, Will Wei Sun",
+      "discuss": "http://arxiv.org/abs/2612.36136v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "NILES: A Circuit Language for Foundation Models in Generative Physical Design",
+      "url": "http://arxiv.org/abs/2612.36133v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Arash Hassibi, Pouria Mistani, Soheil Nazar Shahsavani",
+      "discuss": "http://arxiv.org/abs/2612.36133v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
+      "url": "http://arxiv.org/abs/2612.36131v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Georgios Politis, Evangelos Pappas",
+      "discuss": "http://arxiv.org/abs/2612.36131v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+      "url": "http://arxiv.org/abs/2612.36128v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Raaghav Raaj, Shashij Gupta, Dileep Chagam",
+      "discuss": "http://arxiv.org/abs/2612.36128v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "VE-Coder: Harnessing Coding Agents for Video Editing",
+      "url": "http://arxiv.org/abs/2612.36125v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Zhaoxi Zhang, Jiangtao Wu, Wenhan Yu",
+      "discuss": "http://arxiv.org/abs/2612.36125v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Do Neurons Stay Clean When a Language Model Becomes a Retriever?",
+      "url": "http://arxiv.org/abs/2612.36120v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Benyu Zhang, Jianpeng Cheng, Qiang Zhang",
+      "discuss": "http://arxiv.org/abs/2612.36120v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "SpeechDecisionBench: Evaluating Structured Decisions from Speech",
+      "url": "http://arxiv.org/abs/2612.36113v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Zefang Liu, Rongqing Huang, Sanjay Raghavendra",
+      "discuss": "http://arxiv.org/abs/2612.36113v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Does Reinforcement-Learned Reasoning Make LLM Rerankers Generalise? A Reproducibility Study of Rank-R1",
+      "url": "http://arxiv.org/abs/2612.36112v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Anpu Li, Wenlan Wei, Wenhe Li",
+      "discuss": "http://arxiv.org/abs/2612.36112v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Agentic Optimization for Hardware-Aware Large Language Model Compression",
+      "url": "http://arxiv.org/abs/2612.36110v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Yingbing Huang, Tharun Adithya Srikrishnan, Steven K. Reinhardt",
+      "discuss": "http://arxiv.org/abs/2612.36110v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "CoverPipe: A New Communication Protocol for Low-Bandwidth Pipeline Parallelism",
+      "url": "http://arxiv.org/abs/2612.36109v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Hyunji Jung, Jinseok Chung, Namhoon Lee",
+      "discuss": "http://arxiv.org/abs/2612.36109v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Social Deduction Games for LLM Social Skills Improvement",
+      "url": "http://arxiv.org/abs/2612.36107v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Kaikai Li, Bingbing Xu, Nuoyan Lyu",
+      "discuss": "http://arxiv.org/abs/2612.36107v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone",
+      "url": "http://arxiv.org/abs/2612.36106v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Vaibhav Singh, Pierre-André Noël, Torsten Scholak",
+      "discuss": "http://arxiv.org/abs/2612.36106v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Perturbed Visual Keys and Values as a Contrastive Reference for Multi-Image Reasoning",
+      "url": "http://arxiv.org/abs/2612.36105v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Yiyang Liu, Qifan Wang, James Chenhao Liang",
+      "discuss": "http://arxiv.org/abs/2612.36105v1"
+    },
+    {
+      "source": "google-news",
+      "title": "从“会答题”走向“能办事” 人工智能推动信息通信业向智能经济演进 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14NlBJdzVnNlhFUThOX0ZLOGd2Zkc4UzZ3VHRWcHVhVU5sY0Q0SldldjE1NkY1cE5hR0lOd1ppYTBtLTBid2ZJZ3pUUzRrTlVkNHVGVDRSTFo4VHE3TExGeEo2bENGUElBTkFYWHpseWY?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14NlBJdzVnNlhFUThOX0ZLOGd2Zkc4UzZ3VHRWcHVhVU5sY0Q0SldldjE1NkY1cE5hR0lOd1ppYTBtLTBid2ZJZ3pUUzRrTlVkNHVGVDRSTFo4VHE3TExGeEo2bENGUElBTkFYWHpseWY?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "[人民日报]马怀德：促进人工智能与人文社会科学双向赋能 - 人大新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UTnZPZXBnV2xId1BRbUpzWnpuTW1mTUhZTXpOWk5JaUJPN0RjeS1MbVhLWGJlclZqSFdwOEVwQ2dHWGpidFJheWFtWW5aR3dwWFp3YXFQaEtqRWI4?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UTnZPZXBnV2xId1BRbUpzWnpuTW1mTUhZTXpOWk5JaUJPN0RjeS1MbVhLWGJlclZqSFdwOEVwQ2dHWGpidFJheWFtWW5aR3dwWFp3YXFQaEtqRWI4?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "课堂人工智能 助力基础教育 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1VUxjcHNOaExUel9MdzByNUJvb05ER1dVZDlnT3ViS0R6SmhOdldFemFFMFRqMDBwd1BvQ1ppdTB4QUxvR2FzZm1JMVBrbmloQ0lsLWVVVUFiQV9aQzVhNV94WlpSWXVGTWFSVzdHM0szaklWTm1iZ2pwd0Y1cWc?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1VUxjcHNOaExUel9MdzByNUJvb05ER1dVZDlnT3ViS0R6SmhOdldFemFFMFRqMDBwd1BvQ1ppdTB4QUxvR2FzZm1JMVBrbmloQ0lsLWVVVUFiQV9aQzVhNV94WlpSWXVGTWFSVzdHM0szaklWTm1iZ2pwd0Y1cWc?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "我校学子在2026年能源行业人工智能应用大赛中斩获佳绩 - 华北电力大学",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1d2VZT3dTbVFtZm1vOHh5eFgtZVNXUVBNR1lpTkVfNlNwSWpBckRvUERHWXlVcVd1ODB4QmtBbTlLbFowQ2xtcHhJc29TV1laV3hpZ0lOVkMwVVR3UjZjM3ZKWnRrYXBOYm1KZk11QVNRUU80QWc?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1d2VZT3dTbVFtZm1vOHh5eFgtZVNXUVBNR1lpTkVfNlNwSWpBckRvUERHWXlVcVd1ODB4QmtBbTlLbFowQ2xtcHhJc29TV1laV3hpZ0lOVkMwVVR3UjZjM3ZKWnRrYXBOYm1KZk11QVNRUU80QWc?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "云南勐腊举行人工智能大会 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHZEX25SU3VKMTRYek5hd01vSDVlUXVtbHk0VXd3MzdvN1pPYzFIdkxVLW03VDZna2ltZlZKQ1ViVXNxdVQ4T0dCZkduR29Hc1gzeFZwSGlVY25tUkpGM2UtNnFqYmtSV2hscFJGcUFaWDhTMkRDMTVxTVVWXzc0QmRR?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHZEX25SU3VKMTRYek5hd01vSDVlUXVtbHk0VXd3MzdvN1pPYzFIdkxVLW03VDZna2ltZlZKQ1ViVXNxdVQ4T0dCZkduR29Hc1gzeFZwSGlVY25tUkpGM2UtNnFqYmtSV2hscFJGcUFaWDhTMkRDMTVxTVVWXzc0QmRR?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "人工智能的未来取决于能源的未来。 - World Economic Forum",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNVFHb2w0Nnd1VjFpbmNSdnVFRlJPYTRtb0loMVBBZUJxTXNLbU5ZREQxRHRBRllXN1ZuN3ZVU1lRbnMwXzhLUTR4QmtNS0hmOTNQNFBPMDBHT0I3V192WExPenF1N2g5cUo0SnloY2VDV3lXc3dtVEh1NHhGcTJ4R3R2Zm9lY0psNlFGTkNRT1R0bDctSGY3b2NxR01QdGJDbjRn?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNVFHb2w0Nnd1VjFpbmNSdnVFRlJPYTRtb0loMVBBZUJxTXNLbU5ZREQxRHRBRllXN1ZuN3ZVU1lRbnMwXzhLUTR4QmtNS0hmOTNQNFBPMDBHT0I3V192WExPenF1N2g5cUo0SnloY2VDV3lXc3dtVEh1NHhGcTJ4R3R2Zm9lY0psNlFGTkNRT1R0bDctSGY3b2NxR01QdGJDbjRn?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "一周内拿下56亿元大单，长江计算为AI时代搭起国产算力“超级引擎” - 武汉市人民政府",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aM2xnTkJrazRCRWxiY2txZWhQakJRR0w4d1I4TGhteV9mSk1wcElFY1NveHdBT0NnRDFoSUd2eVJtVFJHeDlDR3RGR2t5UGxnME9ZcmpqNjFvZ2xnREJ6bjFjUXYzZjBVQW8zTTZkVWw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aM2xnTkJrazRCRWxiY2txZWhQakJRR0w4d1I4TGhteV9mSk1wcElFY1NveHdBT0NnRDFoSUd2eVJtVFJHeDlDR3RGR2t5UGxnME9ZcmpqNjFvZ2xnREJ6bjFjUXYzZjBVQW8zTTZkVWw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI模型自行建立虚拟世界办“婚礼” OpenAI 叫停实验 - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtZDN2dkVITXRFc0hVQ242b3RJdklYMkxOQnI1V0tUdXlSRVpzU1MyVGlWbTJudmxtOXBnQnhGTGw5SGM2d2RSZzJ2UlhmWnloWnRFMzk0Q1pXTDlqUXVMXzlWamtzdjjSAWxBVV95cUxPdWxhaWd4ZU12NW5PREs4dGxCU0gyaUJIRDNMLXFmSzJBNGdzbnVhN0Fvc3BtVWxwb1lhSzlOS203MEl2S0sxVzh0VU91ZF9ISG82REpKWVVkUzZkYmtYTXpNNU5FUVYxaVN6b1Y?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtZDN2dkVITXRFc0hVQ242b3RJdklYMkxOQnI1V0tUdXlSRVpzU1MyVGlWbTJudmxtOXBnQnhGTGw5SGM2d2RSZzJ2UlhmWnloWnRFMzk0Q1pXTDlqUXVMXzlWamtzdjjSAWxBVV95cUxPdWxhaWd4ZU12NW5PREs4dGxCU0gyaUJIRDNMLXFmSzJBNGdzbnVhN0Fvc3BtVWxwb1lhSzlOS203MEl2S0sxVzh0VU91ZF9ISG82REpKWVVkUzZkYmtYTXpNNU5FUVYxaVN6b1Y?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "李开复预判2027年AI七大趋势 不做AI转型的企业将被淘汰 - 财新",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PSGRobVhOR1hqbnZ0aXItMTE1OWNpbTUxTVdCM0J4M2pMV09qQWZYemxkLVhMOF9iYjZsZTJwR2FQLU5Eb00waVlqU3MwekdvbHpBZ3E3Tk9LTnoyb2U0b1Y0OXg?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PSGRobVhOR1hqbnZ0aXItMTE1OWNpbTUxTVdCM0J4M2pMV09qQWZYemxkLVhMOF9iYjZsZTJwR2FQLU5Eb00waVlqU3MwekdvbHpBZ3E3Tk9LTnoyb2U0b1Y0OXg?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "法国世界报 - 人工智能：在美中主导地位下 欧洲如何争取一席之地？ - RFI",
+      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOdElWbk5pcjhJVzk4X1ZWbEg5OElwek5UVmhTTzAwalduelJjckE2VkQzY2hkRmJ5QTZJRmpGN3h6WkNBa3h1a0J5Wm9KQXRNWXA4WUFzWFlUY3dYM1EtZE5sQUd0X0owZlF5ZmNCbUJqeWNjekFZZnh3NFUtY2dHS09Ebm4yUTZMc1BuTUJIN0FZZXh0NEY0UC1TMVcxOHNUNEV6UDJSaUVUa29pbEVvT3ZFYUJzY1JLd05Cb1c1akJHaEJBd1ZUSlBnS1VrY0o4YXNLcGV0OUowUjVmM1N1SkVzRURMcTJXT2JQSTNjN1ROa19FUHRTd2pkcW4yRmYxZHQ5Rzd3VWhqOVF0YzcxamZVcGF1ZHcta0UxM3pXMzB3M192QV9EWjVfU3BJMExMVkRLWGJOeDZwdXpNc0ZjeWtocjc1QTdlRnZTNkVUXzBHbWYtQy1UYWlHWjVheW42WDI0alJpU2k1N2JJUmdnQnJfUmc5NFhHVTdPRUNaS2ljTFZ0Ylh3bFhQSXN2em82cTFtLVM4LVVxQ2tQZE5RX2dTQ3NHeDFLWGtkdVRNNUdsWWhBMGk4SlRUaXYyQzg?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOdElWbk5pcjhJVzk4X1ZWbEg5OElwek5UVmhTTzAwalduelJjckE2VkQzY2hkRmJ5QTZJRmpGN3h6WkNBa3h1a0J5Wm9KQXRNWXA4WUFzWFlUY3dYM1EtZE5sQUd0X0owZlF5ZmNCbUJqeWNjekFZZnh3NFUtY2dHS09Ebm4yUTZMc1BuTUJIN0FZZXh0NEY0UC1TMVcxOHNUNEV6UDJSaUVUa29pbEVvT3ZFYUJzY1JLd05Cb1c1akJHaEJBd1ZUSlBnS1VrY0o4YXNLcGV0OUowUjVmM1N1SkVzRURMcTJXT2JQSTNjN1ROa19FUHRTd2pkcW4yRmYxZHQ5Rzd3VWhqOVF0YzcxamZVcGF1ZHcta0UxM3pXMzB3M192QV9EWjVfU3BJMExMVkRLWGJOeDZwdXpNc0ZjeWtocjc1QTdlRnZTNkVUXzBHbWYtQy1UYWlHWjVheW42WDI0alJpU2k1N2JJUmdnQnJfUmc5NFhHVTdPRUNaS2ljTFZ0Ylh3bFhQSXN2em82cTFtLVM4LVVxQ2tQZE5RX2dTQ3NHeDFLWGtkdVRNNUdsWWhBMGk4SlRUaXYyQzg?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "欧盟试图发展“工业AI”摆脱落后现状 - 中国经济网",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YUi1aVXo4NFJlcG5hZk44Ylh0MEYtUk05Vm1YVnBqajJqS0xPTkt5dDhqMlZBTnVNV0RMbFdhSm1ITUJOSVZmbGotby1wUGNnYVRaV280eFQzMU40M2d4VnFjalZtbjM0cHdoQU1Jcw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YUi1aVXo4NFJlcG5hZk44Ylh0MEYtUk05Vm1YVnBqajJqS0xPTkt5dDhqMlZBTnVNV0RMbFdhSm1ITUJOSVZmbGotby1wUGNnYVRaV280eFQzMU40M2d4VnFjalZtbjM0cHdoQU1Jcw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "从个人提效到组织进化 企业AI操作系统如何创造价值 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YRGktazREMXBTQUIydkU5YmtkeVRhTHloV05ITkNhQUhWUWU2VWw2cDlfWGJCVnVacThRTHRoekFCWGdSSFBYdzJDajVUUjVfdjFVQmpQSkwyMlhCcXFLYTN5MkVJaExsb1J5Nlhuc2I?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YRGktazREMXBTQUIydkU5YmtkeVRhTHloV05ITkNhQUhWUWU2VWw2cDlfWGJCVnVacThRTHRoekFCWGdSSFBYdzJDajVUUjVfdjFVQmpQSkwyMlhCcXFLYTN5MkVJaExsb1J5Nlhuc2I?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "《全球机器人行为规范与AI伦理法律实施监测报告（2026—2027）》在京发布 - 数字中国建设峰会",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SZUJUU1JyTVdTZFFWanJfLWpyYzhPM1lTOTZmN0xBU0xFVjZoSF92LUdqdnpxWmt5bkl1TDZyYktrb3J3WEZnaXRJMFpKYVFiWVdtR3IzbWI1OXBFYlR5dUdCZ1BWZE13N0loVEE2ODNnQnR1THc?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SZUJUU1JyTVdTZFFWanJfLWpyYzhPM1lTOTZmN0xBU0xFVjZoSF92LUdqdnpxWmt5bkl1TDZyYktrb3J3WEZnaXRJMFpKYVFiWVdtR3IzbWI1OXBFYlR5dUdCZ1BWZE13N0loVEE2ODNnQnR1THc?oc=5"
+    }
+  ]
+}
