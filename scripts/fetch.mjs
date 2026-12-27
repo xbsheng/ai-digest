@@ -12,8 +12,17 @@ const SUBREDDITS = ['MachineLearning', 'LocalLLaMA', 'singularity', 'OpenAI'];
 const UA = 'ai-digest/0.1 (+https://github.com; personal digest bot)';
 const SEEN_CAP = 3000;
 
-const json = (url) => fetch(url, { headers: { 'User-Agent': UA } }).then((r) => r.json());
-const text = (url) => fetch(url, { headers: { 'User-Agent': UA } }).then((r) => r.text());
+async function request(url, { headers, ...options } = {}) {
+  const response = await fetch(url, {
+    ...options,
+    headers: { 'User-Agent': UA, ...headers },
+    signal: AbortSignal.timeout(20_000),
+  });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  return response;
+}
+const json = async (url, options) => (await request(url, options)).json();
+const text = async (url) => (await request(url)).text();
 const stripTags = (s) => s.replace(/<[^>]+>/g, '').trim();
 const normTitle = (t) => normalizeTaiwan(t).toLowerCase().replace(/[^a-z0-9\u4e00-\u9fa5]+/g, '');
 const hash = hash12;
@@ -24,29 +33,29 @@ async function redditToken() {
   const id = process.env.REDDIT_CLIENT_ID;
   const secret = process.env.REDDIT_CLIENT_SECRET;
   if (!id || !secret) return null;
-  const r = await fetch('https://www.reddit.com/api/v1/access_token', {
+  const { access_token: token } = await json('https://www.reddit.com/api/v1/access_token', {
     method: 'POST',
-    headers: { Authorization: `Basic ${Buffer.from(`${id}:${secret}`).toString('base64')}`, 'User-Agent': UA },
-    body: 'grant_type=client_credentials',
+    headers: { Authorization: `Basic ${Buffer.from(`${id}:${secret}`).toString('base64')}` },
+    body: new URLSearchParams({ grant_type: 'client_credentials' }),
   });
-  if (!r.ok) throw new Error(`reddit token ${r.status}`);
-  return (await r.json()).access_token;
+  if (typeof token !== 'string' || !token) throw new Error('未返回访问令牌');
+  return token;
 }
 
 async function reddit() {
   const items = [];
+  let succeeded = false;
   let token = null;
   try {
     token = await redditToken();
   } catch (e) {
     console.error(`reddit token: ${e.message}，回退公开接口`);
   }
+  const host = token ? 'oauth.reddit.com' : 'www.reddit.com';
+  const headers = token ? { Authorization: `Bearer ${token}` } : {};
   for (const sub of SUBREDDITS) {
     try {
-      const headers = { 'User-Agent': UA, ...(token && { Authorization: `Bearer ${token}` }) };
-      const r = await fetch(`https://www.reddit.com/r/${sub}/top.json?t=day&limit=15`, { headers });
-      if (!r.ok) throw new Error(`HTTP ${r.status}`);
-      const d = await r.json();
+      const d = await json(`https://${host}/r/${sub}/top.json?t=day&limit=15`, { headers });
       for (const { data: c } of d.data.children) {
         const external = typeof c.url_overridden_by_dest === 'string' && c.url_overridden_by_dest.startsWith('http');
         items.push({
@@ -58,11 +67,12 @@ async function reddit() {
           discuss: `https://www.reddit.com${c.permalink}`,
         });
       }
+      succeeded = true;
     } catch (e) {
       console.error(`reddit/r/${sub}: ${e.message}`);
     }
   }
-  return items;
+  return succeeded ? items : null;
 }
 async function hackernews() {
   try {
@@ -83,7 +93,7 @@ async function hackernews() {
       }));
   } catch (e) {
     console.error(`hackernews: ${e.message}`);
-    return [];
+    return null;
   }
 }
 
@@ -103,7 +113,7 @@ async function arxiv() {
       .filter((i) => i.title && i.url);
   } catch (e) {
     console.error(`arxiv: ${e.message}`);
-    return [];
+    return null;
   }
 }
 
@@ -122,7 +132,7 @@ async function googleNews() {
       .filter((i) => i.title && i.url);
   } catch (e) {
     console.error(`google-news: ${e.message}`);
-    return [];
+    return null;
   }
 }
 
@@ -133,35 +143,35 @@ const today = new Date().toISOString().slice(0, 10);
 const seenPath = join(dataDir, '_seen.json');
 const seen = new Set(existsSync(seenPath) ? JSON.parse(readFileSync(seenPath, 'utf8')) : []);
 
-const [r, h, a, g] = await Promise.all([reddit(), hackernews(), arxiv(), googleNews()]);
-const all = [...r, ...h, ...a, ...g]
-  .filter((i) => !isSensitive(i.title))
+const results = await Promise.all([reddit(), hackernews(), arxiv(), googleNews()]);
+if (results.every((result) => result === null)) {
+  console.error('全部数据源抓取失败');
+  process.exit(1);
+}
+const all = results.filter((result) => result !== null).flat()
+  .filter((i) => typeof i.title === 'string' && i.title.trim() && !isSensitive(i.title))
   .map((i) => ({ ...i, title: normalizeTaiwan(i.title) }));
 
 const [ty, tm, td] = today.split('-');
 const outPath = join(dataDir, ty, tm, `${td}.json`);
-// 同日重抓幂等：今日自身已见条目不算重复，并与旧数据合并，避免当天重复运行清空数据
+// 同日重抓保留旧条目，只追加此前未收录的标题。
 const prev = existsSync(outPath) ? JSON.parse(readFileSync(outPath, 'utf8')).items : [];
-const prevSet = new Set(prev.map((i) => hash(normTitle(i.title))));
+const byTitle = new Map();
+for (const item of prev) {
+  const key = hash(normTitle(item.title));
+  if (!byTitle.has(key)) byTitle.set(key, item);
+}
+const previousCount = byTitle.size;
+for (const item of all) {
+  const key = hash(normTitle(item.title));
+  if (seen.has(key) || byTitle.has(key)) continue;
+  byTitle.set(key, item);
+}
 
-const items = all.filter((i) => {
-  const h1 = hash(normTitle(i.title));
-  if (seen.has(h1) && !prevSet.has(h1)) return false;
-  seen.add(h1);
-  prevSet.add(h1);
-  return true;
-});
-const merged = [...prev, ...items].filter(
-  (i, idx, arr) => arr.findIndex((j) => hash(normTitle(j.title)) === hash(normTitle(i.title))) === idx
-);
-
-let seenArr = [...seen];
-if (seenArr.length > SEEN_CAP) seenArr = seenArr.slice(-SEEN_CAP);
-writeFileSync(seenPath, JSON.stringify(seenArr));
-
+const merged = [...byTitle.values()];
 const out = { date: today, fetchedAt: new Date().toISOString(), total: all.length, items: merged };
-const [y, m, d] = today.split('-');
-const dayDir = join(dataDir, y, m);
-mkdirSync(dayDir, { recursive: true });
-writeFileSync(join(dayDir, `${d}.json`), JSON.stringify(out, null, 2));
-console.log(`已保存 ${merged.length}/${all.length} 条 → data/${y}/${m}/${d}.json（本次新增 ${items.length} 条）`);
+mkdirSync(dirname(outPath), { recursive: true });
+writeFileSync(outPath, JSON.stringify(out, null, 2));
+for (const key of byTitle.keys()) seen.add(key);
+writeFileSync(seenPath, JSON.stringify([...seen].slice(-SEEN_CAP)));
+console.log(`已保存 ${merged.length} 条 → data/${ty}/${tm}/${td}.json（本次新增 ${merged.length - previousCount} 条）`);

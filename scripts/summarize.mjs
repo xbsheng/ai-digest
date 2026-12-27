@@ -75,7 +75,6 @@ const GUARD = '行文规范：全部使用中文，专有名词/模型名保留�
 async function generateDetails(refItems) {
   if (!refItems.length) return new Map();
   const list = refItems.map((i) => ({ source: i.source, title: normalizeTaiwan(i.title), url: i.url }));
-  let parsed = null;
   try {
     const out = await chat(
       '你是中文科技编辑，为「AI 晨报」的每条热点撰写详述。' + GUARD + '\n' +
@@ -85,13 +84,20 @@ async function generateDetails(refItems) {
       JSON.stringify(list),
       { json: true }
     );
-    parsed = JSON.parse(out.replace(/^```(?:json)?/m, '').replace(/```$/m, '').trim());
+    const parsed = JSON.parse(out.replace(/^```(?:json)?/m, '').replace(/```$/m, '').trim());
+    if (!Array.isArray(parsed?.details)) throw new Error('details 必须是数组');
+    const urls = new Set(list.map((item) => item.url));
+    const map = new Map();
+    for (const detail of parsed.details) {
+      if (!urls.has(detail?.url) || typeof detail.summary !== 'string' || !detail.summary.trim()) continue;
+      const title = typeof detail.title_zh === 'string' ? detail.title_zh.trim() : '';
+      map.set(detail.url, { title_zh: title, summary: detail.summary.trim() });
+    }
+    return map;
   } catch (e) {
     console.error(`详述生成失败（详情页降级为原始条目）：${e.message}`);
+    return new Map();
   }
-  const map = new Map();
-  for (const d of parsed?.details ?? []) if (d?.url && d?.summary) map.set(d.url, d);
-  return map;
 }
 
 function writeItemPage(item, detail, date) {
