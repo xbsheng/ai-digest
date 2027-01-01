@@ -1,0 +1,851 @@
+{
+  "date": "2027-01-01",
+  "fetchedAt": "2027-01-01T02:42:35.826Z",
+  "total": 103,
+  "items": [
+    {
+      "source": "reddit/r/MachineLearning",
+      "title": "Life feels a little cruel right now [D]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1yyb7je/life_feels_a_little_cruel_right_now_d/",
+      "score": 55,
+      "comments": 25,
+      "discuss": "https://www.reddit.com/r/MachineLearning/comments/1yyb7je/life_feels_a_little_cruel_right_now_d/"
+    },
+    {
+      "source": "reddit/r/MachineLearning",
+      "title": "fast-gist (MIT): Anthropic doesn't want to help us with pre-training anymore, so I made Google's GIST ~480x faster end-to-end (~3,000x GPU-resident vs CPU, bit-exact). Accelerate into 2027. Happy New Year![P]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1yy7gb7/fastgist_mit_anthropic_doesnt_want_to_help_us/",
+      "score": 48,
+      "comments": 1,
+      "discuss": "https://www.reddit.com/r/MachineLearning/comments/1yy7gb7/fastgist_mit_anthropic_doesnt_want_to_help_us/"
+    },
+    {
+      "source": "reddit/r/MachineLearning",
+      "title": "What Are Looped Transformers? Notes and Experiments [R]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1yyb9hv/what_are_looped_transformers_notes_and/",
+      "score": 17,
+      "comments": 6,
+      "discuss": "https://www.reddit.com/r/MachineLearning/comments/1yyb9hv/what_are_looped_transformers_notes_and/"
+    },
+    {
+      "source": "reddit/r/MachineLearning",
+      "title": "I made an 8-minute visual breakdown of Speculative Decoding (why decode is memory-bound, how rejection sampling guarantees 0% quality loss, and when it actually slows you down)[D]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1yya4rp/i_made_an_8minute_visual_breakdown_of_speculative/",
+      "score": 3,
+      "comments": 0,
+      "discuss": "https://www.reddit.com/r/MachineLearning/comments/1yya4rp/i_made_an_8minute_visual_breakdown_of_speculative/"
+    },
+    {
+      "source": "reddit/r/MachineLearning",
+      "title": "[D] Monthly Who's Hiring and Who wants to be Hired?",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1yxtsjz/d_monthly_whos_hiring_and_who_wants_to_be_hired/",
+      "score": 1,
+      "comments": 0,
+      "discuss": "https://www.reddit.com/r/MachineLearning/comments/1yxtsjz/d_monthly_whos_hiring_and_who_wants_to_be_hired/"
+    },
+    {
+      "source": "reddit/r/MachineLearning",
+      "title": "I built a site to track AI reviews from Arxiv: \"arXiv AI Reviews Daily Digest\" [R]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1yxy08a/i_built_a_site_to_track_ai_reviews_from_arxiv/",
+      "score": 0,
+      "comments": 3,
+      "discuss": "https://www.reddit.com/r/MachineLearning/comments/1yxy08a/i_built_a_site_to_track_ai_reviews_from_arxiv/"
+    },
+    {
+      "source": "reddit/r/MachineLearning",
+      "title": "Don’t have time to finish writing my paper [R]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1yy0svs/dont_have_time_to_finish_writing_my_paper_r/",
+      "score": 0,
+      "comments": 6,
+      "discuss": "https://www.reddit.com/r/MachineLearning/comments/1yy0svs/dont_have_time_to_finish_writing_my_paper_r/"
+    },
+    {
+      "source": "reddit/r/MachineLearning",
+      "title": "Anyone else sitting on a multiple high quality papers [D]",
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1yxsw14/anyone_else_sitting_on_a_multiple_high_quality/",
+      "score": 0,
+      "comments": 3,
+      "discuss": "https://www.reddit.com/r/MachineLearning/comments/1yxsw14/anyone_else_sitting_on_a_multiple_high_quality/"
+    },
+    {
+      "source": "reddit/r/LocalLLaMA",
+      "title": "Cai Zefan, the Chinese researcher who claimed to have completely solved the KV Cache challenge, has officially open-sourced LastKV",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yxzezk/cai_zefan_the_chinese_researcher_who_claimed_to/",
+      "score": 1475,
+      "comments": 156,
+      "discuss": "https://www.reddit.com/r/LocalLLaMA/comments/1yxzezk/cai_zefan_the_chinese_researcher_who_claimed_to/"
+    },
+    {
+      "source": "reddit/r/LocalLLaMA",
+      "title": "River AI released a 2.66T open-weight foundation model",
+      "url": "https://river.ai/river-1-base",
+      "score": 905,
+      "comments": 152,
+      "discuss": "https://www.reddit.com/r/LocalLLaMA/comments/1yybnrj/river_ai_released_a_266t_openweight_foundation/"
+    },
+    {
+      "source": "reddit/r/LocalLLaMA",
+      "title": "Controversial: People that claim local models are on par with frontier models right now, are just coping or using it for code-monkey tasks",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yy9l6r/controversial_people_that_claim_local_models_are/",
+      "score": 859,
+      "comments": 543,
+      "discuss": "https://www.reddit.com/r/LocalLLaMA/comments/1yy9l6r/controversial_people_that_claim_local_models_are/"
+    },
+    {
+      "source": "reddit/r/LocalLLaMA",
+      "title": "PSA: Check your offline dumps for hidden Unicode tag-block prompt injections (One in Wikipedia found)",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yxtyf7/psa_check_your_offline_dumps_for_hidden_unicode/",
+      "score": 624,
+      "comments": 78,
+      "discuss": "https://www.reddit.com/r/LocalLLaMA/comments/1yxtyf7/psa_check_your_offline_dumps_for_hidden_unicode/"
+    },
+    {
+      "source": "reddit/r/LocalLLaMA",
+      "title": "Agnes-AI/Agnes-3.1-Pro (MoE 147B, A8.3B)",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
+      "score": 502,
+      "comments": 100,
+      "discuss": "https://www.reddit.com/r/LocalLLaMA/comments/1yy0yab/agnesaiagnes31pro_moe_147b_a83b/"
+    },
+    {
+      "source": "reddit/r/LocalLLaMA",
+      "title": "2026 wishes outcome",
+      "url": "https://i.redd.it/s93gbg927wai1.png",
+      "score": 476,
+      "comments": 69,
+      "discuss": "https://www.reddit.com/r/LocalLLaMA/comments/1yy3kh7/2026_wishes_outcome/"
+    },
+    {
+      "source": "reddit/r/LocalLLaMA",
+      "title": "Agnes-AI/Agnes-flash-3.1 (MoE 42B-A4.4B)",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-flash-3.1",
+      "score": 313,
+      "comments": 42,
+      "discuss": "https://www.reddit.com/r/LocalLLaMA/comments/1yy0ae2/agnesaiagnesflash31_moe_42ba44b/"
+    },
+    {
+      "source": "reddit/r/LocalLLaMA",
+      "title": "Hugging Face, GitHub, BFL, and Mozilla wrote a letter explaining why this new Law in January 2027 isn't like the EU, and it will harm the Open-Source community.",
+      "url": "https://i.redd.it/fxomq4if9yai1.png",
+      "score": 303,
+      "comments": 41,
+      "discuss": "https://www.reddit.com/r/LocalLLaMA/comments/1yyctor/hugging_face_github_bfl_and_mozilla_wrote_a/"
+    },
+    {
+      "source": "reddit/r/LocalLLaMA",
+      "title": "Japanese ASCII Art Base Models (63M and 195M), trained from scratch in under 4 hours on one GPU",
+      "url": "https://i.redd.it/6psd4pj8gxai1.png",
+      "score": 242,
+      "comments": 11,
+      "discuss": "https://www.reddit.com/r/LocalLLaMA/comments/1yy8x6w/japanese_ascii_art_base_models_63m_and_195m/"
+    },
+    {
+      "source": "reddit/r/LocalLLaMA",
+      "title": "Harnessing Mistral 5 Nano - A Perfect Local Model (Alt: Your Harness is the Problem)",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yyeep2/harnessing_mistral_5_nano_a_perfect_local_model/",
+      "score": 212,
+      "comments": 61,
+      "discuss": "https://www.reddit.com/r/LocalLLaMA/comments/1yyeep2/harnessing_mistral_5_nano_a_perfect_local_model/"
+    },
+    {
+      "source": "reddit/r/LocalLLaMA",
+      "title": "SpaceXSI doesn't combat distillation and this is supposedly only 1.8T params. Reasonable to assume that open-weight models are going to have a great start to 2027.",
+      "url": "https://i.redd.it/ziy7hrj7nyai1.jpeg",
+      "score": 208,
+      "comments": 84,
+      "discuss": "https://www.reddit.com/r/LocalLLaMA/comments/1yye9ra/spacexsi_doesnt_combat_distillation_and_this_is/"
+    },
+    {
+      "source": "reddit/r/LocalLLaMA",
+      "title": "Modders successfully unlock disabled CUDA cores on NVIDIA GeForce RTX 40 GPUs",
+      "url": "https://videocardz.com/newz/modders-successfully-unlock-disabled-cuda-cores-on-nvidia-geforce-rtx-40-gpus",
+      "score": 204,
+      "comments": 64,
+      "discuss": "https://www.reddit.com/r/LocalLLaMA/comments/1yy871x/modders_successfully_unlock_disabled_cuda_cores/"
+    },
+    {
+      "source": "reddit/r/LocalLLaMA",
+      "title": "Local LLM Leaderboard updates: Index v0.3",
+      "url": "https://i.redd.it/f1altetlrwai1.png",
+      "score": 201,
+      "comments": 87,
+      "discuss": "https://www.reddit.com/r/LocalLLaMA/comments/1yy5rbi/local_llm_leaderboard_updates_index_v03/"
+    },
+    {
+      "source": "reddit/r/LocalLLaMA",
+      "title": "MiniMax-M4 countdown on ModelScope",
+      "url": "https://i.redd.it/uzlirizzyxai1.png",
+      "score": 158,
+      "comments": 30,
+      "discuss": "https://www.reddit.com/r/LocalLLaMA/comments/1yybdeq/minimaxm4_countdown_on_modelscope/"
+    },
+    {
+      "source": "reddit/r/LocalLLaMA",
+      "title": "Friends don’t let friends run INT4 quants",
+      "url": "https://i.redd.it/u2j5asr6hxai1.jpeg",
+      "score": 129,
+      "comments": 86,
+      "discuss": "https://www.reddit.com/r/LocalLLaMA/comments/1yy9yjc/friends_dont_let_friends_run_int4_quants/"
+    },
+    {
+      "source": "reddit/r/singularity",
+      "title": "Forget empty California suburbs: watch a BYD self-drive hands-off down a narrow Chinese market street packed with scooters, tuk-tuks, pedestrians, and head-on traffic",
+      "url": "https://v.redd.it/8ggbiimrfyai1",
+      "score": 4168,
+      "comments": 607,
+      "discuss": "https://www.reddit.com/r/singularity/comments/1yydbss/forget_empty_california_suburbs_watch_a_byd/"
+    },
+    {
+      "source": "reddit/r/singularity",
+      "title": "Sir, another spyware accusation has hit Anthropic",
+      "url": "https://www.reddit.com/gallery/1yxxulk",
+      "score": 2194,
+      "comments": 223,
+      "discuss": "https://www.reddit.com/r/singularity/comments/1yxxulk/sir_another_spyware_accusation_has_hit_anthropic/"
+    },
+    {
+      "source": "reddit/r/singularity",
+      "title": "Tesla shares Optimus Gen 3 update",
+      "url": "https://v.redd.it/0wm9u3yvgxai1",
+      "score": 1861,
+      "comments": 1138,
+      "discuss": "https://www.reddit.com/r/singularity/comments/1yy907p/tesla_shares_optimus_gen_3_update/"
+    },
+    {
+      "source": "reddit/r/singularity",
+      "title": "Opus refusing to store any jokes about Dario or Anthropic",
+      "url": "https://i.redd.it/qzqby4hxewai1.jpeg",
+      "score": 1514,
+      "comments": 147,
+      "discuss": "https://www.reddit.com/r/singularity/comments/1yy491w/opus_refusing_to_store_any_jokes_about_dario_or/"
+    },
+    {
+      "source": "reddit/r/singularity",
+      "title": "In 2027, AI will bring with it a green wave...",
+      "url": "https://i.redd.it/dyiwdy9iiuai1.png",
+      "score": 1271,
+      "comments": 529,
+      "discuss": "https://www.reddit.com/r/singularity/comments/1yxxy8t/in_2027_ai_will_bring_with_it_a_green_wave/"
+    },
+    {
+      "source": "reddit/r/singularity",
+      "title": "2027 be like:",
+      "url": "https://i.redd.it/1wt8ufhzsxai1.jpeg",
+      "score": 873,
+      "comments": 326,
+      "discuss": "https://www.reddit.com/r/singularity/comments/1yyajba/2027_be_like/"
+    },
+    {
+      "source": "reddit/r/singularity",
+      "title": "​Forget coding benchmarks—someone made Claude, ChatGPT, and Gemini each design a tower to see which one holds the most weight in real life",
+      "url": "https://v.redd.it/rhmqexouutai1",
+      "score": 865,
+      "comments": 74,
+      "discuss": "https://www.reddit.com/r/singularity/comments/1yxvnpx/forget_coding_benchmarkssomeone_made_claude/"
+    },
+    {
+      "source": "reddit/r/singularity",
+      "title": "Curing his own cancer with AI",
+      "url": "https://i.redd.it/w2687e1fruai1.jpeg",
+      "score": 684,
+      "comments": 411,
+      "discuss": "https://www.reddit.com/r/singularity/comments/1yxyrap/curing_his_own_cancer_with_ai/"
+    },
+    {
+      "source": "reddit/r/singularity",
+      "title": "Grok 5 Benchmarks",
+      "url": "https://i.redd.it/9siab9pyiyai1.jpeg",
+      "score": 656,
+      "comments": 287,
+      "discuss": "https://www.reddit.com/r/singularity/comments/1yydoh5/grok_5_benchmarks/"
+    },
+    {
+      "source": "reddit/r/singularity",
+      "title": "Elon Musk takes jab at Anthropic, saying Grok 5 is “NOT nerfed” for AI research",
+      "url": "https://i.redd.it/un9is8ktjzai1.png",
+      "score": 508,
+      "comments": 232,
+      "discuss": "https://www.reddit.com/r/singularity/comments/1yyhpeb/elon_musk_takes_jab_at_anthropic_saying_grok_5_is/"
+    },
+    {
+      "source": "reddit/r/singularity",
+      "title": "Microsoft's AI Chief Mustafa Suleyman shares his prediction on AI in 2027. 'We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027'",
+      "url": "https://www.reddit.com/gallery/1yy6ypd",
+      "score": 398,
+      "comments": 149,
+      "discuss": "https://www.reddit.com/r/singularity/comments/1yy6ypd/microsofts_ai_chief_mustafa_suleyman_shares_his/"
+    },
+    {
+      "source": "reddit/r/singularity",
+      "title": "AI saved 5 years of my life by resurrecting my old Unreal Engine project",
+      "url": "https://v.redd.it/t3nbinewyvai1",
+      "score": 328,
+      "comments": 31,
+      "discuss": "https://www.reddit.com/r/singularity/comments/1yy2mxj/ai_saved_5_years_of_my_life_by_resurrecting_my/"
+    },
+    {
+      "source": "reddit/r/singularity",
+      "title": "On New Year's Eve, OpenAI casually dropped 22 million lines of AI-generated proofs on GitHub claiming to crack two $1,000,000 Millennium Prize problems (Navier-Stokes &amp; Grand Riemann) AND overturn a foundational law of black hole physics—with readable papers and Lean code",
+      "url": "https://i.redd.it/5j9dfpvb6zai1.jpeg",
+      "score": 322,
+      "comments": 40,
+      "discuss": "https://www.reddit.com/r/singularity/comments/1yyg90g/on_new_years_eve_openai_casually_dropped_22/"
+    },
+    {
+      "source": "reddit/r/singularity",
+      "title": "Grok 5 beta surpassed Gemini 4 neon and Opus 5.5 on Artificial analysis benchmark",
+      "url": "https://i.redd.it/un8vjnmtmyai1.jpeg",
+      "score": 307,
+      "comments": 103,
+      "discuss": "https://www.reddit.com/r/singularity/comments/1yye4qx/grok_5_beta_surpassed_gemini_4_neon_and_opus_55/"
+    },
+    {
+      "source": "reddit/r/singularity",
+      "title": "Full Match: Optimus A vs Optimus B 🏆⚽",
+      "url": "https://v.redd.it/a542x48wrxai1",
+      "score": 236,
+      "comments": 114,
+      "discuss": "https://www.reddit.com/r/singularity/comments/1yyaebw/full_match_optimus_a_vs_optimus_b/"
+    },
+    {
+      "source": "reddit/r/OpenAI",
+      "title": "Statement from OpenAI and Tibo",
+      "url": "https://i.redd.it/mhj01az3otai1.jpeg",
+      "score": 639,
+      "comments": 188,
+      "discuss": "https://www.reddit.com/r/OpenAI/comments/1yxuuji/statement_from_openai_and_tibo/"
+    },
+    {
+      "source": "reddit/r/OpenAI",
+      "title": "OpenAI's Tibo announces a usage reset by parodying Anthropic's recent apology line for line",
+      "url": "https://i.redd.it/1skhn3kwpvai1.jpeg",
+      "score": 143,
+      "comments": 13,
+      "discuss": "https://www.reddit.com/r/OpenAI/comments/1yy1rs4/openais_tibo_announces_a_usage_reset_by_parodying/"
+    },
+    {
+      "source": "reddit/r/OpenAI",
+      "title": "Tibo statement on the 'unfortunate mistake'",
+      "url": "https://i.redd.it/pb9ueov8iyai1.png",
+      "score": 114,
+      "comments": 25,
+      "discuss": "https://www.reddit.com/r/OpenAI/comments/1yydlzw/tibo_statement_on_the_unfortunate_mistake/"
+    },
+    {
+      "source": "reddit/r/OpenAI",
+      "title": "On New Year's Eve, OpenAI uploaded an AI proof claiming Einstein's equations allow infinitely many different futures from the EXACT same past",
+      "url": "https://i.redd.it/hzaot0gppzai1.jpeg",
+      "score": 100,
+      "comments": 34,
+      "discuss": "https://www.reddit.com/r/OpenAI/comments/1yyi9pa/on_new_years_eve_openai_uploaded_an_ai_proof/"
+    },
+    {
+      "source": "reddit/r/OpenAI",
+      "title": "Reset sent! Thank you Tibo!",
+      "url": "https://www.reddit.com/r/OpenAI/comments/1yyixhn/reset_sent_thank_you_tibo/",
+      "score": 53,
+      "comments": 15,
+      "discuss": "https://www.reddit.com/r/OpenAI/comments/1yyixhn/reset_sent_thank_you_tibo/"
+    },
+    {
+      "source": "reddit/r/OpenAI",
+      "title": "OpenAI has reportedly hired an astrologer to examine relationships within one creative team",
+      "url": "https://www.techradar.com/pro/now-weve-heard-everything-tech-firms-including-openai-are-reportedly-hiring-witches-psychics-and-astrologers-to-help-boost-their-fortunes",
+      "score": 47,
+      "comments": 5,
+      "discuss": "https://www.reddit.com/r/OpenAI/comments/1yxvqun/openai_has_reportedly_hired_an_astrologer_to/"
+    },
+    {
+      "source": "reddit/r/OpenAI",
+      "title": "OpenAI researcher Noam Brown: By the end of 2027, \"LLMs will be able to write original, thought-provoking, full-length novels entirely on their own that are good enough to win major literary prizes.\"",
+      "url": "https://i.redd.it/5uyqh03p5zai1.jpeg",
+      "score": 42,
+      "comments": 46,
+      "discuss": "https://www.reddit.com/r/OpenAI/comments/1yyg70o/openai_researcher_noam_brown_by_the_end_of_2027/"
+    },
+    {
+      "source": "reddit/r/OpenAI",
+      "title": "Astra seems down for me in Germany?",
+      "url": "https://www.reddit.com/r/OpenAI/comments/1yycogi/astra_seems_down_for_me_in_germany/",
+      "score": 40,
+      "comments": 41,
+      "discuss": "https://www.reddit.com/r/OpenAI/comments/1yycogi/astra_seems_down_for_me_in_germany/"
+    },
+    {
+      "source": "reddit/r/OpenAI",
+      "title": "Resetmaxxing",
+      "url": "https://i.redd.it/rb4fjmxfozai1.png",
+      "score": 41,
+      "comments": 21,
+      "discuss": "https://www.reddit.com/r/OpenAI/comments/1yyi5as/resetmaxxing/"
+    },
+    {
+      "source": "reddit/r/OpenAI",
+      "title": "Live voice is a massive downgrade. Why would they kill Standard?",
+      "url": "https://www.reddit.com/r/OpenAI/comments/1yxx98c/live_voice_is_a_massive_downgrade_why_would_they/",
+      "score": 41,
+      "comments": 15,
+      "discuss": "https://www.reddit.com/r/OpenAI/comments/1yxx98c/live_voice_is_a_massive_downgrade_why_would_they/"
+    },
+    {
+      "source": "reddit/r/OpenAI",
+      "title": "Caveman promises 42.9% savings based on a $2.61 benchmark, but GPT-6.3 Astra got only 7% on Terminal-Bench",
+      "url": "https://i.redd.it/svh0q6k7yvai1.png",
+      "score": 40,
+      "comments": 12,
+      "discuss": "https://www.reddit.com/r/OpenAI/comments/1yy2l0y/caveman_promises_429_savings_based_on_a_261/"
+    },
+    {
+      "source": "reddit/r/OpenAI",
+      "title": "A Reset will happen tomorrow",
+      "url": "https://i.redd.it/jvvxc5gdrtai1.jpeg",
+      "score": 28,
+      "comments": 28,
+      "discuss": "https://www.reddit.com/r/OpenAI/comments/1yxv6s0/a_reset_will_happen_tomorrow/"
+    },
+    {
+      "source": "reddit/r/OpenAI",
+      "title": "Flagging my chats as I debug a vulkan C++ custom game engine with Astra",
+      "url": "https://www.reddit.com/r/OpenAI/comments/1yxurgb/flagging_my_chats_as_i_debug_a_vulkan_c_custom/",
+      "score": 13,
+      "comments": 11,
+      "discuss": "https://www.reddit.com/r/OpenAI/comments/1yxurgb/flagging_my_chats_as_i_debug_a_vulkan_c_custom/"
+    },
+    {
+      "source": "reddit/r/OpenAI",
+      "title": "I want to start learning about how to use AI and more about it in general. What free courses online do you think are worth it?",
+      "url": "https://www.reddit.com/r/OpenAI/comments/1yxu2d8/i_want_to_start_learning_about_how_to_use_ai_and/",
+      "score": 8,
+      "comments": 15,
+      "discuss": "https://www.reddit.com/r/OpenAI/comments/1yxu2d8/i_want_to_start_learning_about_how_to_use_ai_and/"
+    },
+    {
+      "source": "reddit/r/OpenAI",
+      "title": "Warning: fraud app advertised by bots",
+      "url": "https://i.redd.it/mi84tu1mgzai1.jpeg",
+      "score": 7,
+      "comments": 2,
+      "discuss": "https://www.reddit.com/r/OpenAI/comments/1yyhal8/warning_fraud_app_advertised_by_bots/"
+    },
+    {
+      "source": "hackernews",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "score": 1325,
+      "comments": 473,
+      "discuss": "https://news.ycombinator.com/item?id=51133672"
+    },
+    {
+      "source": "hackernews",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "score": 611,
+      "comments": 150,
+      "discuss": "https://news.ycombinator.com/item?id=51136885"
+    },
+    {
+      "source": "hackernews",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "score": 137,
+      "comments": 99,
+      "discuss": "https://news.ycombinator.com/item?id=51139415"
+    },
+    {
+      "source": "hackernews",
+      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "score": 97,
+      "comments": 36,
+      "discuss": "https://news.ycombinator.com/item?id=51137617"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "score": 75,
+      "comments": 91,
+      "discuss": "https://news.ycombinator.com/item?id=51140488"
+    },
+    {
+      "source": "hackernews",
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+      "score": 67,
+      "comments": 75,
+      "discuss": "https://news.ycombinator.com/item?id=51135083"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI isn't out of control. Its CEOs are",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "score": 52,
+      "comments": 10,
+      "discuss": "https://news.ycombinator.com/item?id=51141318"
+    },
+    {
+      "source": "hackernews",
+      "title": "Plaud – Cybersecurity Incident",
+      "url": "https://security.plaud.ai/notice",
+      "score": 33,
+      "comments": 11,
+      "discuss": "https://news.ycombinator.com/item?id=51140232"
+    },
+    {
+      "source": "hackernews",
+      "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "score": 27,
+      "comments": 6,
+      "discuss": "https://news.ycombinator.com/item?id=51133798"
+    },
+    {
+      "source": "hackernews",
+      "title": "I'm a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "url": "https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118",
+      "score": 25,
+      "comments": 16,
+      "discuss": "https://news.ycombinator.com/item?id=51136429"
+    },
+    {
+      "source": "hackernews",
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "url": "https://opengamemaster.com/",
+      "score": 13,
+      "comments": 6,
+      "discuss": "https://news.ycombinator.com/item?id=51141341"
+    },
+    {
+      "source": "hackernews",
+      "title": "Grok 5 Scores 60 on Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/grok-5",
+      "score": 13,
+      "comments": 4,
+      "discuss": "https://news.ycombinator.com/item?id=51139338"
+    },
+    {
+      "source": "hackernews",
+      "title": "Meta's Billion-Dollar Push to Gobble Up the Books",
+      "url": "https://www.wsj.com/tech/ai/meta-book-scanning-piracy-ai-models-5c354cc4",
+      "score": 12,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=51133908"
+    },
+    {
+      "source": "hackernews",
+      "title": "My grandfather had to steal the kind of know-how AI hands me",
+      "url": "https://pilgrima.ge/p/my-dads-chair",
+      "score": 10,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=51139296"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI prevents racism by erasing races",
+      "url": "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races",
+      "score": 8,
+      "comments": 0,
+      "discuss": "https://news.ycombinator.com/item?id=51140384"
+    },
+    {
+      "source": "arxiv",
+      "title": "RoGE: Benchmarking Robot Adaptation in a Changing World",
+      "url": "http://arxiv.org/abs/2612.49708v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Xuanya Zhu, Feifan Song, Wenqing Wang",
+      "discuss": "http://arxiv.org/abs/2612.49708v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Two Histograms Can Match a Full Adaptive Log",
+      "url": "http://arxiv.org/abs/2612.49703v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Jianghong Zhou, Hao Rong, Chen Lin",
+      "discuss": "http://arxiv.org/abs/2612.49703v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "When Membership Queries Match the Cost of Coding",
+      "url": "http://arxiv.org/abs/2612.49698v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Jianghong Zhou, Hao Rong, Chen Lin",
+      "discuss": "http://arxiv.org/abs/2612.49698v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Effective climate simulations underpin AI-based ENSO prediction",
+      "url": "http://arxiv.org/abs/2612.49687v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Jianan Wei, Yipeng Chen, Chenxi Yu",
+      "discuss": "http://arxiv.org/abs/2612.49687v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Matched-Yield Comparisons of Small Language Models and Copy Scripts for Checkable Telemetry Anomaly Explanations",
+      "url": "http://arxiv.org/abs/2612.49682v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Jorge Ramón Fonseca Cacho",
+      "discuss": "http://arxiv.org/abs/2612.49682v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Overthinking Contagion Collapse: Finite-Budget Thinking-Mode Distillation Failure and Zero-Teacher RL Recovery",
+      "url": "http://arxiv.org/abs/2612.49677v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Yuanshuo Wang, Xiaolei Hou",
+      "discuss": "http://arxiv.org/abs/2612.49677v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials",
+      "url": "http://arxiv.org/abs/2612.49673v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Wangqian Miao, Mu-Yang Chen, Kaifa Luo",
+      "discuss": "http://arxiv.org/abs/2612.49673v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Models Need Degrees: Teaching a Small Medical Language Model a Job's Skills Before the Job",
+      "url": "http://arxiv.org/abs/2612.49664v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Ali Rahbar, Shahdad Kompani",
+      "discuss": "http://arxiv.org/abs/2612.49664v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "A Coupled-Graph Theory of Foundation-Model Post-Training: Composition, Self-Training, and Inference",
+      "url": "http://arxiv.org/abs/2612.49660v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Tahir Qasim Syed, Behraj Khan",
+      "discuss": "http://arxiv.org/abs/2612.49660v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "On the Meaning of Uncertainty in Machine-Learning-Based Full-Waveform Inversion",
+      "url": "http://arxiv.org/abs/2612.49659v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Sihong Wu, Mauricio Araya-Polo, Laurent Demanet",
+      "discuss": "http://arxiv.org/abs/2612.49659v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Progress-Aware Action Generation and Selection for Web Agents",
+      "url": "http://arxiv.org/abs/2612.49652v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Joonhyun Jeong, Gilhyun Nam, Yeonsung Jung",
+      "discuss": "http://arxiv.org/abs/2612.49652v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "How Much of the Teacher Survives? Student Capacity and Transfer Data in Distilling Anti-Spoofing Capability from XLS-R",
+      "url": "http://arxiv.org/abs/2612.49651v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Jaskirat Sudan, Surya Subramani, Hafiz Malik",
+      "discuss": "http://arxiv.org/abs/2612.49651v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "The Geometry of Tail Coverage in Multi-Step Forecasting",
+      "url": "http://arxiv.org/abs/2612.49647v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Yanlin Liu, Zhicheng Li",
+      "discuss": "http://arxiv.org/abs/2612.49647v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Values Drift, Stories Converge: Value Reconstruction and Convergence in Recursive LLM Story Adaptation",
+      "url": "http://arxiv.org/abs/2612.49645v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Zhiyu Zhu, Yani An, Pengyuan Liu",
+      "discuss": "http://arxiv.org/abs/2612.49645v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "When Identity-Discriminative Features Hurt Vehicle Retrieval:Subspace Calibration Without Target Labels",
+      "url": "http://arxiv.org/abs/2612.49642v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Yu Wang, Hongyu Yang",
+      "discuss": "http://arxiv.org/abs/2612.49642v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents",
+      "url": "http://arxiv.org/abs/2612.49639v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Kobe Knowles, Michael Witbrock, Gillian Dobbie",
+      "discuss": "http://arxiv.org/abs/2612.49639v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+      "url": "http://arxiv.org/abs/2612.49633v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Hyunwoong Bae, Jihwan Kwak, Taesup Moon",
+      "discuss": "http://arxiv.org/abs/2612.49633v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
+      "url": "http://arxiv.org/abs/2612.49620v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Kezhuo Yang, Xiaobing Ma, Guangyou Wang",
+      "discuss": "http://arxiv.org/abs/2612.49620v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving",
+      "url": "http://arxiv.org/abs/2612.49614v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Tianqi Zhang, Jason Kong, Ryan Baum",
+      "discuss": "http://arxiv.org/abs/2612.49614v1"
+    },
+    {
+      "source": "arxiv",
+      "title": "Information-Constrained Memory Evolution for Self-Improving Language Agents",
+      "url": "http://arxiv.org/abs/2612.49604v1",
+      "score": 0,
+      "comments": 0,
+      "authors": "Yiyi Lu, Jiayi Qiu, Wanru Shao",
+      "discuss": "http://arxiv.org/abs/2612.49604v1"
+    },
+    {
+      "source": "google-news",
+      "title": "重磅国家标准发布！2026年人工智能“标准周”活动在北京亦庄举办 - 国际科技创新中心",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ0JhQXZyYXdhNEpqRnAwaTZtZ0dJeEpieEVXVTNLZ01yWUJ1azA0M1Y1clA5YmZIWDRYeXFWdTVtY3N1MzFJODdROEJSdUNrTUxlRzNfdmdaaFowZDc3bkRnOUM0UzlRWGNBZmRSUFpqYng4QXVHeF91aUdWd2JGRWtIdTk?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ0JhQXZyYXdhNEpqRnAwaTZtZ0dJeEpieEVXVTNLZ01yWUJ1azA0M1Y1clA5YmZIWDRYeXFWdTVtY3N1MzFJODdROEJSdUNrTUxlRzNfdmdaaFowZDc3bkRnOUM0UzlRWGNBZmRSUFpqYng4QXVHeF91aUdWd2JGRWtIdTk?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI，让养老更有“智”感 - 人民网财经",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vMnBwakdQbXdtNmlWZFNlQnJoNUlHanZSUU9Xd0o0UzNDRFV6UGlxcHJnbFlYYURxR0xQYURYWERvQm5kNWZJTkhpTXczY0Q4Rm5BT3RNa19ZaUNMX2p1aVJzdFpxS1V5MmdpR3RpUQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vMnBwakdQbXdtNmlWZFNlQnJoNUlHanZSUU9Xd0o0UzNDRFV6UGlxcHJnbFlYYURxR0xQYURYWERvQm5kNWZJTkhpTXczY0Q4Rm5BT3RNa19ZaUNMX2p1aVJzdFpxS1V5MmdpR3RpUQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "市工业和信息化局关于发布深圳市“人工智能+”场景联合攻关重点项目（第一批）清单的通知 - 深圳政府在线",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iS2Nvb3paNWg1b0tHTTBKR2ZxU3c2c3pvaTVGNDBzXzVUYXZfNVVVVW4wLTJrY2lJYTR2V3JLbGN4ZVR4QnctcEtuMnFnUWhSMWlFZE9rV2Jsb0hKa3dlbWZYMnFLMGpCT0ZCWXBhZWlfMk0zTHln?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iS2Nvb3paNWg1b0tHTTBKR2ZxU3c2c3pvaTVGNDBzXzVUYXZfNVVVVW4wLTJrY2lJYTR2V3JLbGN4ZVR4QnctcEtuMnFnUWhSMWlFZE9rV2Jsb0hKa3dlbWZYMnFLMGpCT0ZCWXBhZWlfMk0zTHln?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "看2027｜新希望集团李建雄：AI是农牧食品业提效的重要引擎 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5bmRvdlptV3BJMTJHOTd0RVhYNWhaUDhyXzlzQVJ4V290T3VTSHVWNzUxM3FjQVhid0RlWUY2c1Y4d1ZDUEFScnM2bVR5cVlXc1h0NmdsRFJKRkpWNG1OV1FBcw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5bmRvdlptV3BJMTJHOTd0RVhYNWhaUDhyXzlzQVJ4V290T3VTSHVWNzUxM3FjQVhid0RlWUY2c1Y4d1ZDUEFScnM2bVR5cVlXc1h0NmdsRFJKRkpWNG1OV1FBcw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "用AI与3D技术保护海丝文物！惠州工程职业学院团队获全国一等奖 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQllTcUt4QXJvalJtMV9hS0FaUmY2TndYNWVWSWJocGtkcHJhY1Y2UmtFUkNGN1M2azNVd0Ywbkp1TGVocXotSzJxamU0Rk5nUUZQTGFYZDFWTjduQUVuTDZJbzgxb1JLQkYyeUhfLVE5MmxZaWh2QlNYMlNjOUlFa0t2S3F4dVhYaXhXSQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQllTcUt4QXJvalJtMV9hS0FaUmY2TndYNWVWSWJocGtkcHJhY1Y2UmtFUkNGN1M2azNVd0Ywbkp1TGVocXotSzJxamU0Rk5nUUZQTGFYZDFWTjduQUVuTDZJbzgxb1JLQkYyeUhfLVE5MmxZaWh2QlNYMlNjOUlFa0t2S3F4dVhYaXhXSQ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "人大通过新版《银监法》 新增对信息、数字、人工智能技术开展业务的监管 - Caixin Global",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwWm12N2F2c211MU1UVjFOQWRmN1NZLWJlZmJMSlJSSm5rYmxuWDAyOC1penJ3eE85OU4xMUo4WXRGTUkyWlB1Vm04d1lQQW1qOFlFWHp5NUpEM01ySy1GYlNB?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwWm12N2F2c211MU1UVjFOQWRmN1NZLWJlZmJMSlJSSm5rYmxuWDAyOC1penJ3eE85OU4xMUo4WXRGTUkyWlB1Vm04d1lQQW1qOFlFWHp5NUpEM01ySy1GYlNB?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "穿过喧嚣，看见深流：2026中国AI步入长跑时代 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Lem44N29aY0R5R05GUFMyZWVFelNkNGpFdUJuN1MzTnVEb0xJUzlBRzlYZTdwazRiQTdMQnFiY2Rzd0tNaGFrREtwWVlYaWppQm1nbVpWb2Fibmd5WjBQbA?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Lem44N29aY0R5R05GUFMyZWVFelNkNGpFdUJuN1MzTnVEb0xJUzlBRzlYZTdwazRiQTdMQnFiY2Rzd0tNaGFrREtwWVlYaWppQm1nbVpWb2Fibmd5WjBQbA?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "上海医学AI有了 “公共底座”：虚拟医院成新验证场，医生带上“AI搭子” - 央广网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zODBDQVozUXNxZG9oaklTWmdUaXktMkxRSXc2aDVJM0RKTEZlNXNWSVpZaW5qTzQ4Q1pZaDh0ZjZDT1NpRUhia3h5d0FESVU5NkxSS0NzRUVWdzFvSlo4eHpoT0JQUzBCRmhzMmlweGoyZ3dLOWJZ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zODBDQVozUXNxZG9oaklTWmdUaXktMkxRSXc2aDVJM0RKTEZlNXNWSVpZaW5qTzQ4Q1pZaDh0ZjZDT1NpRUhia3h5d0FESVU5NkxSS0NzRUVWdzFvSlo4eHpoT0JQUzBCRmhzMmlweGoyZ3dLOWJZ?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "江苏省生成式人工智能服务已备案信息公告（2026年12月31日） - 江苏网信办",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xTXg0MkI2MG5INm5ZcDVBeHZlMGpRMjFBcWZHczVWRzFfeDZvWEFrTTN4VF9SVDk2bDFqMEgzRnFsaEFjaHE2OXJVdWp1VDVjd2taemZwakg2UE9vc0JQQUd4MDZCY3FCLXZJdVNVcWdwZw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xTXg0MkI2MG5INm5ZcDVBeHZlMGpRMjFBcWZHczVWRzFfeDZvWEFrTTN4VF9SVDk2bDFqMEgzRnFsaEFjaHE2OXJVdWp1VDVjd2taemZwakg2UE9vc0JQQUd4MDZCY3FCLXZJdVNVcWdwZw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "先进化工材料人工智能北京市重点实验室第一届学术委员会第一次会议举行 - 清华大学",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ROXhCdHdwTkJ4M0JIWTlHYlo3WWdDRnVwN1lVbVhyeVhKZS1uRHR1VWZPR1VTVDZhR3RPY19BcjJWLXQxR3dPTXc1a044WGRKU0Rwc2pYSk9oVnN2?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ROXhCdHdwTkJ4M0JIWTlHYlo3WWdDRnVwN1lVbVhyeVhKZS1uRHR1VWZPR1VTVDZhR3RPY19BcjJWLXQxR3dPTXc1a044WGRKU0Rwc2pYSk9oVnN2?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "名家书房｜上海交大教授江晓原：AI写论文投稿暴涨10倍，博士却更难毕业了 - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jajJwSDhyODIySUhvakUxak9WMl9tVlNGMVotN2gzaTF6M2hRaFl6YzJzVk8xVnBUR1BBZ01VenBBczF0bkJ4QzBUMEUyMmhVZzRiVlBKS0MyZEF6aldXT3o1bzBtb25SLTFPQTVRdXFTdw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jajJwSDhyODIySUhvakUxak9WMl9tVlNGMVotN2gzaTF6M2hRaFl6YzJzVk8xVnBUR1BBZ01VenBBczF0bkJ4QzBUMEUyMmhVZzRiVlBKS0MyZEF6aldXT3o1bzBtb25SLTFPQTVRdXFTdw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "AI时代到来了，过去一年全网都在找“活人感”吗？ - 观察者网",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oaDRUZUs2bkFYR09HLVpwRVY2alV2TEIxc181ZGJRdUVMTUhBM3pKX0JveEdvUm0wZXZaU2pKVldkTUdtbVBFcndHSjZ5WjQ2UG15MDhSZU1faTNXdF9qdnIyT0UwZw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oaDRUZUs2bkFYR09HLVpwRVY2alV2TEIxc181ZGJRdUVMTUhBM3pKX0JveEdvUm0wZXZaU2pKVldkTUdtbVBFcndHSjZ5WjQ2UG15MDhSZU1faTNXdF9qdnIyT0UwZw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "一些行业与AI的博弈正在美欧上演 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11T0RHWWl5U0xGZHRSdk1mY0NPeFNDd3VPS1RVakpWMlFSb2FvTF9TS1ZFaUlxMUFWajloOVp0RHdjRjdMY1d2eWl6TnVoTjFXN2NqQzd3MnF6b1dHY0gwSFNlVjE0Z1JRUXUwVWdPcFI?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11T0RHWWl5U0xGZHRSdk1mY0NPeFNDd3VPS1RVakpWMlFSb2FvTF9TS1ZFaUlxMUFWajloOVp0RHdjRjdMY1d2eWl6TnVoTjFXN2NqQzd3MnF6b1dHY0gwSFNlVjE0Z1JRUXUwVWdPcFI?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "一句话生成游戏，谷歌Playground实测：谁曾想AI先干翻了4399？ - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ldmp0V1ZtUDFtMWJWc0FBbjZ4TzhZcmswbGw1QUpNTmZpVk8yaVBCT01zZWlLaWVYRHkyQzhlZTc5SFliMFE3eWNqS2loZw?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ldmp0V1ZtUDFtMWJWc0FBbjZ4TzhZcmswbGw1QUpNTmZpVk8yaVBCT01zZWlLaWVYRHkyQzhlZTc5SFliMFE3eWNqS2loZw?oc=5"
+    },
+    {
+      "source": "google-news",
+      "title": "2026网安产业转折之年：AI冲击、价值重构与增长展望 - 安全内参",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5keWJGZXFDbTNJSGFSMFFBNlRWTEptV01lVms2TEFfdTJTLUZMWnBQLXcxSXBOZjlpbnE1ZE9oMHBSNkNzQlpjZEVuLWVsQQ?oc=5",
+      "score": 0,
+      "comments": 0,
+      "discuss": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5keWJGZXFDbTNJSGFSMFFBNlRWTEptV01lVms2TEFfdTJTLUZMWnBQLXcxSXBOZjlpbnE1ZE9oMHBSNkNzQlpjZEVuLWVsQQ?oc=5"
+    }
+  ]
+}
